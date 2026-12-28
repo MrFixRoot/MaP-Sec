@@ -1,0 +1,155 @@
+[
+  {
+    "id": "RF-01",
+    "name": "Organizaciones",
+    "scope": "1.0",
+    "source": "06:L1121; 08:§21",
+    "source_status": "SRS_ORIGINAL_PENDING",
+    "schemas": "organization",
+    "module": "Organizations"
+  },
+  {
+    "id": "RF-02",
+    "name": "Usuarios y roles",
+    "scope": "1.0",
+    "source": "06:L1122; 08:§21",
+    "source_status": "SRS_ORIGINAL_PENDING",
+    "schemas": "iam",
+    "module": "Authentication, IAM"
+  },
+  {
+    "id": "RF-03",
+    "name": "Evaluaciones",
+    "scope": "1.0",
+    "source": "06:L1123; 08:§21",
+    "source_status": "SRS_ORIGINAL_PENDING",
+    "schemas": "assessment",
+    "module": "Assessments, Lifecycle"
+  },
+  {
+    "id": "RF-04",
+    "name": "Frameworks",
+    "scope": "1.0",
+    "source": "06:L1124; 08:§21",
+    "source_status": "SRS_ORIGINAL_PENDING",
+    "schemas": "catalog",
+    "module": "Catalog"
+  },
+  {
+    "id": "RF-05",
+    "name": "Respuestas",
+    "scope": "1.0",
+    "source": "06:L1125; 08:§21",
+    "source_status": "SRS_ORIGINAL_PENDING",
+    "schemas": "assessment",
+    "module": "Assessments"
+  },
+  {
+    "id": "RF-06",
+    "name": "Evidencias",
+    "scope": "1.0",
+    "source": "06:L1126; 08:§21",
+    "source_status": "SRS_ORIGINAL_PENDING",
+    "schemas": "evidence",
+    "module": "Evidence"
+  },
+  {
+    "id": "RF-07",
+    "name": "Madurez",
+    "scope": "1.0",
+    "source": "06:L1127; 08:§21",
+    "source_status": "SRS_ORIGINAL_PENDING",
+    "schemas": "analysis",
+    "module": "Analysis"
+  },
+  {
+    "id": "RF-08",
+    "name": "Brechas",
+    "scope": "1.0",
+    "source": "06:L1128; 08:§21",
+    "source_status": "SRS_ORIGINAL_PENDING",
+    "schemas": "assessment, analysis",
+    "module": "Analysis"
+  },
+  {
+    "id": "RF-09",
+    "name": "Riesgos",
+    "scope": "2.0",
+    "source": "06:L1129; 08:§21",
+    "source_status": "SRS_ORIGINAL_PENDING",
+    "schemas": "risk (v2.0)",
+    "module": "Reservado para v2.0"
+  },
+  {
+    "id": "RF-10",
+    "name": "Recomendaciones",
+    "scope": "1.0",
+    "source": "06:L1130; 08:§21",
+    "source_status": "SRS_ORIGINAL_PENDING",
+    "schemas": "catalog, analysis",
+    "module": "Recommendations"
+  },
+  {
+    "id": "RF-11",
+    "name": "Dashboard",
+    "scope": "1.0",
+    "source": "06:L1131; 08:§21",
+    "source_status": "SRS_ORIGINAL_PENDING",
+    "schemas": "analysis",
+    "module": "Analysis"
+  },
+  {
+    "id": "RF-12",
+    "name": "Radar",
+    "scope": "1.0",
+    "source": "06:L1132; 08:§21",
+    "source_status": "SRS_ORIGINAL_PENDING",
+    "schemas": "analysis",
+    "module": "Analysis"
+  },
+  {
+    "id": "RF-13",
+    "name": "Planes de mejora",
+    "scope": "2.0",
+    "source": "06:L1133; 08:§21",
+    "source_status": "SRS_ORIGINAL_PENDING",
+    "schemas": "improvement (v2.0)",
+    "module": "Reservado para v2.0"
+  },
+  {
+    "id": "RF-14",
+    "name": "Informes",
+    "scope": "1.0",
+    "source": "06:L1134; 08:§21",
+    "source_status": "SRS_ORIGINAL_PENDING",
+    "schemas": "reporting, system",
+    "module": "Reporting"
+  },
+  {
+    "id": "RF-15",
+    "name": "Comparación histórica",
+    "scope": "1.0",
+    "source": "06:L1135; 08:§21",
+    "source_status": "SRS_ORIGINAL_PENDING",
+    "schemas": "assessment, analysis",
+    "module": "Analysis, Lifecycle"
+  },
+  {
+    "id": "RF-16",
+    "name": "Auditoría",
+    "scope": "1.0",
+    "source": "06:L1136; 08:§21",
+    "source_status": "SRS_ORIGINAL_PENDING",
+    "schemas": "audit",
+    "module": "Audit"
+  },
+  {
+    "id": "RF-17",
+    "name": "Configuración",
+    "scope": "1.0",
+    "source": "06:L1137; 08:§21",
+    "source_status": "SRS_ORIGINAL_PENDING",
+    "schemas": "system, catalog",
+    "module": "Administration"
+  }
+]

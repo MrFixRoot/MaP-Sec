@@ -1,0 +1,447 @@
+{
+    "methodology": "MMAM 0.1.0",
+    "status": "synthetic_reference",
+    "number_format": "exact rational strings; null=undefined; presentation rounding separate",
+    "vectors": [
+        {
+        "id": "MM-T01",
+        "units": [
+            {
+            "state": "SCORED",
+            "score": 2,
+            "target": null,
+            "backed": false,
+            "importance": null,
+            "group": "A",
+            "in_scope": true
+            },
+            {
+            "state": "SCORED",
+            "score": 3,
+            "target": null,
+            "backed": false,
+            "importance": null,
+            "group": "A",
+            "in_scope": true
+            },
+            {
+            "state": "SCORED",
+            "score": 4,
+            "target": null,
+            "backed": false,
+            "importance": null,
+            "group": "A",
+            "in_scope": true
+            }
+        ],
+        "expected": {
+            "mmi": "3",
+            "mmp": "60",
+            "aci": "100",
+            "evi": "0",
+            "mgi": null
+        }
+        },
+        {
+        "id": "MM-T02",
+        "units": [
+            {
+            "state": "SCORED",
+            "score": 0,
+            "target": null,
+            "backed": false,
+            "importance": null,
+            "group": "A",
+            "in_scope": true
+            },
+            {
+            "state": "SCORED",
+            "score": 4,
+            "target": null,
+            "backed": true,
+            "importance": null,
+            "group": "A",
+            "in_scope": true
+            },
+            {
+            "state": "PENDING",
+            "score": null,
+            "target": null,
+            "backed": false,
+            "importance": null,
+            "group": "A",
+            "in_scope": true
+            },
+            {
+            "state": "NA_APPROVED",
+            "score": null,
+            "target": null,
+            "backed": false,
+            "importance": null,
+            "group": "A",
+            "in_scope": true
+            }
+        ],
+        "expected": {
+            "mmi": "2",
+            "mmp": "40",
+            "aci": "200/3",
+            "evi": "50",
+            "mgi": null
+        }
+        },
+        {
+        "id": "MM-T03",
+        "units": [
+            {
+            "state": "PENDING",
+            "score": null,
+            "target": null,
+            "backed": false,
+            "importance": null,
+            "group": "A",
+            "in_scope": true
+            },
+            {
+            "state": "PENDING",
+            "score": null,
+            "target": null,
+            "backed": false,
+            "importance": null,
+            "group": "A",
+            "in_scope": true
+            }
+        ],
+        "expected": {
+            "mmi": null,
+            "mmp": null,
+            "aci": "0",
+            "evi": null,
+            "mgi": null
+        }
+        },
+        {
+        "id": "MM-T04",
+        "units": [
+            {
+            "state": "NA_APPROVED",
+            "score": null,
+            "target": null,
+            "backed": false,
+            "importance": null,
+            "group": "A",
+            "in_scope": true
+            },
+            {
+            "state": "NA_APPROVED",
+            "score": null,
+            "target": null,
+            "backed": false,
+            "importance": null,
+            "group": "A",
+            "in_scope": true
+            }
+        ],
+        "expected": {
+            "mmi": null,
+            "mmp": null,
+            "aci": null,
+            "evi": null,
+            "mgi": null
+        }
+        },
+        {
+        "id": "MM-T05",
+        "units": [
+            {
+            "state": "SCORED",
+            "score": 0,
+            "target": null,
+            "backed": false,
+            "importance": null,
+            "group": "A",
+            "in_scope": true
+            },
+            {
+            "state": "NA_REQUESTED",
+            "score": null,
+            "target": null,
+            "backed": false,
+            "importance": null,
+            "group": "A",
+            "in_scope": true
+            }
+        ],
+        "expected": {
+            "mmi": "0",
+            "mmp": "0",
+            "aci": "50",
+            "evi": "0",
+            "mgi": null
+        }
+        },
+        {
+        "id": "MM-T07",
+        "units": [
+            {
+            "state": "SCORED",
+            "score": 2,
+            "target": 4,
+            "backed": false,
+            "importance": null,
+            "group": "A",
+            "in_scope": true
+            }
+        ],
+        "expected": {
+            "mmi": "2",
+            "mmp": "40",
+            "aci": "100",
+            "evi": "0",
+            "mgi": "2"
+        }
+        },
+        {
+        "id": "MM-T08",
+        "units": [
+            {
+            "state": "SCORED",
+            "score": 5,
+            "target": 4,
+            "backed": false,
+            "importance": null,
+            "group": "A",
+            "in_scope": true
+            }
+        ],
+        "expected": {
+            "mmi": "5",
+            "mmp": "100",
+            "aci": "100",
+            "evi": "0",
+            "mgi": "0"
+        }
+        },
+        {
+        "id": "MM-T09",
+        "units": [
+            {
+            "state": "PENDING",
+            "score": null,
+            "target": 4,
+            "backed": false,
+            "importance": null,
+            "group": "A",
+            "in_scope": true
+            }
+        ],
+        "expected": {
+            "mmi": null,
+            "mmp": null,
+            "aci": "0",
+            "evi": null,
+            "mgi": null
+        }
+        },
+        {
+        "id": "MM-T10",
+        "units": [
+            {
+            "state": "SCORED",
+            "score": 5,
+            "target": 4,
+            "backed": false,
+            "importance": null,
+            "group": "A",
+            "in_scope": true
+            },
+            {
+            "state": "SCORED",
+            "score": 1,
+            "target": 4,
+            "backed": false,
+            "importance": null,
+            "group": "A",
+            "in_scope": true
+            }
+        ],
+        "expected": {
+            "mmi": "3",
+            "mmp": "60",
+            "aci": "100",
+            "evi": "0",
+            "mgi": "3/2"
+        }
+        },
+        {
+        "id": "MM-T11",
+        "units": [
+            {
+            "state": "SCORED",
+            "score": 5,
+            "target": null,
+            "backed": false,
+            "importance": null,
+            "group": "A",
+            "in_scope": true
+            },
+            {
+            "state": "SCORED",
+            "score": 0,
+            "target": null,
+            "backed": false,
+            "importance": null,
+            "group": "B",
+            "in_scope": true
+            },
+            {
+            "state": "SCORED",
+            "score": 0,
+            "target": null,
+            "backed": false,
+            "importance": null,
+            "group": "B",
+            "in_scope": true
+            },
+            {
+            "state": "SCORED",
+            "score": 0,
+            "target": null,
+            "backed": false,
+            "importance": null,
+            "group": "B",
+            "in_scope": true
+            }
+        ],
+        "expected": {
+            "mmi": "5/4",
+            "mmp": "25",
+            "aci": "100",
+            "evi": "0",
+            "mgi": null
+        }
+        },
+        {
+        "id": "QA-T05",
+        "units": [
+            {
+            "state": "SCORED",
+            "score": 1,
+            "target": 4,
+            "backed": false,
+            "importance": 3,
+            "group": "A",
+            "in_scope": true
+            },
+            {
+            "state": "SCORED",
+            "score": 2,
+            "target": 3,
+            "backed": false,
+            "importance": null,
+            "group": "A",
+            "in_scope": true
+            },
+            {
+            "state": "SCORED",
+            "score": 2,
+            "target": null,
+            "backed": false,
+            "importance": null,
+            "group": "A",
+            "in_scope": true
+            }
+        ],
+        "expected": {
+            "mmi": "5/3",
+            "mmp": "100/3",
+            "aci": "100",
+            "evi": "0",
+            "mgi": "2"
+        }
+        },
+        {
+        "id": "QA-T03",
+        "units": [
+            {
+            "state": "SCORED",
+            "score": 3,
+            "target": null,
+            "backed": false,
+            "importance": null,
+            "group": "A",
+            "in_scope": true
+            },
+            {
+            "state": "PENDING",
+            "score": null,
+            "target": null,
+            "backed": false,
+            "importance": null,
+            "group": "A",
+            "in_scope": false
+            }
+        ],
+        "expected": {
+            "mmi": "3",
+            "mmp": "60",
+            "aci": "100",
+            "evi": "0",
+            "mgi": null
+        }
+        }
+    ],
+    "classifier_vectors": [
+        {
+        "mmi": "3.9999",
+        "expected": "ADVANCED"
+        },
+        {
+        "mmi": "4",
+        "expected": "HIGH"
+        },
+        {
+        "mmi": "0",
+        "expected": "VERY_LOW"
+        },
+        {
+        "mmi": "1",
+        "expected": "LOW"
+        },
+        {
+        "mmi": "2",
+        "expected": "INTERMEDIATE"
+        },
+        {
+        "mmi": "3",
+        "expected": "ADVANCED"
+        },
+        {
+        "mmi": "5",
+        "expected": "HIGH"
+        }
+    ],
+    "invalid_scores": [
+        -1,
+        6,
+        2.5,
+        "3",
+        true
+    ],
+    "gap_priority_vectors": [
+        {
+        "current": 1,
+        "target": 4,
+        "importance": 3,
+        "expected_gap": 3,
+        "expected_gpi": 9
+        },
+        {
+        "current": 2,
+        "target": 3,
+        "importance": null,
+        "expected_gap": 1,
+        "expected_gpi": null
+        }
+    ]
+}

@@ -1,0 +1,19 @@
+test_api (__main__.RTM.test_api) ... ok
+test_counts (__main__.RTM.test_counts) ... ok
+test_csv_parity (__main__.RTM.test_csv_parity) ... ok
+test_edges (__main__.RTM.test_edges) ... ok
+test_no_unlinked (__main__.RTM.test_no_unlinked) ... ok
+test_requirements (__main__.RTM.test_requirements) ... ok
+test_reverse (__main__.RTM.test_reverse) ... ok
+test_rules_controls (__main__.RTM.test_rules_controls) ... ok
+test_scope (__main__.RTM.test_scope) ... ok
+test_status_provenance (__main__.RTM.test_status_provenance) ... ok
+test_stories (__main__.RTM.test_stories) ... ok
+test_test_catalog (__main__.RTM.test_test_catalog) ... ok
+test_unique_nodes (__main__.RTM.test_unique_nodes) ... ok
+test_use_cases (__main__.RTM.test_use_cases) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.006s
+
+OK

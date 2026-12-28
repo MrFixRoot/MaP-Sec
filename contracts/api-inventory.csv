@@ -1,0 +1,98 @@
+﻿id,method,original_path,path,title,source,status
+API-OP-001,GET,/auth/login,/api/v1/auth/login,Iniciar autenticación OIDC,08:L229,INVENTORY_NOT_OPENAPI
+API-OP-002,GET,/auth/callback,/api/v1/auth/callback,Procesar respuesta del proveedor,08:L230,INVENTORY_NOT_OPENAPI
+API-OP-003,GET,/auth/session,/api/v1/auth/session,Consultar sesión vigente,08:L231,INVENTORY_NOT_OPENAPI
+API-OP-004,POST,/auth/logout,/api/v1/auth/logout,Revocar sesión,08:L232,INVENTORY_NOT_OPENAPI
+API-OP-005,GET,/auth/recovery,/api/v1/auth/recovery,Recuperar acceso mediante IdP,08:L233,INVENTORY_NOT_OPENAPI
+API-OP-006,GET,/me/preferences,/api/v1/me/preferences,Consultar preferencias,08:L234,INVENTORY_NOT_OPENAPI
+API-OP-007,PUT,/me/preferences,/api/v1/me/preferences,Actualizar preferencias,08:L235,INVENTORY_NOT_OPENAPI
+API-OP-008,GET,/organizations,/api/v1/organizations,Listar organizaciones autorizadas,08:L347,INVENTORY_NOT_OPENAPI
+API-OP-009,POST,/organizations,/api/v1/organizations,Crear organización,08:L348,INVENTORY_NOT_OPENAPI
+API-OP-010,GET,O,/api/v1/organizations/{organization_id},Consultar organización,08:L349,INVENTORY_NOT_OPENAPI
+API-OP-011,PATCH,O,/api/v1/organizations/{organization_id},Actualizar organización,08:L350,INVENTORY_NOT_OPENAPI
+API-OP-012,GET,O/context,/api/v1/organizations/{organization_id}/context,Consultar permisos organizacionales,08:L351,INVENTORY_NOT_OPENAPI
+API-OP-013,GET,O/departments,/api/v1/organizations/{organization_id}/departments,Listar departamentos,08:L352,INVENTORY_NOT_OPENAPI
+API-OP-014,POST,O/departments,/api/v1/organizations/{organization_id}/departments,Crear departamento,08:L353,INVENTORY_NOT_OPENAPI
+API-OP-015,PATCH,O/departments/{id},/api/v1/organizations/{organization_id}/departments/{id},Actualizar departamento,08:L354,INVENTORY_NOT_OPENAPI
+API-OP-016,GET,/admin/users,/api/v1/admin/users,Listar identidades,08:L360,INVENTORY_NOT_OPENAPI
+API-OP-017,POST,/admin/users,/api/v1/admin/users,Registrar identidad verificada,08:L361,INVENTORY_NOT_OPENAPI
+API-OP-018,PATCH,/admin/users/{id},/api/v1/admin/users/{id},Actualizar estado de identidad,08:L362,INVENTORY_NOT_OPENAPI
+API-OP-019,PUT,/admin/users/{id}/roles,/api/v1/admin/users/{id}/roles,Gestionar roles globales,08:L363,INVENTORY_NOT_OPENAPI
+API-OP-020,GET,/roles,/api/v1/roles,Consultar roles y permisos,08:L364,INVENTORY_NOT_OPENAPI
+API-OP-021,GET,O/memberships,/api/v1/organizations/{organization_id}/memberships,Listar membresías,08:L365,INVENTORY_NOT_OPENAPI
+API-OP-022,POST,O/memberships,/api/v1/organizations/{organization_id}/memberships,Crear membresía,08:L366,INVENTORY_NOT_OPENAPI
+API-OP-023,PATCH,O/memberships/{id},/api/v1/organizations/{organization_id}/memberships/{id},Actualizar membresía,08:L367,INVENTORY_NOT_OPENAPI
+API-OP-024,PUT,O/memberships/{id}/roles,/api/v1/organizations/{organization_id}/memberships/{id}/roles,Gestionar roles organizacionales,08:L368,INVENTORY_NOT_OPENAPI
+API-OP-025,GET,/frameworks,/api/v1/frameworks,Listar frameworks,08:L374,INVENTORY_NOT_OPENAPI
+API-OP-026,GET,/frameworks/{id}/versions,/api/v1/frameworks/{id}/versions,Consultar versiones,08:L375,INVENTORY_NOT_OPENAPI
+API-OP-027,GET,/framework-versions/{id}/outcomes,/api/v1/framework-versions/{id}/outcomes,Consultar subcategorías,08:L376,INVENTORY_NOT_OPENAPI
+API-OP-028,GET,/instrument-versions,/api/v1/instrument-versions,Listar instrumentos,08:L377,INVENTORY_NOT_OPENAPI
+API-OP-029,GET,/instrument-versions/{id}/questions,/api/v1/instrument-versions/{id}/questions,Consultar cuestionario y rúbricas,08:L378,INVENTORY_NOT_OPENAPI
+API-OP-030,POST,/admin/catalog/imports,/api/v1/admin/catalog/imports,Importar catálogo,08:L379,INVENTORY_NOT_OPENAPI
+API-OP-031,POST,/admin/instrument-versions/{id}/publish,/api/v1/admin/instrument-versions/{id}/publish,Publicar instrumento,08:L380,INVENTORY_NOT_OPENAPI
+API-OP-032,POST,/admin/instrument-versions/{id}/retire,/api/v1/admin/instrument-versions/{id}/retire,Retirar versión,08:L381,INVENTORY_NOT_OPENAPI
+API-OP-033,GET,A,/api/v1/organizations/{organization_id}/assessments,Listar evaluaciones,08:L389,INVENTORY_NOT_OPENAPI
+API-OP-034,POST,A,/api/v1/organizations/{organization_id}/assessments,Crear evaluación,08:L390,INVENTORY_NOT_OPENAPI
+API-OP-035,GET,A/{assessment_id},/api/v1/organizations/{organization_id}/assessments/{assessment_id},Consultar evaluación,08:L391,INVENTORY_NOT_OPENAPI
+API-OP-036,GET,A/{assessment_id}/revisions,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions,Listar revisiones,08:L392,INVENTORY_NOT_OPENAPI
+API-OP-037,GET,R,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id},Consultar revisión,08:L393,INVENTORY_NOT_OPENAPI
+API-OP-038,PUT,R/scope,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/scope,Establecer alcance,08:L394,INVENTORY_NOT_OPENAPI
+API-OP-039,GET,R/assignments,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/assignments,Consultar asignaciones,08:L395,INVENTORY_NOT_OPENAPI
+API-OP-040,POST,R/assignments,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/assignments,Crear asignación,08:L396,INVENTORY_NOT_OPENAPI
+API-OP-041,DELETE,R/assignments/{id},/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/assignments/{id},Revocar asignación,08:L397,INVENTORY_NOT_OPENAPI
+API-OP-042,POST,R/start,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/start,Iniciar evaluación,08:L398,INVENTORY_NOT_OPENAPI
+API-OP-043,GET,R/units,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/units,Consultar cuestionario,08:L399,INVENTORY_NOT_OPENAPI
+API-OP-044,GET,U,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/units/{unit_id},Consultar unidad,08:L400,INVENTORY_NOT_OPENAPI
+API-OP-045,GET,U/response,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/units/{unit_id}/response,Consultar respuesta,08:L406,INVENTORY_NOT_OPENAPI
+API-OP-046,PUT,U/response,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/units/{unit_id}/response,Registrar calificación,08:L407,INVENTORY_NOT_OPENAPI
+API-OP-047,GET,U/response/history,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/units/{unit_id}/response/history,Consultar historial,08:L408,INVENTORY_NOT_OPENAPI
+API-OP-048,POST,U/observations,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/units/{unit_id}/observations,Registrar observación,08:L409,INVENTORY_NOT_OPENAPI
+API-OP-049,GET,U/observations,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/units/{unit_id}/observations,Consultar observaciones,08:L410,INVENTORY_NOT_OPENAPI
+API-OP-050,POST,U/na-requests,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/units/{unit_id}/na-requests,Solicitar N/A,08:L411,INVENTORY_NOT_OPENAPI
+API-OP-051,POST,U/na-decision,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/units/{unit_id}/na-decision,Aprobar o rechazar N/A,08:L412,INVENTORY_NOT_OPENAPI
+API-OP-052,POST,U/na-withdrawal,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/units/{unit_id}/na-withdrawal,Retirar solicitud N/A,08:L413,INVENTORY_NOT_OPENAPI
+API-OP-053,GET,U/target,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/units/{unit_id}/target,Consultar objetivo,08:L414,INVENTORY_NOT_OPENAPI
+API-OP-054,PUT,U/target,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/units/{unit_id}/target,Establecer objetivo,08:L415,INVENTORY_NOT_OPENAPI
+API-OP-055,POST,U/target/approve,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/units/{unit_id}/target/approve,Aprobar objetivo,08:L416,INVENTORY_NOT_OPENAPI
+API-OP-056,GET,U/evidence-links,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/units/{unit_id}/evidence-links,Listar evidencias vinculadas,08:L422,INVENTORY_NOT_OPENAPI
+API-OP-057,POST,U/evidence,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/units/{unit_id}/evidence,Registrar evidencia nueva,08:L423,INVENTORY_NOT_OPENAPI
+API-OP-058,POST,U/evidence-links,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/units/{unit_id}/evidence-links,Vincular evidencia existente,08:L424,INVENTORY_NOT_OPENAPI
+API-OP-059,GET,U/evidence-links/{id},/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/units/{unit_id}/evidence-links/{id},Consultar evidencia,08:L425,INVENTORY_NOT_OPENAPI
+API-OP-060,GET,U/evidence-links/{id}/download,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/units/{unit_id}/evidence-links/{id}/download,Descargar archivo,08:L426,INVENTORY_NOT_OPENAPI
+API-OP-061,POST,U/evidence-links/{id}/reviews,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/units/{unit_id}/evidence-links/{id}/reviews,Revisar evidencia,08:L427,INVENTORY_NOT_OPENAPI
+API-OP-062,GET,U/evidence-links/{id}/reviews,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/units/{unit_id}/evidence-links/{id}/reviews,Consultar revisiones,08:L428,INVENTORY_NOT_OPENAPI
+API-OP-063,POST,U/sufficiency-reviews,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/units/{unit_id}/sufficiency-reviews,Validar suficiencia,08:L429,INVENTORY_NOT_OPENAPI
+API-OP-064,GET,U/sufficiency-reviews,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/units/{unit_id}/sufficiency-reviews,Consultar suficiencia,08:L430,INVENTORY_NOT_OPENAPI
+API-OP-065,POST,U/evidence-links/{id}/withdraw,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/units/{unit_id}/evidence-links/{id}/withdraw,Retirar vínculo,08:L431,INVENTORY_NOT_OPENAPI
+API-OP-066,POST,O/evidence/{id}/purge-requests,/api/v1/organizations/{organization_id}/evidence/{id}/purge-requests,Solicitar purga autorizada,08:L432,INVENTORY_NOT_OPENAPI
+API-OP-067,GET,R/results,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/results,Consultar indicadores MMAM,08:L438,INVENTORY_NOT_OPENAPI
+API-OP-068,GET,R/gaps,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/gaps,Consultar brechas,08:L439,INVENTORY_NOT_OPENAPI
+API-OP-069,PUT,U/priority-override,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/units/{unit_id}/priority-override,Elevar o ajustar prioridad autorizada,08:L440,INVENTORY_NOT_OPENAPI
+API-OP-070,GET,R/dashboard,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/dashboard,Consultar dashboard,08:L441,INVENTORY_NOT_OPENAPI
+API-OP-071,GET,R/radar,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/radar,Consultar datos del radar,08:L442,INVENTORY_NOT_OPENAPI
+API-OP-072,GET,O/comparisons,/api/v1/organizations/{organization_id}/comparisons,Comparar evaluaciones históricas,08:L443,INVENTORY_NOT_OPENAPI
+API-OP-073,GET,R/recommendations,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/recommendations,Listar recomendaciones,08:L449,INVENTORY_NOT_OPENAPI
+API-OP-074,POST,R/recommendations/generate,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/recommendations/generate,Generar recomendaciones,08:L450,INVENTORY_NOT_OPENAPI
+API-OP-075,POST,R/recommendations,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/recommendations,Crear recomendación manual,08:L451,INVENTORY_NOT_OPENAPI
+API-OP-076,PUT,R/recommendations/{id},/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/recommendations/{id},Revisar contenido,08:L452,INVENTORY_NOT_OPENAPI
+API-OP-077,POST,R/recommendations/{id}/decision,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/recommendations/{id}/decision,Aprobar o rechazar,08:L453,INVENTORY_NOT_OPENAPI
+API-OP-078,POST,R/submit-for-review,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/submit-for-review,Enviar a revisión,08:L459,INVENTORY_NOT_OPENAPI
+API-OP-079,POST,R/return-for-corrections,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/return-for-corrections,Devolver para correcciones,08:L460,INVENTORY_NOT_OPENAPI
+API-OP-080,GET,R/closure-check,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/closure-check,Verificar condiciones de cierre,08:L461,INVENTORY_NOT_OPENAPI
+API-OP-081,POST,R/finalize,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/finalize,Finalizar evaluación,08:L462,INVENTORY_NOT_OPENAPI
+API-OP-082,POST,R/archive,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/archive,Archivar revisión,08:L463,INVENTORY_NOT_OPENAPI
+API-OP-083,POST,R/rectifications,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/rectifications,Crear rectificación,08:L464,INVENTORY_NOT_OPENAPI
+API-OP-084,POST,R/reports,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/reports,Solicitar informe,08:L470,INVENTORY_NOT_OPENAPI
+API-OP-085,GET,R/reports,/api/v1/organizations/{organization_id}/assessments/{assessment_id}/revisions/{revision_id}/reports,Listar informes,08:L471,INVENTORY_NOT_OPENAPI
+API-OP-086,GET,O/reports/{id},/api/v1/organizations/{organization_id}/reports/{id},Consultar estado,08:L472,INVENTORY_NOT_OPENAPI
+API-OP-087,GET,O/reports/{id}/download,/api/v1/organizations/{organization_id}/reports/{id}/download,Descargar informe,08:L473,INVENTORY_NOT_OPENAPI
+API-OP-088,POST,O/reports/{id}/retry,/api/v1/organizations/{organization_id}/reports/{id}/retry,Reintentar generación fallida,08:L474,INVENTORY_NOT_OPENAPI
+API-OP-089,GET,/admin/settings,/api/v1/admin/settings,Consultar configuración global,08:L480,INVENTORY_NOT_OPENAPI
+API-OP-090,PATCH,/admin/settings,/api/v1/admin/settings,Actualizar configuración global,08:L481,INVENTORY_NOT_OPENAPI
+API-OP-091,GET,O/settings,/api/v1/organizations/{organization_id}/settings,Consultar configuración organizacional,08:L482,INVENTORY_NOT_OPENAPI
+API-OP-092,PATCH,O/settings,/api/v1/organizations/{organization_id}/settings,Actualizar configuración organizacional,08:L483,INVENTORY_NOT_OPENAPI
+API-OP-093,GET,O/audit/events,/api/v1/organizations/{organization_id}/audit/events,Consultar auditoría organizacional,08:L484,INVENTORY_NOT_OPENAPI
+API-OP-094,GET,/admin/audit/events,/api/v1/admin/audit/events,Consultar auditoría global,08:L485,INVENTORY_NOT_OPENAPI
+API-OP-095,GET,O/jobs/{id},/api/v1/organizations/{organization_id}/jobs/{id},Consultar trabajo autorizado,08:L486,INVENTORY_NOT_OPENAPI
+API-OP-096,GET,/health/live,/api/v1/health/live,Verificar funcionamiento,08:L487,INVENTORY_NOT_OPENAPI
+API-OP-097,GET,/health/ready,/api/v1/health/ready,Verificar disponibilidad operativa,08:L488,INVENTORY_NOT_OPENAPI

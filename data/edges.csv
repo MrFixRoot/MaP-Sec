@@ -1,0 +1,1147 @@
+﻿from,to,relation,status,source
+RF-01,UC-003,described_by,DOCUMENTED,06:§14
+RF-01,UC-004,described_by,DOCUMENTED,06:§14
+RF-01,UC-005,described_by,DOCUMENTED,06:§14
+RF-01,US-003,planned_by,DOCUMENTED,07:§19
+RF-01,US-004,planned_by,DOCUMENTED,07:§19
+RF-01,US-005,planned_by,DOCUMENTED,07:§19
+RF-01,QA-T07,group_test,DOCUMENTED,10:§28
+RF-01,DB-T01,group_test,DOCUMENTED,10:§28
+RF-01,DB-T03,group_test,DOCUMENTED,10:§28
+RF-02,UC-001,described_by,DOCUMENTED,06:§14
+RF-02,UC-002,described_by,DOCUMENTED,06:§14
+RF-02,UC-003,described_by,DOCUMENTED,06:§14
+RF-02,UC-006,described_by,DOCUMENTED,06:§14
+RF-02,UC-007,described_by,DOCUMENTED,06:§14
+RF-02,US-001,planned_by,DOCUMENTED,07:§19
+RF-02,US-002,planned_by,DOCUMENTED,07:§19
+RF-02,US-003,planned_by,DOCUMENTED,07:§19
+RF-02,US-006,planned_by,DOCUMENTED,07:§19
+RF-02,US-007,planned_by,DOCUMENTED,07:§19
+RF-02,US-041,planned_by,DOCUMENTED,07:§19
+RF-02,SEC-T01,group_test,DOCUMENTED,10:§28
+RF-02,SEC-T02,group_test,DOCUMENTED,10:§28
+RF-02,SEC-T03,group_test,DOCUMENTED,10:§28
+RF-02,SEC-T04,group_test,DOCUMENTED,10:§28
+RF-02,SEC-T05,group_test,DOCUMENTED,10:§28
+RF-02,SEC-T06,group_test,DOCUMENTED,10:§28
+RF-02,QA-T07,group_test,DOCUMENTED,10:§28
+RF-03,UC-010,described_by,DOCUMENTED,06:§14
+RF-03,UC-011,described_by,DOCUMENTED,06:§14
+RF-03,UC-012,described_by,DOCUMENTED,06:§14
+RF-03,UC-013,described_by,DOCUMENTED,06:§14
+RF-03,UC-024,described_by,DOCUMENTED,06:§14
+RF-03,UC-025,described_by,DOCUMENTED,06:§14
+RF-03,UC-026,described_by,DOCUMENTED,06:§14
+RF-03,UC-027,described_by,DOCUMENTED,06:§14
+RF-03,UC-028,described_by,DOCUMENTED,06:§14
+RF-03,US-010,planned_by,DOCUMENTED,07:§19
+RF-03,US-011,planned_by,DOCUMENTED,07:§19
+RF-03,US-012,planned_by,DOCUMENTED,07:§19
+RF-03,US-013,planned_by,DOCUMENTED,07:§19
+RF-03,US-024,planned_by,DOCUMENTED,07:§19
+RF-03,US-025,planned_by,DOCUMENTED,07:§19
+RF-03,US-026,planned_by,DOCUMENTED,07:§19
+RF-03,US-027,planned_by,DOCUMENTED,07:§19
+RF-03,US-028,planned_by,DOCUMENTED,07:§19
+RF-03,US-042,planned_by,DOCUMENTED,07:§19
+RF-03,QA-T08,group_test,DOCUMENTED,10:§28
+RF-03,QA-T09,group_test,DOCUMENTED,10:§28
+RF-03,QA-T10,group_test,DOCUMENTED,10:§28
+RF-03,DB-T07,group_test,DOCUMENTED,10:§28
+RF-03,DB-T08,group_test,DOCUMENTED,10:§28
+RF-04,UC-008,described_by,DOCUMENTED,06:§14
+RF-04,UC-009,described_by,DOCUMENTED,06:§14
+RF-04,UC-010,described_by,DOCUMENTED,06:§14
+RF-04,UC-012,described_by,DOCUMENTED,06:§14
+RF-04,US-008,planned_by,DOCUMENTED,07:§19
+RF-04,US-009,planned_by,DOCUMENTED,07:§19
+RF-04,US-010,planned_by,DOCUMENTED,07:§19
+RF-04,US-012,planned_by,DOCUMENTED,07:§19
+RF-04,DB-T06,group_test,DOCUMENTED,10:§28
+RF-04,DB-T18,group_test,DOCUMENTED,10:§28
+RF-04,SEC-T23,group_test,DOCUMENTED,10:§28
+RF-05,UC-012,described_by,DOCUMENTED,06:§14
+RF-05,UC-013,described_by,DOCUMENTED,06:§14
+RF-05,UC-014,described_by,DOCUMENTED,06:§14
+RF-05,UC-015,described_by,DOCUMENTED,06:§14
+RF-05,UC-024,described_by,DOCUMENTED,06:§14
+RF-05,US-012,planned_by,DOCUMENTED,07:§19
+RF-05,US-013,planned_by,DOCUMENTED,07:§19
+RF-05,US-014,planned_by,DOCUMENTED,07:§19
+RF-05,US-015,planned_by,DOCUMENTED,07:§19
+RF-05,US-024,planned_by,DOCUMENTED,07:§19
+RF-05,US-042,planned_by,DOCUMENTED,07:§19
+RF-05,MM-T01,group_test,DOCUMENTED,10:§28
+RF-05,MM-T02,group_test,DOCUMENTED,10:§28
+RF-05,MM-T03,group_test,DOCUMENTED,10:§28
+RF-05,MM-T04,group_test,DOCUMENTED,10:§28
+RF-05,MM-T05,group_test,DOCUMENTED,10:§28
+RF-05,MM-T06,group_test,DOCUMENTED,10:§28
+RF-05,QA-T01,group_test,DOCUMENTED,10:§28
+RF-05,QA-T09,group_test,DOCUMENTED,10:§28
+RF-06,UC-016,described_by,DOCUMENTED,06:§14
+RF-06,UC-017,described_by,DOCUMENTED,06:§14
+RF-06,UC-018,described_by,DOCUMENTED,06:§14
+RF-06,UC-026,described_by,DOCUMENTED,06:§14
+RF-06,UC-036,described_by,DOCUMENTED,06:§14
+RF-06,US-016,planned_by,DOCUMENTED,07:§19
+RF-06,US-017,planned_by,DOCUMENTED,07:§19
+RF-06,US-018,planned_by,DOCUMENTED,07:§19
+RF-06,US-026,planned_by,DOCUMENTED,07:§19
+RF-06,US-036,planned_by,DOCUMENTED,07:§19
+RF-06,US-044,planned_by,DOCUMENTED,07:§19
+RF-06,SEC-T11,group_test,DOCUMENTED,10:§28
+RF-06,SEC-T12,group_test,DOCUMENTED,10:§28
+RF-06,SEC-T13,group_test,DOCUMENTED,10:§28
+RF-06,UCS-T08,group_test,DOCUMENTED,10:§28
+RF-06,UCS-T09,group_test,DOCUMENTED,10:§28
+RF-06,UCS-T10,group_test,DOCUMENTED,10:§28
+RF-07,UC-015,described_by,DOCUMENTED,06:§14
+RF-07,UC-018,described_by,DOCUMENTED,06:§14
+RF-07,UC-020,described_by,DOCUMENTED,06:§14
+RF-07,UC-026,described_by,DOCUMENTED,06:§14
+RF-07,US-015,planned_by,DOCUMENTED,07:§19
+RF-07,US-018,planned_by,DOCUMENTED,07:§19
+RF-07,US-020,planned_by,DOCUMENTED,07:§19
+RF-07,US-026,planned_by,DOCUMENTED,07:§19
+RF-07,MM-T01,group_test,DOCUMENTED,10:§28
+RF-07,MM-T02,group_test,DOCUMENTED,10:§28
+RF-07,MM-T03,group_test,DOCUMENTED,10:§28
+RF-07,MM-T04,group_test,DOCUMENTED,10:§28
+RF-07,MM-T05,group_test,DOCUMENTED,10:§28
+RF-07,MM-T06,group_test,DOCUMENTED,10:§28
+RF-07,MM-T11,group_test,DOCUMENTED,10:§28
+RF-07,MM-T12,group_test,DOCUMENTED,10:§28
+RF-07,MM-T13,group_test,DOCUMENTED,10:§28
+RF-07,API-T11,group_test,DOCUMENTED,10:§28
+RF-08,UC-019,described_by,DOCUMENTED,06:§14
+RF-08,UC-021,described_by,DOCUMENTED,06:§14
+RF-08,UC-026,described_by,DOCUMENTED,06:§14
+RF-08,US-019,planned_by,DOCUMENTED,07:§19
+RF-08,US-021,planned_by,DOCUMENTED,07:§19
+RF-08,US-026,planned_by,DOCUMENTED,07:§19
+RF-08,MM-T07,group_test,DOCUMENTED,10:§28
+RF-08,MM-T08,group_test,DOCUMENTED,10:§28
+RF-08,MM-T09,group_test,DOCUMENTED,10:§28
+RF-08,MM-T10,group_test,DOCUMENTED,10:§28
+RF-08,QA-T05,group_test,DOCUMENTED,10:§28
+RF-09,UC-037,described_by,DOCUMENTED,06:§14
+RF-09,UC-038,described_by,DOCUMENTED,06:§14
+RF-09,US-037,planned_by,DOCUMENTED,07:§19
+RF-09,US-038,planned_by,DOCUMENTED,07:§19
+RF-10,UC-021,described_by,DOCUMENTED,06:§14
+RF-10,UC-022,described_by,DOCUMENTED,06:§14
+RF-10,UC-023,described_by,DOCUMENTED,06:§14
+RF-10,US-021,planned_by,DOCUMENTED,07:§19
+RF-10,US-022,planned_by,DOCUMENTED,07:§19
+RF-10,US-023,planned_by,DOCUMENTED,07:§19
+RF-10,QA-T10,group_test,DOCUMENTED,10:§28
+RF-11,UC-029,described_by,DOCUMENTED,06:§14
+RF-11,US-029,planned_by,DOCUMENTED,07:§19
+RF-11,QA-T10,group_test,DOCUMENTED,10:§28
+RF-11,QA-T13,group_test,DOCUMENTED,10:§28
+RF-12,UC-030,described_by,DOCUMENTED,06:§14
+RF-12,US-030,planned_by,DOCUMENTED,07:§19
+RF-12,UCS-T16,group_test,DOCUMENTED,10:§28
+RF-12,QA-T10,group_test,DOCUMENTED,10:§28
+RF-12,QA-T16,group_test,DOCUMENTED,10:§28
+RF-13,UC-039,described_by,DOCUMENTED,06:§14
+RF-13,UC-040,described_by,DOCUMENTED,06:§14
+RF-13,US-039,planned_by,DOCUMENTED,07:§19
+RF-13,US-040,planned_by,DOCUMENTED,07:§19
+RF-14,UC-031,described_by,DOCUMENTED,06:§14
+RF-14,UC-032,described_by,DOCUMENTED,06:§14
+RF-14,US-031,planned_by,DOCUMENTED,07:§19
+RF-14,US-032,planned_by,DOCUMENTED,07:§19
+RF-14,US-043,planned_by,DOCUMENTED,07:§19
+RF-14,API-T14,group_test,DOCUMENTED,10:§28
+RF-14,API-T15,group_test,DOCUMENTED,10:§28
+RF-14,QA-T11,group_test,DOCUMENTED,10:§28
+RF-14,QA-T14,group_test,DOCUMENTED,10:§28
+RF-15,UC-027,described_by,DOCUMENTED,06:§14
+RF-15,UC-028,described_by,DOCUMENTED,06:§14
+RF-15,UC-033,described_by,DOCUMENTED,06:§14
+RF-15,US-027,planned_by,DOCUMENTED,07:§19
+RF-15,US-028,planned_by,DOCUMENTED,07:§19
+RF-15,US-033,planned_by,DOCUMENTED,07:§19
+RF-15,MM-T12,group_test,DOCUMENTED,10:§28
+RF-15,UCS-T15,group_test,DOCUMENTED,10:§28
+RF-15,UCS-T19,group_test,DOCUMENTED,10:§28
+RF-16,UC-034,described_by,DOCUMENTED,06:§14
+RF-16,US-026,planned_by,DOCUMENTED,07:§19
+RF-16,US-034,planned_by,DOCUMENTED,07:§19
+RF-16,DB-T15,group_test,DOCUMENTED,10:§28
+RF-16,SEC-T17,group_test,DOCUMENTED,10:§28
+RF-16,QA-T11,group_test,DOCUMENTED,10:§28
+RF-17,UC-008,described_by,DOCUMENTED,06:§14
+RF-17,UC-009,described_by,DOCUMENTED,06:§14
+RF-17,UC-035,described_by,DOCUMENTED,06:§14
+RF-17,US-008,planned_by,DOCUMENTED,07:§19
+RF-17,US-009,planned_by,DOCUMENTED,07:§19
+RF-17,US-035,planned_by,DOCUMENTED,07:§19
+RF-17,QA-T11,group_test,DOCUMENTED,10:§28
+RF-17,QA-T17,group_test,DOCUMENTED,10:§28
+RF-16,EN-002,supported_by,DOCUMENTED,07:§19
+UC-001,US-001,realized_by,CANDIDATE,06/07: ID and purpose match
+US-001,AUTH-01,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-001,AUTH-02,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-001,API-OP-001,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-001,API-OP-002,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-001,API-OP-003,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-001,SEC-T01,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-001,API-T01,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-001,UCS-T01,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-001,UX-AC01,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-001,iam.users,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-001,iam.sessions,uses_table,CANDIDATE,05: table purpose / RTM mapping
+UC-002,US-002,realized_by,CANDIDATE,06/07: ID and purpose match
+US-002,AUTH-03,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-002,API-OP-004,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-002,SEC-T02,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-002,UX-AC03,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-002,iam.sessions,uses_table,CANDIDATE,05: table purpose / RTM mapping
+UC-003,US-003,realized_by,CANDIDATE,06/07: ID and purpose match
+US-003,AUTH-02,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-003,API-OP-008,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-003,API-OP-012,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-003,API-OP-003,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-003,UCS-T02,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-003,API-T03,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-003,DB-T01,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-003,UX-AC02,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-003,iam.memberships,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-003,iam.membership_roles,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-003,iam.sessions,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-003,organization.organizations,uses_table,CANDIDATE,05: table purpose / RTM mapping
+UC-004,US-004,realized_by,CANDIDATE,06/07: ID and purpose match
+US-004,ADM-01,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-004,ORG-01,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-004,API-OP-008,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-004,API-OP-009,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-004,API-OP-010,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-004,API-OP-011,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-004,QA-T07,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-004,DB-T01,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-004,DB-T03,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-004,organization.organizations,uses_table,CANDIDATE,05: table purpose / RTM mapping
+UC-005,US-005,realized_by,CANDIDATE,06/07: ID and purpose match
+US-005,ORG-02,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-005,API-OP-013,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-005,API-OP-014,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-005,API-OP-015,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-005,QA-T07,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-005,DB-T03,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-005,organization.departments,uses_table,CANDIDATE,05: table purpose / RTM mapping
+UC-006,US-006,realized_by,CANDIDATE,06/07: ID and purpose match
+US-006,ADM-02,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-006,ORG-03,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-006,API-OP-016,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-006,API-OP-017,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-006,API-OP-018,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-006,API-OP-021,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-006,API-OP-022,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-006,API-OP-023,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-006,QA-T07,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-006,SEC-T05,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-006,API-T20,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-006,iam.users,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-006,iam.memberships,uses_table,CANDIDATE,05: table purpose / RTM mapping
+UC-007,US-007,realized_by,CANDIDATE,06/07: ID and purpose match
+US-007,ADM-02,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-007,ORG-03,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-007,API-OP-019,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-007,API-OP-020,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-007,API-OP-024,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-007,UCS-T03,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-007,SEC-T05,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-007,UX-AC37,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-007,iam.roles,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-007,iam.permissions,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-007,iam.role_permissions,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-007,iam.platform_roles,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-007,iam.membership_roles,uses_table,CANDIDATE,05: table purpose / RTM mapping
+UC-008,US-008,realized_by,CANDIDATE,06/07: ID and purpose match
+US-008,ADM-03,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-008,API-OP-025,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-008,API-OP-026,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-008,API-OP-027,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-008,API-OP-028,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-008,API-OP-029,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-008,API-OP-030,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-008,API-OP-031,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-008,API-OP-032,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-008,UCS-T04,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-008,API-T21,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-008,DB-T06,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-008,DB-T18,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-008,SEC-T23,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-008,RES-AC26,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-008,UX-AC29,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-008,catalog.frameworks,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-008,catalog.framework_versions,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-008,catalog.functions,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-008,catalog.categories,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-008,catalog.subcategories,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-008,catalog.methodology_versions,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-008,catalog.instrument_versions,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-008,catalog.questions,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-008,catalog.question_prompts,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-008,catalog.rubric_criteria,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-008,catalog.recommendation_rules,uses_table,CANDIDATE,05: table purpose / RTM mapping
+UC-009,US-009,realized_by,CANDIDATE,06/07: ID and purpose match
+US-009,CAT-01,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-009,ASM-06,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-009,API-OP-025,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-009,API-OP-026,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-009,API-OP-027,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-009,API-OP-028,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-009,API-OP-029,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-009,API-OP-043,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-009,API-OP-044,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-009,QA-T08,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-009,DB-T18,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-009,catalog.frameworks,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-009,catalog.framework_versions,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-009,catalog.functions,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-009,catalog.categories,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-009,catalog.subcategories,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-009,catalog.instrument_versions,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-009,catalog.questions,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-009,catalog.question_prompts,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-009,catalog.rubric_criteria,uses_table,CANDIDATE,05: table purpose / RTM mapping
+UC-010,US-010,realized_by,CANDIDATE,06/07: ID and purpose match
+US-010,ASM-01,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-010,ASM-02,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-010,ASM-03,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-010,ASM-04,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-010,API-OP-033,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-010,API-OP-034,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-010,API-OP-035,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-010,API-OP-036,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-010,API-OP-037,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-010,API-OP-038,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-010,API-OP-028,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-010,API-OP-013,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-010,QA-T08,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-010,UX-AC04,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-010,assessment.assessments,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-010,assessment.assessment_revisions,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-010,assessment.revision_departments,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-010,assessment.assessment_units,uses_table,CANDIDATE,05: table purpose / RTM mapping
+UC-011,US-011,realized_by,CANDIDATE,06/07: ID and purpose match
+US-011,ASM-05,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-011,API-OP-039,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-011,API-OP-040,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-011,API-OP-041,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-011,API-OP-021,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-011,QA-T08,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-011,SEC-T05,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-011,assessment.assessment_assignments,uses_table,CANDIDATE,05: table purpose / RTM mapping
+UC-012,US-012,realized_by,CANDIDATE,06/07: ID and purpose match
+US-012,ASM-04,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-012,ASM-06,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-012,API-OP-037,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-012,API-OP-042,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-012,API-OP-043,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-012,QA-T08,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-012,QA-T09,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-012,UX-AC05,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-012,assessment.assessment_revisions,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-012,assessment.assessment_units,uses_table,CANDIDATE,05: table purpose / RTM mapping
+UC-013,US-013,realized_by,CANDIDATE,06/07: ID and purpose match
+US-013,ASM-06,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-013,ASM-07,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-013,API-OP-044,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-013,API-OP-045,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-013,API-OP-046,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-013,API-OP-047,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-013,UCS-T05,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-013,UCS-T06,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-013,API-T04,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-013,API-T05,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-013,QA-T01,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-013,SES-AC01,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-013,SES-AC02,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-013,SES-AC03,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-013,UX-AC06,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-013,UX-AC07,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-013,UX-AC08,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-013,UX-AC09,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-013,UX-AC36,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-013,assessment.responses,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-013,assessment.criterion_checks,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-013,assessment.response_history,uses_table,CANDIDATE,05: table purpose / RTM mapping
+UC-014,US-014,realized_by,CANDIDATE,06/07: ID and purpose match
+US-014,ASM-08,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-014,API-OP-044,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-014,API-OP-050,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-014,API-OP-052,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-014,UCS-T07,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-014,API-T06,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-014,SES-AC04,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-014,UX-AC10,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-014,assessment.assessment_units,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-014,assessment.responses,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-014,assessment.response_history,uses_table,CANDIDATE,05: table purpose / RTM mapping
+UC-015,US-015,realized_by,CANDIDATE,06/07: ID and purpose match
+US-015,ASM-08,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-015,API-OP-044,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-015,API-OP-051,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-015,UCS-T07,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-015,API-T06,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-015,SES-AC05,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-015,assessment.assessment_units,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-015,assessment.responses,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-015,assessment.response_history,uses_table,CANDIDATE,05: table purpose / RTM mapping
+UC-016,US-016,realized_by,CANDIDATE,06/07: ID and purpose match
+US-016,EVD-01,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-016,EVD-02,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-016,API-OP-056,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-016,API-OP-057,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-016,API-OP-058,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-016,API-OP-059,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-016,SEC-T11,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-016,API-T09,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-016,EMM-T07,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-016,EMM-T13,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-016,UX-AC12,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-016,UX-AC13,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-016,evidence.evidence_items,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-016,evidence.evidence_files,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-016,evidence.evidence_links,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-016,system.jobs,uses_table,CANDIDATE,05: table purpose / RTM mapping
+UC-017,US-017,realized_by,CANDIDATE,06/07: ID and purpose match
+US-017,EVD-03,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-017,API-OP-059,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-017,API-OP-061,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-017,API-OP-062,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-017,UCS-T08,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-017,EMM-T01,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-017,EMM-T18,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-017,UX-AC14,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-017,evidence.evidence_reviews,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-017,evidence.evidence_links,uses_table,CANDIDATE,05: table purpose / RTM mapping
+UC-018,US-018,realized_by,CANDIDATE,06/07: ID and purpose match
+US-018,EVD-04,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-018,API-OP-056,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-018,API-OP-063,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-018,API-OP-064,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-018,UCS-T09,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-018,UCS-T10,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-018,API-T10,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-018,EMM-T02,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-018,EMM-T03,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-018,EMM-T04,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-018,EMM-T06,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-018,EMM-T08,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-018,EMM-T09,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-018,EMM-T10,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-018,EMM-T19,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-018,EMM-T20,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-018,SES-AC08,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-018,UX-AC15,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-018,evidence.unit_reviews,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-018,assessment.criterion_checks,uses_table,CANDIDATE,05: table purpose / RTM mapping
+UC-019,US-019,realized_by,CANDIDATE,06/07: ID and purpose match
+US-019,ASM-09,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-019,API-OP-053,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-019,API-OP-054,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-019,API-OP-055,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-019,API-OP-043,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-019,QA-T05,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-019,SES-AC09,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-019,UX-AC11,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-019,assessment.targets,uses_table,CANDIDATE,05: table purpose / RTM mapping
+UC-020,US-020,realized_by,CANDIDATE,06/07: ID and purpose match
+US-020,ANA-02,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-020,API-OP-067,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-020,MM-T01,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-020,MM-T02,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-020,MM-T03,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-020,MM-T04,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-020,MM-T05,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-020,MM-T06,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-020,MM-T11,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-020,MM-T13,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-020,API-T11,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-020,QA-T02,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-020,QA-T03,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-020,QA-T04,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-020,SES-AC06,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-020,SES-AC07,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-020,SES-AC11,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-020,SES-AC12,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-020,SES-AC13,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-020,SES-AC20,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-020,UX-AC16,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-020,UX-AC17,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-020,analysis.result_snapshots,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-020,analysis.aggregate_results,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-020,analysis.unit_results,uses_table,CANDIDATE,05: table purpose / RTM mapping
+UC-021,US-021,realized_by,CANDIDATE,06/07: ID and purpose match
+US-021,ANA-03,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-021,API-OP-068,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-021,API-OP-069,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-021,MM-T07,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-021,MM-T08,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-021,MM-T09,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-021,MM-T10,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-021,UCS-T12,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-021,UCS-T21,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-021,QA-T05,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-021,SES-AC10,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-021,RES-AC09,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-021,RES-AC16,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-021,UX-AC19,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-021,analysis.unit_results,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-021,assessment.targets,uses_table,CANDIDATE,05: table purpose / RTM mapping
+UC-022,US-022,realized_by,CANDIDATE,06/07: ID and purpose match
+US-022,REC-01,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-022,API-OP-073,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-022,API-OP-074,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-022,RES-AC01,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-022,RES-AC02,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-022,RES-AC03,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-022,RES-AC04,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-022,RES-AC05,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-022,RES-AC06,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-022,RES-AC07,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-022,RES-AC08,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-022,RES-AC09,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-022,RES-AC10,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-022,RES-AC11,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-022,RES-AC12,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-022,RES-AC13,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-022,RES-AC14,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-022,RES-AC15,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-022,RES-AC18,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-022,RES-AC19,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-022,RES-AC20,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-022,RES-AC21,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-022,RES-AC22,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-022,RES-AC23,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-022,RES-AC29,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-022,UX-AC21,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-022,UX-AC38,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-022,catalog.recommendation_rules,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-022,analysis.recommendations,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-022,analysis.recommendation_revisions,uses_table,CANDIDATE,05: table purpose / RTM mapping
+UC-023,US-023,realized_by,CANDIDATE,06/07: ID and purpose match
+US-023,REC-02,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-023,REC-03,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-023,API-OP-073,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-023,API-OP-075,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-023,API-OP-076,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-023,API-OP-077,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-023,RES-AC14,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-023,RES-AC16,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-023,RES-AC17,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-023,RES-AC19,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-023,RES-AC20,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-023,RES-AC27,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-023,UX-AC22,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-023,UX-AC23,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-023,analysis.recommendations,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-023,analysis.recommendation_revisions,uses_table,CANDIDATE,05: table purpose / RTM mapping
+UC-024,US-024,realized_by,CANDIDATE,06/07: ID and purpose match
+US-024,LIF-01,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-024,API-OP-078,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-024,QA-T10,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-024,assessment.assessment_revisions,uses_table,CANDIDATE,05: table purpose / RTM mapping
+UC-025,US-025,realized_by,CANDIDATE,06/07: ID and purpose match
+US-025,LIF-01,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-025,API-OP-079,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-025,QA-T10,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-025,assessment.assessment_revisions,uses_table,CANDIDATE,05: table purpose / RTM mapping
+UC-026,US-026,realized_by,CANDIDATE,06/07: ID and purpose match
+US-026,LIF-01,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-026,API-OP-080,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-026,API-OP-081,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-026,UCS-T13,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-026,UCS-T14,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-026,DB-T07,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-026,DB-T16,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-026,API-T12,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-026,EMM-T14,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-026,SES-AC15,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-026,SES-AC17,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-026,SES-AC19,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-026,RES-AC24,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-026,UX-AC24,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-026,UX-AC25,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-026,assessment.assessment_revisions,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-026,analysis.result_snapshots,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-026,analysis.aggregate_results,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-026,analysis.unit_results,uses_table,CANDIDATE,05: table purpose / RTM mapping
+UC-027,US-027,realized_by,CANDIDATE,06/07: ID and purpose match
+US-027,LIF-02,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-027,API-OP-082,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-027,DB-T08,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-027,QA-T10,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-027,assessment.assessment_revisions,uses_table,CANDIDATE,05: table purpose / RTM mapping
+UC-028,US-028,realized_by,CANDIDATE,06/07: ID and purpose match
+US-028,LIF-02,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-028,ASM-03,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-028,API-OP-083,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-028,API-OP-036,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-028,API-OP-037,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-028,UCS-T15,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-028,API-T13,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-028,MM-T12,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-028,EMM-T15,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-028,SES-AC14,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-028,RES-AC25,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-028,UX-AC26,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-028,assessment.assessment_revisions,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-028,assessment.assessment_units,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-028,assessment.response_history,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-028,analysis.result_snapshots,uses_table,CANDIDATE,05: table purpose / RTM mapping
+UC-029,US-029,realized_by,CANDIDATE,06/07: ID and purpose match
+US-029,ANA-01,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-029,API-OP-070,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-029,QA-T10,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-029,QA-T13,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-029,UX-AC16,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-029,UX-AC17,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-029,UX-AC40,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-029,analysis.result_snapshots,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-029,analysis.aggregate_results,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-029,analysis.unit_results,uses_table,CANDIDATE,05: table purpose / RTM mapping
+UC-030,US-030,realized_by,CANDIDATE,06/07: ID and purpose match
+US-030,ANA-02,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-030,API-OP-071,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-030,UCS-T16,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-030,API-T17,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-030,QA-T16,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-030,UX-AC18,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-030,UX-AC33,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-030,analysis.aggregate_results,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-030,analysis.unit_results,uses_table,CANDIDATE,05: table purpose / RTM mapping
+UC-031,US-031,realized_by,CANDIDATE,06/07: ID and purpose match
+US-031,REP-01,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-031,API-OP-084,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-031,UCS-T17,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-031,API-T14,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-031,QA-T14,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-031,RES-AC28,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-031,reporting.reports,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-031,system.jobs,uses_table,CANDIDATE,05: table purpose / RTM mapping
+UC-032,US-032,realized_by,CANDIDATE,06/07: ID and purpose match
+US-032,REP-01,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-032,API-OP-085,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-032,API-OP-086,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-032,API-OP-087,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-032,API-OP-088,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-032,API-OP-095,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-032,UCS-T18,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-032,API-T15,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-032,DB-T17,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-032,UX-AC27,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-032,UX-AC28,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-032,reporting.reports,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-032,system.jobs,uses_table,CANDIDATE,05: table purpose / RTM mapping
+UC-033,US-033,realized_by,CANDIDATE,06/07: ID and purpose match
+US-033,ANA-04,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-033,API-OP-072,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-033,UCS-T19,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-033,QA-T06,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-033,SES-AC18,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-033,UX-AC20,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-033,analysis.result_snapshots,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-033,analysis.aggregate_results,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-033,analysis.unit_results,uses_table,CANDIDATE,05: table purpose / RTM mapping
+UC-034,US-034,realized_by,CANDIDATE,06/07: ID and purpose match
+US-034,AUD-01,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-034,ADM-05,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-034,API-OP-093,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-034,API-OP-094,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-034,DB-T15,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-034,SEC-T17,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-034,QA-T11,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-034,audit.events,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-034,audit.platform_events,uses_table,CANDIDATE,05: table purpose / RTM mapping
+UC-035,US-035,realized_by,CANDIDATE,06/07: ID and purpose match
+US-035,AUTH-03,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-035,ADM-04,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-035,ORG-01,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-035,API-OP-006,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-035,API-OP-007,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-035,API-OP-089,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-035,API-OP-090,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-035,API-OP-091,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-035,API-OP-092,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-035,QA-T17,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-035,UX-AC34,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-035,system.instance_settings,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-035,system.organization_settings,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-035,iam.users,uses_table,CANDIDATE,05: table purpose / RTM mapping
+UC-036,US-036,realized_by,CANDIDATE,06/07: ID and purpose match
+US-036,EVD-02,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-036,EVD-03,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-036,API-OP-056,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-036,API-OP-059,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-036,API-OP-060,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-036,SEC-T12,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-036,EMM-T05,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-036,EMM-T11,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-036,UX-AC28,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-036,evidence.evidence_items,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-036,evidence.evidence_files,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-036,evidence.evidence_links,uses_table,CANDIDATE,05: table purpose / RTM mapping
+UC-037,US-037,realized_by,CANDIDATE,06/07: ID and purpose match
+UC-038,US-038,realized_by,CANDIDATE,06/07: ID and purpose match
+UC-039,US-039,realized_by,CANDIDATE,06/07: ID and purpose match
+UC-040,US-040,realized_by,CANDIDATE,06/07: ID and purpose match
+UC-002,US-041,realized_by,CANDIDATE,06/07: ID and purpose match
+US-041,AUTH-01,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-041,API-OP-005,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-041,SEC-T01,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-041,iam.users,uses_table,CANDIDATE,05: table purpose / RTM mapping
+UC-013,US-042,realized_by,CANDIDATE,06/07: ID and purpose match
+US-042,ASM-07,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-042,API-OP-048,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-042,API-OP-049,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-042,QA-T09,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-042,UCS-T05,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-042,assessment.response_history,uses_table,CANDIDATE,05: table purpose / RTM mapping
+UC-031,US-043,realized_by,CANDIDATE,06/07: ID and purpose match
+US-043,REP-01,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-043,API-OP-084,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-043,API-OP-085,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-043,API-OP-087,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-043,API-T23,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-043,SEC-T16,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-043,QA-T11,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-043,reporting.reports,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-043,system.jobs,uses_table,CANDIDATE,05: table purpose / RTM mapping
+UC-036,US-044,realized_by,CANDIDATE,06/07: ID and purpose match
+US-044,EVD-02,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-044,EVD-05,presented_in,CANDIDATE,13: screen inventory / RTM mapping
+US-044,API-OP-065,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-044,API-OP-066,uses_api,CANDIDATE,08: operation catalog / RTM mapping
+US-044,UCS-T20,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-044,DB-T20,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-044,SEC-T13,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-044,API-T18,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-044,EMM-T12,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-044,EMM-T16,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-044,UX-AC39,verified_by,CANDIDATE,10 / 03.3–03.5 / 13: RTM mapping
+US-044,evidence.evidence_items,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-044,evidence.evidence_files,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-044,evidence.evidence_links,uses_table,CANDIDATE,05: table purpose / RTM mapping
+US-044,system.jobs,uses_table,CANDIDATE,05: table purpose / RTM mapping
+AUTH-01,API-OP-001,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+AUTH-01,API-OP-002,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+AUTH-01,API-OP-005,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+AUTH-02,API-OP-003,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+AUTH-02,API-OP-008,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+AUTH-02,API-OP-012,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+AUTH-03,API-OP-004,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+AUTH-03,API-OP-006,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+AUTH-03,API-OP-007,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ORG-01,API-OP-010,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ORG-01,API-OP-011,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ORG-01,API-OP-091,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ORG-01,API-OP-092,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ORG-02,API-OP-013,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ORG-02,API-OP-014,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ORG-02,API-OP-015,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ORG-03,API-OP-020,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ORG-03,API-OP-021,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ORG-03,API-OP-022,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ORG-03,API-OP-023,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ORG-03,API-OP-024,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+CAT-01,API-OP-025,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+CAT-01,API-OP-026,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+CAT-01,API-OP-027,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+CAT-01,API-OP-028,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+CAT-01,API-OP-029,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ASM-01,API-OP-033,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ASM-02,API-OP-034,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ASM-02,API-OP-028,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ASM-02,API-OP-013,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ASM-02,API-OP-021,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ASM-03,API-OP-035,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ASM-03,API-OP-036,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ASM-04,API-OP-037,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ASM-04,API-OP-038,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ASM-04,API-OP-042,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ASM-05,API-OP-039,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ASM-05,API-OP-040,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ASM-05,API-OP-041,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ASM-05,API-OP-021,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ASM-06,API-OP-043,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ASM-07,API-OP-044,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ASM-07,API-OP-045,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ASM-07,API-OP-046,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ASM-07,API-OP-047,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ASM-07,API-OP-048,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ASM-07,API-OP-049,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ASM-08,API-OP-044,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ASM-08,API-OP-050,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ASM-08,API-OP-051,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ASM-08,API-OP-052,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ASM-09,API-OP-043,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ASM-09,API-OP-053,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ASM-09,API-OP-054,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ASM-09,API-OP-055,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+EVD-01,API-OP-043,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+EVD-01,API-OP-056,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+EVD-02,API-OP-056,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+EVD-02,API-OP-057,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+EVD-02,API-OP-058,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+EVD-02,API-OP-059,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+EVD-02,API-OP-060,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+EVD-02,API-OP-065,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+EVD-03,API-OP-059,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+EVD-03,API-OP-060,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+EVD-03,API-OP-061,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+EVD-03,API-OP-062,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+EVD-04,API-OP-056,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+EVD-04,API-OP-063,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+EVD-04,API-OP-064,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+EVD-05,API-OP-059,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+EVD-05,API-OP-066,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ANA-01,API-OP-037,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ANA-01,API-OP-070,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ANA-02,API-OP-067,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ANA-02,API-OP-071,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ANA-03,API-OP-068,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ANA-03,API-OP-069,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ANA-04,API-OP-033,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ANA-04,API-OP-072,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+REC-01,API-OP-073,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+REC-01,API-OP-074,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+REC-02,API-OP-073,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+REC-02,API-OP-076,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+REC-02,API-OP-077,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+REC-03,API-OP-043,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+REC-03,API-OP-068,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+REC-03,API-OP-075,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+LIF-01,API-OP-078,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+LIF-01,API-OP-079,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+LIF-01,API-OP-080,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+LIF-01,API-OP-081,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+LIF-02,API-OP-036,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+LIF-02,API-OP-037,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+LIF-02,API-OP-082,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+LIF-02,API-OP-083,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+REP-01,API-OP-084,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+REP-01,API-OP-085,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+REP-01,API-OP-086,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+REP-01,API-OP-087,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+REP-01,API-OP-088,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+REP-01,API-OP-095,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+AUD-01,API-OP-093,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ADM-01,API-OP-008,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ADM-01,API-OP-009,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ADM-02,API-OP-016,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ADM-02,API-OP-017,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ADM-02,API-OP-018,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ADM-02,API-OP-019,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ADM-02,API-OP-020,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ADM-03,API-OP-025,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ADM-03,API-OP-026,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ADM-03,API-OP-027,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ADM-03,API-OP-028,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ADM-03,API-OP-029,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ADM-03,API-OP-030,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ADM-03,API-OP-031,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ADM-03,API-OP-032,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ADM-04,API-OP-089,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ADM-04,API-OP-090,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+ADM-05,API-OP-094,calls_api,CANDIDATE,13: prior proposed screen mapping / 08 exact operation
+EN-001,system.jobs,supports_table,CANDIDATE,07:§10 / RTM mapping
+EN-001,DB-T14,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-001,QA-T12,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-001,SEC-T19,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-001,SYS-01,supports_screen,CANDIDATE,07:§10 / RTM mapping
+EN-002,iam.permissions,supports_table,CANDIDATE,07:§10 / RTM mapping
+EN-002,iam.role_permissions,supports_table,CANDIDATE,07:§10 / RTM mapping
+EN-002,audit.events,supports_table,CANDIDATE,07:§10 / RTM mapping
+EN-002,audit.platform_events,supports_table,CANDIDATE,07:§10 / RTM mapping
+EN-002,DB-T01,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-002,DB-T02,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-002,DB-T03,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-002,DB-T11,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-002,SEC-T03,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-002,SEC-T04,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-002,SEC-T05,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-002,SEC-T06,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-002,API-T02,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-002,API-T03,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-002,API-T19,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-002,API-T20,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-002,UX-AC30,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-002,UX-AC37,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-002,SES-AC16,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-002,RES-AC20,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-002,EMM-T11,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-002,SYS-01,supports_screen,CANDIDATE,07:§10 / RTM mapping
+EN-003,SEC-T20,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-003,QA-T12,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-004,catalog.instrument_versions,supports_table,CANDIDATE,07:§10 / RTM mapping
+EN-004,catalog.rubric_criteria,supports_table,CANDIDATE,07:§10 / RTM mapping
+EN-004,catalog.recommendation_rules,supports_table,CANDIDATE,07:§10 / RTM mapping
+EN-004,DB-T06,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-004,DB-T18,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-004,SEC-T23,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-004,RES-AC26,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-004,UCS-T04,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-004,ADM-03,supports_screen,CANDIDATE,07:§10 / RTM mapping
+EN-005,system.jobs,supports_table,CANDIDATE,07:§10 / RTM mapping
+EN-005,system.idempotency_keys,supports_table,CANDIDATE,07:§10 / RTM mapping
+EN-005,evidence.evidence_files,supports_table,CANDIDATE,07:§10 / RTM mapping
+EN-005,reporting.reports,supports_table,CANDIDATE,07:§10 / RTM mapping
+EN-005,DB-T12,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-005,DB-T13,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-005,API-T08,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-005,API-T24,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-005,SEC-T11,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-005,SEC-T15,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-005,SEC-T16,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-006,analysis.aggregate_results,supports_table,CANDIDATE,07:§10 / RTM mapping
+EN-006,analysis.unit_results,supports_table,CANDIDATE,07:§10 / RTM mapping
+EN-006,analysis.result_snapshots,supports_table,CANDIDATE,07:§10 / RTM mapping
+EN-006,MM-T01,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-006,MM-T02,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-006,MM-T03,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-006,MM-T04,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-006,MM-T05,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-006,MM-T06,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-006,MM-T07,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-006,MM-T08,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-006,MM-T09,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-006,MM-T10,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-006,MM-T11,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-006,MM-T12,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-006,MM-T13,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-006,QA-T01,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-006,QA-T02,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-006,QA-T03,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-006,QA-T04,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-006,QA-T05,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-006,QA-T06,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-007,system.jobs,supports_table,CANDIDATE,07:§10 / RTM mapping
+EN-007,audit.events,supports_table,CANDIDATE,07:§10 / RTM mapping
+EN-007,DB-T14,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-007,SEC-T21,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-007,SEC-T22,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-007,EMM-T17,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-007,QA-T15,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-007,SYS-01,supports_screen,CANDIDATE,07:§10 / RTM mapping
+EN-008,SEC-T24,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-008,API-T22,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-008,SEC-T07,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-008,SEC-T08,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-008,SEC-T09,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-008,SEC-T10,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-008,SYS-01,supports_screen,CANDIDATE,07:§10 / RTM mapping
+EN-009,QA-T13,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-009,QA-T14,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-009,QA-T15,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-009,QA-T16,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-009,QA-T17,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-009,UX-AC31,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-009,UX-AC32,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-009,UX-AC33,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-009,UX-AC35,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-009,SYS-01,supports_screen,CANDIDATE,07:§10 / RTM mapping
+EN-010,catalog.instrument_versions,supports_table,CANDIDATE,07:§10 / RTM mapping
+EN-010,QA-T18,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-010,QA-T19,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-010,QA-T20,verified_by,CANDIDATE,07:§10 / RTM mapping
+EN-007,API-OP-096,uses_api,CANDIDATE,08:§7.11 / operational
+EN-007,API-OP-097,uses_api,CANDIDATE,08:§7.11 / operational
+SEC-01,SEC-T01,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-01,API-T01,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-02,SEC-T01,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-02,UCS-T01,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-03,SEC-T02,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-03,UX-AC03,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-04,SEC-T03,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-04,API-T02,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-05,SEC-T04,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-05,SEC-T05,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-05,API-T03,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-05,API-T04,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-05,API-T20,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-05,UX-AC30,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-06,SEC-T06,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-06,DB-T01,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-06,DB-T02,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-06,DB-T03,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-06,DB-T11,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-07,SEC-T05,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-07,UCS-T03,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-07,API-T20,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-08,SEC-T07,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-08,API-T05,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-08,API-T19,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-09,SEC-T08,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-10,SEC-T09,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-11,SEC-T10,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-11,SEC-T22,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-12,SEC-T10,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-13,SEC-T11,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-13,DB-T13,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-13,EMM-T13,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-14,SEC-T12,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-14,API-T09,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-14,UCS-T08,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-15,SEC-T13,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-15,DB-T20,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-15,API-T18,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-16,SEC-T14,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-16,DB-T07,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-16,DB-T08,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-16,API-T12,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-17,SEC-T15,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-17,API-T07,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-17,API-T08,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-17,API-T24,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-18,SEC-T16,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-18,API-T14,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-18,API-T15,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-18,API-T23,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-19,SEC-T17,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-19,DB-T15,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-20,SEC-T18,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-20,QA-T13,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-21,SEC-T19,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-22,SEC-T20,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-23,SEC-T21,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-24,SEC-T22,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-24,DB-T14,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-25,SEC-T23,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-25,DB-T06,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-25,DB-T18,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+SEC-26,SEC-T24,verified_by,CANDIDATE,09: control and test purpose / RTM mapping
+RF-06,BR-EV-001,constrained_by,DOCUMENTED_GROUP_CONTEXT,03.3:L1355–1369
+BR-EV-001,SES-AC08,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+BR-EV-001,RES-AC27,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+RF-06,BR-EV-002,constrained_by,DOCUMENTED_GROUP_CONTEXT,03.3:L1355–1369
+BR-EV-002,EMM-T01,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+RF-06,BR-EV-003,constrained_by,DOCUMENTED_GROUP_CONTEXT,03.3:L1355–1369
+BR-EV-003,EMM-T02,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+RF-06,BR-EV-004,constrained_by,DOCUMENTED_GROUP_CONTEXT,03.3:L1355–1369
+BR-EV-004,SEC-T05,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+RF-06,BR-EV-005,constrained_by,DOCUMENTED_GROUP_CONTEXT,03.3:L1355–1369
+BR-EV-005,EMM-T20,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+RF-06,BR-EV-006,constrained_by,DOCUMENTED_GROUP_CONTEXT,03.3:L1355–1369
+BR-EV-006,EMM-T11,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+RF-06,BR-EV-007,constrained_by,DOCUMENTED_GROUP_CONTEXT,03.3:L1355–1369
+BR-EV-007,EMM-T17,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+RF-06,BR-EV-008,constrained_by,DOCUMENTED_GROUP_CONTEXT,03.3:L1355–1369
+BR-EV-008,EMM-T18,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+RF-06,BR-EV-009,constrained_by,DOCUMENTED_GROUP_CONTEXT,03.3:L1355–1369
+BR-EV-009,EMM-T04,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+BR-EV-009,EMM-T05,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+BR-EV-009,EMM-T12,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+RF-06,BR-EV-010,constrained_by,DOCUMENTED_GROUP_CONTEXT,03.3:L1355–1369
+BR-EV-010,QA-T04,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+BR-EV-010,SES-AC08,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+RF-06,BR-EV-011,constrained_by,DOCUMENTED_GROUP_CONTEXT,03.3:L1355–1369
+BR-EV-011,UCS-T13,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+BR-EV-011,DB-T16,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+RF-06,BR-EV-012,constrained_by,DOCUMENTED_GROUP_CONTEXT,03.3:L1355–1369
+BR-EV-012,EMM-T16,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+BR-EV-012,DB-T20,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+RF-06,BR-EV-013,constrained_by,DOCUMENTED_GROUP_CONTEXT,03.3:L1355–1369
+BR-EV-013,EMM-T15,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+BR-EV-013,SES-AC14,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+RF-06,BR-EV-014,constrained_by,DOCUMENTED_GROUP_CONTEXT,03.3:L1355–1369
+BR-EV-014,EMM-T02,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+BR-EV-014,QA-T04,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+RF-06,BR-EV-015,constrained_by,DOCUMENTED_GROUP_CONTEXT,03.3:L1355–1369
+BR-EV-015,SES-AC03,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+BR-EV-015,EMM-T08,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+RF-10,BR-REC-001,constrained_by,DOCUMENTED_GROUP_CONTEXT,03.5:L1414–1431
+BR-REC-001,RES-AC12,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+RF-10,BR-REC-002,constrained_by,DOCUMENTED_GROUP_CONTEXT,03.5:L1414–1431
+BR-REC-002,RES-AC07,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+BR-REC-002,RES-AC26,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+RF-10,BR-REC-003,constrained_by,DOCUMENTED_GROUP_CONTEXT,03.5:L1414–1431
+BR-REC-003,RES-AC01,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+BR-REC-003,RES-AC02,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+RF-10,BR-REC-004,constrained_by,DOCUMENTED_GROUP_CONTEXT,03.5:L1414–1431
+BR-REC-004,RES-AC04,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+RF-10,BR-REC-005,constrained_by,DOCUMENTED_GROUP_CONTEXT,03.5:L1414–1431
+BR-REC-005,RES-AC05,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+RF-10,BR-REC-006,constrained_by,DOCUMENTED_GROUP_CONTEXT,03.5:L1414–1431
+BR-REC-006,RES-AC03,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+RF-10,BR-REC-007,constrained_by,DOCUMENTED_GROUP_CONTEXT,03.5:L1414–1431
+BR-REC-007,RES-AC09,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+BR-REC-007,RES-AC16,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+RF-10,BR-REC-008,constrained_by,DOCUMENTED_GROUP_CONTEXT,03.5:L1414–1431
+BR-REC-008,RES-AC16,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+RF-10,BR-REC-009,constrained_by,DOCUMENTED_GROUP_CONTEXT,03.5:L1414–1431
+BR-REC-009,RES-AC13,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+BR-REC-009,RES-AC22,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+RF-10,BR-REC-010,constrained_by,DOCUMENTED_GROUP_CONTEXT,03.5:L1414–1431
+BR-REC-010,RES-AC15,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+BR-REC-010,RES-AC18,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+BR-REC-010,RES-AC19,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+RF-10,BR-REC-011,constrained_by,DOCUMENTED_GROUP_CONTEXT,03.5:L1414–1431
+BR-REC-011,RES-AC14,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+BR-REC-011,RES-AC17,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+RF-10,BR-REC-012,constrained_by,DOCUMENTED_GROUP_CONTEXT,03.5:L1414–1431
+BR-REC-012,RES-AC19,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+RF-10,BR-REC-013,constrained_by,DOCUMENTED_GROUP_CONTEXT,03.5:L1414–1431
+BR-REC-013,RES-AC27,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+RF-10,BR-REC-014,constrained_by,DOCUMENTED_GROUP_CONTEXT,03.5:L1414–1431
+BR-REC-014,UCS-T21,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+RF-10,BR-REC-015,constrained_by,DOCUMENTED_GROUP_CONTEXT,03.5:L1414–1431
+BR-REC-015,RES-AC25,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+RF-10,BR-REC-016,constrained_by,DOCUMENTED_GROUP_CONTEXT,03.5:L1414–1431
+BR-REC-016,RES-AC07,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+BR-REC-016,RES-AC26,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+RF-10,BR-REC-017,constrained_by,DOCUMENTED_GROUP_CONTEXT,03.5:L1414–1431
+BR-REC-017,RES-AC23,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+RF-10,BR-REC-018,constrained_by,DOCUMENTED_GROUP_CONTEXT,03.5:L1414–1431
+BR-REC-018,RES-AC20,verified_by,CANDIDATE,RTM semantic mapping; check full assertions
+US-020,SES-TASK-01,implemented_by,CANDIDATE,03.4/03.5 task catalog / RTM mapping
+US-013,SES-TASK-02,implemented_by,CANDIDATE,03.4/03.5 task catalog / RTM mapping
+US-013,SES-TASK-03,implemented_by,CANDIDATE,03.4/03.5 task catalog / RTM mapping
+US-020,SES-TASK-04,implemented_by,CANDIDATE,03.4/03.5 task catalog / RTM mapping
+US-020,SES-TASK-05,implemented_by,CANDIDATE,03.4/03.5 task catalog / RTM mapping
+US-020,SES-TASK-06,implemented_by,CANDIDATE,03.4/03.5 task catalog / RTM mapping
+US-021,SES-TASK-07,implemented_by,CANDIDATE,03.4/03.5 task catalog / RTM mapping
+US-020,SES-TASK-08,implemented_by,CANDIDATE,03.4/03.5 task catalog / RTM mapping
+US-020,SES-TASK-09,implemented_by,CANDIDATE,03.4/03.5 task catalog / RTM mapping
+US-013,SES-TASK-10,implemented_by,CANDIDATE,03.4/03.5 task catalog / RTM mapping
+US-018,SES-TASK-11,implemented_by,CANDIDATE,03.4/03.5 task catalog / RTM mapping
+US-026,SES-TASK-12,implemented_by,CANDIDATE,03.4/03.5 task catalog / RTM mapping
+US-026,SES-TASK-13,implemented_by,CANDIDATE,03.4/03.5 task catalog / RTM mapping
+US-020,SES-TASK-14,implemented_by,CANDIDATE,03.4/03.5 task catalog / RTM mapping
+US-020,SES-TASK-15,implemented_by,CANDIDATE,03.4/03.5 task catalog / RTM mapping
+US-033,SES-TASK-16,implemented_by,CANDIDATE,03.4/03.5 task catalog / RTM mapping
+US-026,SES-TASK-17,implemented_by,CANDIDATE,03.4/03.5 task catalog / RTM mapping
+US-029,SES-TASK-18,implemented_by,CANDIDATE,03.4/03.5 task catalog / RTM mapping
+US-022,RES-TASK-01,implemented_by,CANDIDATE,03.4/03.5 task catalog / RTM mapping
+US-008,RES-TASK-02,implemented_by,CANDIDATE,03.4/03.5 task catalog / RTM mapping
+US-022,RES-TASK-03,implemented_by,CANDIDATE,03.4/03.5 task catalog / RTM mapping
+US-022,RES-TASK-04,implemented_by,CANDIDATE,03.4/03.5 task catalog / RTM mapping
+US-022,RES-TASK-05,implemented_by,CANDIDATE,03.4/03.5 task catalog / RTM mapping
+US-021,RES-TASK-06,implemented_by,CANDIDATE,03.4/03.5 task catalog / RTM mapping
+US-022,RES-TASK-07,implemented_by,CANDIDATE,03.4/03.5 task catalog / RTM mapping
+US-022,RES-TASK-08,implemented_by,CANDIDATE,03.4/03.5 task catalog / RTM mapping
+US-023,RES-TASK-09,implemented_by,CANDIDATE,03.4/03.5 task catalog / RTM mapping
+US-023,RES-TASK-10,implemented_by,CANDIDATE,03.4/03.5 task catalog / RTM mapping
+US-022,RES-TASK-11,implemented_by,CANDIDATE,03.4/03.5 task catalog / RTM mapping
+US-022,RES-TASK-12,implemented_by,CANDIDATE,03.4/03.5 task catalog / RTM mapping
+US-022,RES-TASK-13,implemented_by,CANDIDATE,03.4/03.5 task catalog / RTM mapping
+US-026,RES-TASK-14,implemented_by,CANDIDATE,03.4/03.5 task catalog / RTM mapping
+US-023,RES-TASK-15,implemented_by,CANDIDATE,03.4/03.5 task catalog / RTM mapping
+US-031,RES-TASK-16,implemented_by,CANDIDATE,03.4/03.5 task catalog / RTM mapping
+US-022,RES-TASK-17,implemented_by,CANDIDATE,03.4/03.5 task catalog / RTM mapping
+US-022,RES-TASK-18,implemented_by,CANDIDATE,03.4/03.5 task catalog / RTM mapping
+US-013,DB-T04,verified_by,CANDIDATE,RTM corrective candidate; original test title
+US-013,DB-T05,verified_by,CANDIDATE,RTM corrective candidate; original test title
+US-018,DB-T09,verified_by,CANDIDATE,RTM corrective candidate; original test title
+US-020,DB-T10,verified_by,CANDIDATE,RTM corrective candidate; original test title
+US-031,DB-T19,verified_by,CANDIDATE,RTM corrective candidate; original test title
+US-020,UCS-T11,verified_by,CANDIDATE,RTM corrective candidate; original test title
+EN-002,API-T16,verified_by,CANDIDATE,RTM corrective candidate; original test title
+US-040,UCS-T22,verified_by,CANDIDATE,06:§16 / v2.0 follow-up

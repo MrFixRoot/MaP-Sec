@@ -1,0 +1,268 @@
+[
+  {
+    "id": "AUTH-01",
+    "title": "Acceso",
+    "group": "Autenticación",
+    "source": "13:L391",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "AUTH-02",
+    "title": "Selección de organización",
+    "group": "Autenticación",
+    "source": "13:L391",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "AUTH-03",
+    "title": "Preferencias",
+    "group": "Autenticación",
+    "source": "13:L391",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "ORG-01",
+    "title": "Organización",
+    "group": "Organización",
+    "source": "13:L391",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "ORG-02",
+    "title": "Departamentos",
+    "group": "Organización",
+    "source": "13:L391",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "ORG-03",
+    "title": "Membresías",
+    "group": "Organización",
+    "source": "13:L391",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "CAT-01",
+    "title": "Explorador de catálogo",
+    "group": "Catálogo",
+    "source": "13:L391",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "ASM-01",
+    "title": "Listado de evaluaciones",
+    "group": "Evaluaciones",
+    "source": "13:L391",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "ASM-02",
+    "title": "Crear evaluación",
+    "group": "Evaluaciones",
+    "source": "13:L391",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "ASM-03",
+    "title": "Historial de revisiones",
+    "group": "Evaluaciones",
+    "source": "13:L391",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "ASM-04",
+    "title": "Resumen y alcance",
+    "group": "Evaluaciones",
+    "source": "13:L391",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "ASM-05",
+    "title": "Asignaciones",
+    "group": "Evaluaciones",
+    "source": "13:L391",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "ASM-06",
+    "title": "Cuestionario",
+    "group": "Evaluaciones",
+    "source": "13:L391",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "ASM-07",
+    "title": "Rúbrica y calificación",
+    "group": "Evaluaciones",
+    "source": "13:L391",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "ASM-08",
+    "title": "Aplicabilidad",
+    "group": "Evaluaciones",
+    "source": "13:L391",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "ASM-09",
+    "title": "Perfil objetivo",
+    "group": "Evaluaciones",
+    "source": "13:L391",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "EVD-01",
+    "title": "Evidencias de revisión",
+    "group": "Evidencias",
+    "source": "13:L391",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "EVD-02",
+    "title": "Registro y vinculación",
+    "group": "Evidencias",
+    "source": "13:L391",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "EVD-03",
+    "title": "Revisión de evidencia",
+    "group": "Evidencias",
+    "source": "13:L391",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "EVD-04",
+    "title": "Suficiencia",
+    "group": "Evidencias",
+    "source": "13:L391",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "EVD-05",
+    "title": "Disposición de archivo",
+    "group": "Evidencias",
+    "source": "13:L391",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "ANA-01",
+    "title": "Dashboard",
+    "group": "Análisis",
+    "source": "13:L391",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "ANA-02",
+    "title": "Madurez y radar",
+    "group": "Análisis",
+    "source": "13:L391",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "ANA-03",
+    "title": "Brechas",
+    "group": "Análisis",
+    "source": "13:L391",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "ANA-04",
+    "title": "Comparaciones",
+    "group": "Análisis",
+    "source": "13:L391",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "REC-01",
+    "title": "Listado",
+    "group": "Recomendaciones",
+    "source": "13:L391",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "REC-02",
+    "title": "Revisión de recomendación",
+    "group": "Recomendaciones",
+    "source": "13:L391",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "REC-03",
+    "title": "Recomendación manual",
+    "group": "Recomendaciones",
+    "source": "13:L391",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "LIF-01",
+    "title": "Revisión y cierre",
+    "group": "Ciclo de vida",
+    "source": "13:L391",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "LIF-02",
+    "title": "Historial y rectificación",
+    "group": "Ciclo de vida",
+    "source": "13:L391",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "REP-01",
+    "title": "Generación e historial de informes",
+    "group": "Informes",
+    "source": "13:L391",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "AUD-01",
+    "title": "Auditoría organizacional",
+    "group": "Auditoría",
+    "source": "13:L391",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "ADM-01",
+    "title": "Organizaciones globales",
+    "group": "Administración",
+    "source": "13:L391",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "ADM-02",
+    "title": "Identidades globales",
+    "group": "Administración",
+    "source": "13:L391",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "ADM-03",
+    "title": "Administración de catálogo",
+    "group": "Administración",
+    "source": "13:L391",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "ADM-04",
+    "title": "Configuración global",
+    "group": "Administración",
+    "source": "13:L391",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "ADM-05",
+    "title": "Auditoría global",
+    "group": "Administración",
+    "source": "13:L391",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "SYS-01",
+    "title": "Estados de error y acceso",
+    "group": "Sistema",
+    "source": "13:L391",
+    "status": "CANDIDATE"
+  }
+]

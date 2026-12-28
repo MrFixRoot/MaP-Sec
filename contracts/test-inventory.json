@@ -1,0 +1,1690 @@
+[
+  {
+    "id": "API-T01",
+    "scenario": "Validación de callback OIDC",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "08:L1380 array 1",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "API-T02",
+    "scenario": "Protección CSRF",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "08:L1380 array 2",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "API-T03",
+    "scenario": "Aislamiento multi-tenant",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "08:L1380 array 3",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "API-T04",
+    "scenario": "Restricciones de calificación por rol",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "08:L1380 array 4",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "API-T05",
+    "scenario": "Validación de puntuaciones",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "08:L1380 array 5",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "API-T06",
+    "scenario": "Tratamiento de N/A",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "08:L1380 array 6",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "API-T07",
+    "scenario": "Control de concurrencia",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "08:L1380 array 7",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "API-T08",
+    "scenario": "Idempotencia",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "08:L1380 array 8",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "API-T09",
+    "scenario": "Protección de archivos",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "08:L1380 array 9",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "API-T10",
+    "scenario": "Invalidación de suficiencia",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "08:L1380 array 10",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "API-T11",
+    "scenario": "Exactitud de indicadores MMAM",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "08:L1380 array 11",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "API-T12",
+    "scenario": "Cierre transaccional",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "08:L1380 array 12",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "API-T13",
+    "scenario": "Rectificación histórica",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "08:L1380 array 13",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "API-T14",
+    "scenario": "Informes provisionales",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "08:L1380 array 14",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "API-T15",
+    "scenario": "Revocación de permisos",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "08:L1380 array 15",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "API-T16",
+    "scenario": "Seguridad de cursores",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "08:L1380 array 16",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "API-T17",
+    "scenario": "Comparaciones y radar",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "08:L1380 array 17",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "API-T18",
+    "scenario": "Retención y legal hold",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "08:L1380 array 18",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "API-T19",
+    "scenario": "Prevención de mass assignment",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "08:L1380 array 19",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "API-T20",
+    "scenario": "Restricciones del superadministrador",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "08:L1380 array 20",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "API-T21",
+    "scenario": "Publicación de instrumentos",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "08:L1380 array 21",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "API-T22",
+    "scenario": "Formato seguro de errores",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "08:L1380 array 22",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "API-T23",
+    "scenario": "Prevención de fórmulas maliciosas en Excel",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "08:L1380 array 23",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "API-T24",
+    "scenario": "Protección frente a workers con lease expirado",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "08:L1380 array 24",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "DB-T01",
+    "scenario": "Aislamiento de organizaciones",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "10:L559",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "DB-T02",
+    "scenario": "Acceso sin contexto organizacional",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "10:L560",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "DB-T03",
+    "scenario": "Integridad de claves foráneas compuestas",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "10:L561",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "DB-T04",
+    "scenario": "Restricciones de puntuaciones",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "10:L562",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "DB-T05",
+    "scenario": "Prevención de respuestas duplicadas",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "10:L563",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "DB-T06",
+    "scenario": "Inmutabilidad del catálogo publicado",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "10:L564",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "DB-T07",
+    "scenario": "Cierre concurrente",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "10:L565",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "DB-T08",
+    "scenario": "Protección de evaluaciones finalizadas",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "10:L566",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "DB-T09",
+    "scenario": "Suficiencia de evidencias",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "10:L567",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "DB-T10",
+    "scenario": "Persistencia de indicadores MMAM",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "10:L568",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "DB-T11",
+    "scenario": "Aislamiento del pool de conexiones",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "10:L569",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "DB-T12",
+    "scenario": "Concurrencia de workers",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "10:L570",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "DB-T13",
+    "scenario": "Protección de archivos en cuarentena",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "10:L571",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "DB-T14",
+    "scenario": "Restauración coordinada",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "10:L572",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "DB-T15",
+    "scenario": "Protección de auditoría",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "10:L573",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "DB-T16",
+    "scenario": "Rechazo de cierres incompletos",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "10:L574",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "DB-T17",
+    "scenario": "Revocación de permisos de exportación",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "10:L575",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "DB-T18",
+    "scenario": "Integridad del catálogo",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "10:L576",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "DB-T19",
+    "scenario": "Consistencia de informes provisionales",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "10:L577",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "DB-T20",
+    "scenario": "Retención y eliminación de evidencias",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "10:L578",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "EMM-T01",
+    "scenario": "Archivo limpio sin revisión humana.",
+    "expected_or_type": "No respalda la calificación.",
+    "scope": "1.0",
+    "source": "03.3:L1326",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "EMM-T02",
+    "scenario": "Vínculo validado sin suficiencia.",
+    "expected_or_type": "No contabilizar respaldo.",
+    "scope": "1.0",
+    "source": "03.3:L1327",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "EMM-T03",
+    "scenario": "Suficiencia aprobada y vigente.",
+    "expected_or_type": "Contabilizar respaldo.",
+    "scope": "1.0",
+    "source": "03.3:L1328",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "EMM-T04",
+    "scenario": "Modificación de la calificación.",
+    "expected_or_type": "Invalidar la suficiencia anterior.",
+    "scope": "1.0",
+    "source": "03.3:L1329",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "EMM-T05",
+    "scenario": "Archivo no disponible.",
+    "expected_or_type": "Invalidar respaldo operativo.",
+    "scope": "1.0",
+    "source": "03.3:L1330",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "EMM-T06",
+    "scenario": "Contradicción material.",
+    "expected_or_type": "Bloquear aprobación de suficiencia.",
+    "scope": "1.0",
+    "source": "03.3:L1331",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "EMM-T07",
+    "scenario": "Observación válida sin archivo.",
+    "expected_or_type": "Admitir respaldo cuando sea suficiente.",
+    "scope": "1.0",
+    "source": "03.3:L1332",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "EMM-T08",
+    "scenario": "Calificación de cero corroborada.",
+    "expected_or_type": "Contabilizar en EVI.",
+    "scope": "1.0",
+    "source": "03.3:L1333",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "EMM-T09",
+    "scenario": "Ausencia de unidades calificadas.",
+    "expected_or_type": "EVI igual a null.",
+    "scope": "1.0",
+    "source": "03.3:L1334",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "EMM-T10",
+    "scenario": "Unidades duplicadas.",
+    "expected_or_type": "Rechazar entrada inconsistente.",
+    "scope": "1.0",
+    "source": "03.3:L1335",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "EMM-T11",
+    "scenario": "Acceso a otra organización.",
+    "expected_or_type": "Denegar acceso.",
+    "scope": "1.0",
+    "source": "03.3:L1336",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "EMM-T12",
+    "scenario": "Vínculo retirado.",
+    "expected_or_type": "No utilizar como respaldo vigente.",
+    "scope": "1.0",
+    "source": "03.3:L1337",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "EMM-T13",
+    "scenario": "Fallo del escáner.",
+    "expected_or_type": "Mantener archivo bloqueado.",
+    "scope": "1.0",
+    "source": "03.3:L1338",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "EMM-T14",
+    "scenario": "Modificación concurrente con cierre.",
+    "expected_or_type": "Rechazar cierre obsoleto.",
+    "scope": "1.0",
+    "source": "03.3:L1339",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "EMM-T15",
+    "scenario": "Modificación posterior al cierre.",
+    "expected_or_type": "Preservar snapshot original.",
+    "scope": "1.0",
+    "source": "03.3:L1340",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "EMM-T16",
+    "scenario": "Purga con legal hold activo.",
+    "expected_or_type": "Bloquear eliminación.",
+    "scope": "1.0",
+    "source": "03.3:L1341",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "EMM-T17",
+    "scenario": "Hash inconsistente al restaurar.",
+    "expected_or_type": "Restringir acceso e investigar.",
+    "scope": "1.0",
+    "source": "03.3:L1342",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "EMM-T18",
+    "scenario": "Revisión anterior a la vigente.",
+    "expected_or_type": "No sustituir revisión actual.",
+    "scope": "1.0",
+    "source": "03.3:L1343",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "EMM-T19",
+    "scenario": "Datos de respaldo incompletos.",
+    "expected_or_type": "No aprobar automáticamente.",
+    "scope": "1.0",
+    "source": "03.3:L1344",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "EMM-T20",
+    "scenario": "Evidencia compartida entre unidades.",
+    "expected_or_type": "Validar cada vínculo independientemente.",
+    "scope": "1.0",
+    "source": "03.3:L1345",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "MM-T01",
+    "scenario": "2, 3, 4",
+    "expected_or_type": "MMI = 3.00",
+    "scope": "1.0",
+    "source": "10:L359",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "MM-T02",
+    "scenario": "0, 4, pendiente, N/A aprobado",
+    "expected_or_type": "MMI = 2.00; ACI = 66.67%",
+    "scope": "1.0",
+    "source": "10:L360",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "MM-T03",
+    "scenario": "Todas pendientes",
+    "expected_or_type": "MMI = N/D; ACI = 0%",
+    "scope": "1.0",
+    "source": "10:L361",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "MM-T04",
+    "scenario": "Todas N/A aprobadas",
+    "expected_or_type": "MMI y ACI = N/D",
+    "scope": "1.0",
+    "source": "10:L362",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "MM-T05",
+    "scenario": "0 y N/A solicitado",
+    "expected_or_type": "MMI = 0; ACI = 50%",
+    "scope": "1.0",
+    "source": "10:L363",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "MM-T06",
+    "scenario": "Puntuación −1 o 6",
+    "expected_or_type": "Rechazar",
+    "scope": "1.0",
+    "source": "10:L364",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "MM-T07",
+    "scenario": "Actual 2, objetivo 4",
+    "expected_or_type": "Brecha = 2",
+    "scope": "1.0",
+    "source": "10:L365",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "MM-T08",
+    "scenario": "Actual 5, objetivo 4",
+    "expected_or_type": "Brecha = 0",
+    "scope": "1.0",
+    "source": "10:L366",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "MM-T09",
+    "scenario": "Actual pendiente, objetivo 4",
+    "expected_or_type": "Brecha = N/D",
+    "scope": "1.0",
+    "source": "10:L367",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "MM-T10",
+    "scenario": "Brechas de 0 y 3",
+    "expected_or_type": "MGI = 1.50",
+    "scope": "1.0",
+    "source": "10:L368",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "MM-T11",
+    "scenario": "Grupo A: 5; grupo B: 0, 0, 0",
+    "expected_or_type": "MMI global = 1.25",
+    "scope": "1.0",
+    "source": "10:L369",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "MM-T12",
+    "scenario": "Actualización de metodología",
+    "expected_or_type": "Conservar resultados históricos",
+    "scope": "1.0",
+    "source": "10:L370",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "MM-T13",
+    "scenario": "Clasificar MMI 3.9999",
+    "expected_or_type": "Avanzado, antes del redondeo",
+    "scope": "1.0",
+    "source": "10:L371",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "QA-T01",
+    "scenario": "Verificar criterios acumulativos",
+    "expected_or_type": "Unit",
+    "scope": "1.0",
+    "source": "10:L722",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "QA-T02",
+    "scenario": "Límites de clasificación",
+    "expected_or_type": "Unit",
+    "scope": "1.0",
+    "source": "10:L723",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "QA-T03",
+    "scenario": "Permutación y agregación",
+    "expected_or_type": "Property-based",
+    "scope": "1.0",
+    "source": "10:L724",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "QA-T04",
+    "scenario": "EVI y evidencias redundantes",
+    "expected_or_type": "Integration",
+    "scope": "1.0",
+    "source": "10:L725",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "QA-T05",
+    "scenario": "GPI y objetivos faltantes",
+    "expected_or_type": "Unit",
+    "scope": "1.0",
+    "source": "10:L726",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "QA-T06",
+    "scenario": "Comparaciones compatibles",
+    "expected_or_type": "Integration",
+    "scope": "1.0",
+    "source": "10:L727",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "QA-T07",
+    "scenario": "Identidad y organizaciones",
+    "expected_or_type": "E2E",
+    "scope": "1.0",
+    "source": "10:L728",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "QA-T08",
+    "scenario": "Catálogo y evaluación",
+    "expected_or_type": "E2E",
+    "scope": "1.0",
+    "source": "10:L729",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "QA-T09",
+    "scenario": "Colaboración y evidencias",
+    "expected_or_type": "E2E",
+    "scope": "1.0",
+    "source": "10:L730",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "QA-T10",
+    "scenario": "Análisis y cierre",
+    "expected_or_type": "E2E",
+    "scope": "1.0",
+    "source": "10:L731",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "QA-T11",
+    "scenario": "Informes y auditoría",
+    "expected_or_type": "E2E",
+    "scope": "1.0",
+    "source": "10:L732",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "QA-T12",
+    "scenario": "Migraciones y actualizaciones",
+    "expected_or_type": "Integration",
+    "scope": "1.0",
+    "source": "10:L733",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "QA-T13",
+    "scenario": "Carga nominal",
+    "expected_or_type": "Performance",
+    "scope": "1.0",
+    "source": "10:L734",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "QA-T14",
+    "scenario": "Generación de PDF",
+    "expected_or_type": "Performance",
+    "scope": "1.0",
+    "source": "10:L735",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "QA-T15",
+    "scenario": "Estrés y resistencia prolongada",
+    "expected_or_type": "Resilience",
+    "scope": "1.0",
+    "source": "10:L736",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "QA-T16",
+    "scenario": "Accesibilidad",
+    "expected_or_type": "Accessibility",
+    "scope": "1.0",
+    "source": "10:L737",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "QA-T17",
+    "scenario": "Internacionalización",
+    "expected_or_type": "UI",
+    "scope": "1.0",
+    "source": "10:L738",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "QA-T18",
+    "scenario": "Juicio de expertos",
+    "expected_or_type": "Methodology",
+    "scope": "1.0",
+    "source": "10:L739",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "QA-T19",
+    "scenario": "Concordancia entre evaluadores",
+    "expected_or_type": "Methodology",
+    "scope": "1.0",
+    "source": "10:L740",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "QA-T20",
+    "scenario": "Piloto y análisis de sensibilidad",
+    "expected_or_type": "Methodology",
+    "scope": "1.0",
+    "source": "10:L741",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "RES-AC01",
+    "scenario": "Actual 2 y objetivo 4.",
+    "expected_or_type": "Generar solamente L3.",
+    "scope": "1.0",
+    "source": "03.5:L1439",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "RES-AC02",
+    "scenario": "Nivel 0 confirmado.",
+    "expected_or_type": "Seleccionar L1.",
+    "scope": "1.0",
+    "source": "03.5:L1440",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "RES-AC03",
+    "scenario": "Objetivo alcanzado.",
+    "expected_or_type": "No generar acción correctiva.",
+    "scope": "1.0",
+    "source": "03.5:L1441",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "RES-AC04",
+    "scenario": "Unidad pendiente.",
+    "expected_or_type": "No asignar recomendación de madurez.",
+    "scope": "1.0",
+    "source": "03.5:L1442",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "RES-AC05",
+    "scenario": "N/A aprobado.",
+    "expected_or_type": "Excluir.",
+    "scope": "1.0",
+    "source": "03.5:L1443",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "RES-AC06",
+    "scenario": "Objetivo sin aprobación.",
+    "expected_or_type": "Informar diagnóstico.",
+    "scope": "1.0",
+    "source": "03.5:L1444",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "RES-AC07",
+    "scenario": "Regla necesaria faltante.",
+    "expected_or_type": "Detectar inconsistencia.",
+    "scope": "1.0",
+    "source": "03.5:L1445",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "RES-AC08",
+    "scenario": "Evidencia insuficiente.",
+    "expected_or_type": "Marcar propuesta provisional.",
+    "scope": "1.0",
+    "source": "03.5:L1446",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "RES-AC09",
+    "scenario": "Importancia desconocida.",
+    "expected_or_type": "GPI null.",
+    "scope": "1.0",
+    "source": "03.5:L1447",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "RES-AC10",
+    "scenario": "Regla duplicada.",
+    "expected_or_type": "Rechazar catálogo inconsistente.",
+    "scope": "1.0",
+    "source": "03.5:L1448",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "RES-AC11",
+    "scenario": "Dependencia no satisfecha.",
+    "expected_or_type": "Mostrar advertencia.",
+    "scope": "1.0",
+    "source": "03.5:L1449",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "RES-AC12",
+    "scenario": "Orden diferente de entradas.",
+    "expected_or_type": "Mismos resultados.",
+    "scope": "1.0",
+    "source": "03.5:L1450",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "RES-AC13",
+    "scenario": "Regeneración idéntica.",
+    "expected_or_type": "No duplicar.",
+    "scope": "1.0",
+    "source": "03.5:L1451",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "RES-AC14",
+    "scenario": "Cambio de base.",
+    "expected_or_type": "Solicitar nueva revisión.",
+    "scope": "1.0",
+    "source": "03.5:L1452",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "RES-AC15",
+    "scenario": "Desaparición de brecha.",
+    "expected_or_type": "Retirar acción activa y conservar historial.",
+    "scope": "1.0",
+    "source": "03.5:L1453",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "RES-AC16",
+    "scenario": "Elevación de prioridad.",
+    "expected_or_type": "Mantener GPI original.",
+    "scope": "1.0",
+    "source": "03.5:L1454",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "RES-AC17",
+    "scenario": "Aprobación desactualizada.",
+    "expected_or_type": "No considerarla vigente.",
+    "scope": "1.0",
+    "source": "03.5:L1455",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "RES-AC18",
+    "scenario": "Regla anteriormente retirada vuelve a aplicar.",
+    "expected_or_type": "Nueva revisión sin reutilizar aprobación histórica.",
+    "scope": "1.0",
+    "source": "03.5:L1456",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "RES-AC19",
+    "scenario": "Recomendación manual existente.",
+    "expected_or_type": "Conservarla al regenerar.",
+    "scope": "1.0",
+    "source": "03.5:L1457",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "RES-AC20",
+    "scenario": "Acceso desde otro tenant.",
+    "expected_or_type": "Denegar.",
+    "scope": "1.0",
+    "source": "03.5:L1458",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "RES-AC21",
+    "scenario": "Modificación concurrente.",
+    "expected_or_type": "Detectar conflicto.",
+    "scope": "1.0",
+    "source": "03.5:L1459",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "RES-AC22",
+    "scenario": "Reintento idempotente.",
+    "expected_or_type": "No crear duplicados.",
+    "scope": "1.0",
+    "source": "03.5:L1460",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "RES-AC23",
+    "scenario": "Fallo durante generación.",
+    "expected_or_type": "Rollback.",
+    "scope": "1.0",
+    "source": "03.5:L1461",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "RES-AC24",
+    "scenario": "Recomendaciones sin revisar al finalizar.",
+    "expected_or_type": "Bloquear cierre.",
+    "scope": "1.0",
+    "source": "03.5:L1462",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "RES-AC25",
+    "scenario": "Cambio posterior al cierre.",
+    "expected_or_type": "Snapshot intacto.",
+    "scope": "1.0",
+    "source": "03.5:L1463",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "RES-AC26",
+    "scenario": "Publicación del instrumento.",
+    "expected_or_type": "530 reglas completas y trazables.",
+    "scope": "1.0",
+    "source": "03.5:L1464",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "RES-AC27",
+    "scenario": "Aprobación de una acción.",
+    "expected_or_type": "MMI permanece igual.",
+    "scope": "1.0",
+    "source": "03.5:L1465",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "RES-AC28",
+    "scenario": "Informe ejecutivo.",
+    "expected_or_type": "No presentar acciones rechazadas como aprobadas.",
+    "scope": "1.0",
+    "source": "03.5:L1466",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "RES-AC29",
+    "scenario": "Ciclo de dependencias.",
+    "expected_or_type": "Detectar y advertir sin entrar en bucle.",
+    "scope": "1.0",
+    "source": "03.5:L1467",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SEC-T01",
+    "scenario": "Autenticación OIDC y MFA",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "09:L1239 array 1",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SEC-T02",
+    "scenario": "Expiración y revocación de sesiones",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "09:L1239 array 2",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SEC-T03",
+    "scenario": "Protección CSRF",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "09:L1239 array 3",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SEC-T04",
+    "scenario": "Aislamiento de objetos entre tenants",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "09:L1239 array 4",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SEC-T05",
+    "scenario": "Restricciones de roles y privilegios",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "09:L1239 array 5",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SEC-T06",
+    "scenario": "PostgreSQL RLS y pool de conexiones",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "09:L1239 array 6",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SEC-T07",
+    "scenario": "Validación estricta de entradas",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "09:L1239 array 7",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SEC-T08",
+    "scenario": "Protección XSS y CSP",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "09:L1239 array 8",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SEC-T09",
+    "scenario": "TLS y encabezados HTTP",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "09:L1239 array 9",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SEC-T10",
+    "scenario": "Protección de secretos y cifrado",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "09:L1239 array 10",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SEC-T11",
+    "scenario": "Inspección y cuarentena de archivos",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "09:L1239 array 11",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SEC-T12",
+    "scenario": "Descarga segura de evidencias",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "09:L1239 array 12",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SEC-T13",
+    "scenario": "Retención, purga y legal hold",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "09:L1239 array 13",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SEC-T14",
+    "scenario": "Integridad y cierre concurrente",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "09:L1239 array 14",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SEC-T15",
+    "scenario": "Idempotencia y seguridad del worker",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "09:L1239 array 15",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SEC-T16",
+    "scenario": "Generación segura de PDF y Excel",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "09:L1239 array 16",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SEC-T17",
+    "scenario": "Protección de auditoría",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "09:L1239 array 17",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SEC-T18",
+    "scenario": "Cuotas y limitación de recursos",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "09:L1239 array 18",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SEC-T19",
+    "scenario": "Hardening de contenedores",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "09:L1239 array 19",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SEC-T20",
+    "scenario": "Seguridad del pipeline CI/CD",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "09:L1239 array 20",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SEC-T21",
+    "scenario": "Detección y respuesta a incidentes",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "09:L1239 array 21",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SEC-T22",
+    "scenario": "Restauración coordinada",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "09:L1239 array 22",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SEC-T23",
+    "scenario": "Integridad del catálogo MMAM",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "09:L1239 array 23",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SEC-T24",
+    "scenario": "Verificación OWASP ASVS",
+    "expected_or_type": null,
+    "scope": "1.0",
+    "source": "09:L1239 array 24",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SES-AC01",
+    "scenario": "Puntuación superior a 5.",
+    "expected_or_type": "Rechazar.",
+    "scope": "1.0",
+    "source": "03.4:L1419",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SES-AC02",
+    "scenario": "Puntuación legítima de cero.",
+    "expected_or_type": "Incluir en cálculo.",
+    "scope": "1.0",
+    "source": "03.4:L1420",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SES-AC03",
+    "scenario": "Información insuficiente.",
+    "expected_or_type": "Mantener pendiente.",
+    "scope": "1.0",
+    "source": "03.4:L1421",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SES-AC04",
+    "scenario": "Unidad N/A solicitada.",
+    "expected_or_type": "Mantener en denominador ACI.",
+    "scope": "1.0",
+    "source": "03.4:L1422",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SES-AC05",
+    "scenario": "Unidad N/A aprobada.",
+    "expected_or_type": "Excluir correctamente.",
+    "scope": "1.0",
+    "source": "03.4:L1423",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SES-AC06",
+    "scenario": "Unidades duplicadas.",
+    "expected_or_type": "Rechazar.",
+    "scope": "1.0",
+    "source": "03.4:L1424",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SES-AC07",
+    "scenario": "Unidad del catálogo faltante.",
+    "expected_or_type": "Rechazar conjunto incompleto.",
+    "scope": "1.0",
+    "source": "03.4:L1425",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SES-AC08",
+    "scenario": "Respaldo desactualizado.",
+    "expected_or_type": "No contabilizar en EVI.",
+    "scope": "1.0",
+    "source": "03.4:L1426",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SES-AC09",
+    "scenario": "Objetivo no aprobado.",
+    "expected_or_type": "No calcular brecha definitiva.",
+    "scope": "1.0",
+    "source": "03.4:L1427",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SES-AC10",
+    "scenario": "Diferencia negativa respecto del objetivo.",
+    "expected_or_type": "Brecha igual a cero.",
+    "scope": "1.0",
+    "source": "03.4:L1428",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SES-AC11",
+    "scenario": "Denominador igual a cero.",
+    "expected_or_type": "Retornar null.",
+    "scope": "1.0",
+    "source": "03.4:L1429",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SES-AC12",
+    "scenario": "Cambio de orden de unidades.",
+    "expected_or_type": "Resultado idéntico.",
+    "scope": "1.0",
+    "source": "03.4:L1430",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SES-AC13",
+    "scenario": "MMI exacto de 3.9999.",
+    "expected_or_type": "Clasificar como avanzado.",
+    "scope": "1.0",
+    "source": "03.4:L1431",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SES-AC14",
+    "scenario": "Actualización de metodología posterior al cierre.",
+    "expected_or_type": "Conservar resultados históricos.",
+    "scope": "1.0",
+    "source": "03.4:L1432",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SES-AC15",
+    "scenario": "Modificación concurrente durante cierre.",
+    "expected_or_type": "Detectar conflicto.",
+    "scope": "1.0",
+    "source": "03.4:L1433",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SES-AC16",
+    "scenario": "Acceso a resultados de otro tenant.",
+    "expected_or_type": "Denegar.",
+    "scope": "1.0",
+    "source": "03.4:L1434",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SES-AC17",
+    "scenario": "Fallo de persistencia del snapshot.",
+    "expected_or_type": "Rollback completo.",
+    "scope": "1.0",
+    "source": "03.4:L1435",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SES-AC18",
+    "scenario": "Comparación histórica incompatible.",
+    "expected_or_type": "MEI null y explicación.",
+    "scope": "1.0",
+    "source": "03.4:L1436",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SES-AC19",
+    "scenario": "Reintento de una finalización idempotente.",
+    "expected_or_type": "No duplicar snapshot.",
+    "scope": "1.0",
+    "source": "03.4:L1437",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "SES-AC20",
+    "scenario": "Indicador no disponible en el frontend.",
+    "expected_or_type": "Representar N/D, no cero.",
+    "scope": "1.0",
+    "source": "03.4:L1438",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "UCS-T01",
+    "scenario": "Acceso sin MFA requerido",
+    "expected_or_type": "Denegado.",
+    "scope": "1.0",
+    "source": "06:L1176",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "UCS-T02",
+    "scenario": "Consultar organización ajena",
+    "expected_or_type": "Denegado.",
+    "scope": "1.0",
+    "source": "06:L1177",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "UCS-T03",
+    "scenario": "Asignar rol no autorizado",
+    "expected_or_type": "Denegado y auditado.",
+    "scope": "1.0",
+    "source": "06:L1178",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "UCS-T04",
+    "scenario": "Publicar instrumento incompleto",
+    "expected_or_type": "Rechazado.",
+    "scope": "1.0",
+    "source": "06:L1179",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "UCS-T05",
+    "scenario": "Colaborador asigna puntuación definitiva",
+    "expected_or_type": "Denegado.",
+    "scope": "1.0",
+    "source": "06:L1180",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "UCS-T06",
+    "scenario": "Evaluador confirma puntuación cero",
+    "expected_or_type": "Registro válido.",
+    "scope": "1.0",
+    "source": "06:L1181",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "UCS-T07",
+    "scenario": "N/A sin aprobación",
+    "expected_or_type": "Permanece en el denominador aplicable.",
+    "scope": "1.0",
+    "source": "06:L1182",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "UCS-T08",
+    "scenario": "Evidencia bloqueada",
+    "expected_or_type": "Descarga no permitida.",
+    "scope": "1.0",
+    "source": "06:L1183",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "UCS-T09",
+    "scenario": "Evidencia individual válida pero insuficiente",
+    "expected_or_type": "No se considera respaldada la unidad.",
+    "scope": "1.0",
+    "source": "06:L1184",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "UCS-T10",
+    "scenario": "Cambiar respuesta validada",
+    "expected_or_type": "Invalidar suficiencia anterior.",
+    "scope": "1.0",
+    "source": "06:L1185",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "UCS-T11",
+    "scenario": "Calcular madurez con pendientes",
+    "expected_or_type": "Resultado provisional.",
+    "scope": "1.0",
+    "source": "06:L1186",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "UCS-T12",
+    "scenario": "Calcular brecha sin datos",
+    "expected_or_type": "Mostrar desconocida.",
+    "scope": "1.0",
+    "source": "06:L1187",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "UCS-T13",
+    "scenario": "Finalizar evaluación incompleta",
+    "expected_or_type": "Rechazado.",
+    "scope": "1.0",
+    "source": "06:L1188",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "UCS-T14",
+    "scenario": "Dos cierres concurrentes",
+    "expected_or_type": "Un único snapshot coherente.",
+    "scope": "1.0",
+    "source": "06:L1189",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "UCS-T15",
+    "scenario": "Rectificar evaluación finalizada",
+    "expected_or_type": "Crear nueva revisión.",
+    "scope": "1.0",
+    "source": "06:L1190",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "UCS-T16",
+    "scenario": "Radar con datos faltantes",
+    "expected_or_type": "Mostrar N/D.",
+    "scope": "1.0",
+    "source": "06:L1191",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "UCS-T17",
+    "scenario": "Exportar evaluación provisional",
+    "expected_or_type": "Informe identificado como provisional.",
+    "scope": "1.0",
+    "source": "06:L1192",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "UCS-T18",
+    "scenario": "Descargar informe tras revocar permiso",
+    "expected_or_type": "Denegado.",
+    "scope": "1.0",
+    "source": "06:L1193",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "UCS-T19",
+    "scenario": "Comparar metodologías incompatibles",
+    "expected_or_type": "No generar evolución engañosa.",
+    "scope": "1.0",
+    "source": "06:L1194",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "UCS-T20",
+    "scenario": "Eliminar evidencia bajo retención obligatoria",
+    "expected_or_type": "Denegado.",
+    "scope": "1.0",
+    "source": "06:L1195",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "UCS-T21",
+    "scenario": "Inferir riesgo únicamente desde una brecha",
+    "expected_or_type": "No permitido.",
+    "scope": "1.0",
+    "source": "06:L1196",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "UCS-T22",
+    "scenario": "Completar acción de mejora",
+    "expected_or_type": "No modifica madurez histórica.",
+    "scope": "2.0",
+    "source": "06:L1197",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "UX-AC01",
+    "scenario": "Usuario sin sesión.",
+    "expected_or_type": "Redirección OIDC.",
+    "scope": "1.0",
+    "source": "13:L1613",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "UX-AC02",
+    "scenario": "Cambio de organización.",
+    "expected_or_type": "Aislamiento y limpieza de contexto.",
+    "scope": "1.0",
+    "source": "13:L1614",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "UX-AC04",
+    "scenario": "Instrumento retirado.",
+    "expected_or_type": "No permitir nueva evaluación.",
+    "scope": "1.0",
+    "source": "13:L1615",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "UX-AC05",
+    "scenario": "Evaluación finalizada.",
+    "expected_or_type": "Solo lectura.",
+    "scope": "1.0",
+    "source": "13:L1616",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "UX-AC06",
+    "scenario": "Calificación válida de cero.",
+    "expected_or_type": "Mostrar 0, no N/D.",
+    "scope": "1.0",
+    "source": "13:L1617",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "UX-AC07",
+    "scenario": "Criterio desconocido.",
+    "expected_or_type": "No asignar cero automáticamente.",
+    "scope": "1.0",
+    "source": "13:L1618",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "UX-AC08",
+    "scenario": "Cambios sin guardar.",
+    "expected_or_type": "Solicitar confirmación de abandono.",
+    "scope": "1.0",
+    "source": "13:L1619",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "UX-AC09",
+    "scenario": "Conflicto de versión.",
+    "expected_or_type": "No sobrescribir información.",
+    "scope": "1.0",
+    "source": "13:L1620",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "UX-AC12",
+    "scenario": "Archivo pendiente de inspección.",
+    "expected_or_type": "Descarga no disponible.",
+    "scope": "1.0",
+    "source": "13:L1621",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "UX-AC14",
+    "scenario": "Archivo limpio sin revisión.",
+    "expected_or_type": "Mostrar estados independientes.",
+    "scope": "1.0",
+    "source": "13:L1622",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "UX-AC16",
+    "scenario": "Indicador null.",
+    "expected_or_type": "Representar N/D.",
+    "scope": "1.0",
+    "source": "13:L1623",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "UX-AC18",
+    "scenario": "Radar con datos faltantes.",
+    "expected_or_type": "No representar valores ficticios.",
+    "scope": "1.0",
+    "source": "13:L1624",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "UX-AC22",
+    "scenario": "Recomendación desactualizada.",
+    "expected_or_type": "Solicitar nueva revisión.",
+    "scope": "1.0",
+    "source": "13:L1625",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "UX-AC24",
+    "scenario": "Bloqueos de cierre.",
+    "expected_or_type": "No habilitar finalización.",
+    "scope": "1.0",
+    "source": "13:L1626",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "UX-AC29",
+    "scenario": "Catálogo incompleto.",
+    "expected_or_type": "Bloquear publicación.",
+    "scope": "1.0",
+    "source": "13:L1627",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "UX-AC30",
+    "scenario": "Enlace de otro tenant.",
+    "expected_or_type": "Denegar sin revelar datos.",
+    "scope": "1.0",
+    "source": "13:L1628",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "UX-AC31",
+    "scenario": "Navegación por teclado.",
+    "expected_or_type": "Controles accesibles.",
+    "scope": "1.0",
+    "source": "13:L1629",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "UX-AC32",
+    "scenario": "Pantalla de 320 px.",
+    "expected_or_type": "Adaptación del contenido.",
+    "scope": "1.0",
+    "source": "13:L1630",
+    "status": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "UX-AC34",
+    "scenario": "Cambio de idioma.",
+    "expected_or_type": "No modificar metodología.",
+    "scope": "1.0",
+    "source": "13:L1631",
+    "status": "NOT_RUN_PRODUCT"
+  }
+]

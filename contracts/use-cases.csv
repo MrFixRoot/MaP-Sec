@@ -1,0 +1,41 @@
+﻿id,title,actor,scope,source
+UC-001,Iniciar sesión,Todos,1.0,06:L174
+UC-002,Cerrar sesión o recuperar acceso,Todos,1.0,06:L175
+UC-003,Seleccionar organización,Usuario autorizado,1.0,06:L176
+UC-004,Gestionar organizaciones,Superadministrador,1.0,06:L177
+UC-005,Gestionar departamentos,Administrador,1.0,06:L178
+UC-006,Gestionar usuarios y membresías,Administradores,1.0,06:L179
+UC-007,Asignar roles y revocar permisos,Administradores,1.0,06:L180
+UC-008,Importar y publicar catálogo e instrumento,Superadministrador,1.0,06:L186
+UC-009,Consultar catálogo y cuestionario,Usuario autorizado,1.0,06:L187
+UC-010,Crear evaluación,Administrador / Evaluador,1.0,06:L193
+UC-011,Asignar participantes,Administrador,1.0,06:L194
+UC-012,Iniciar o reanudar evaluación,Evaluador,1.0,06:L195
+UC-013,Registrar información y calificar unidad,Evaluador / Colaborador,1.0,06:L196
+UC-014,Solicitar exclusión N/A,Evaluador / Colaborador,1.0,06:L197
+UC-015,Resolver exclusión N/A,Evaluador,1.0,06:L198
+UC-016,Registrar y adjuntar evidencia,Evaluador / Colaborador,1.0,06:L204
+UC-017,Revisar evidencia individual,Evaluador,1.0,06:L205
+UC-018,Validar suficiencia de evidencia,Evaluador,1.0,06:L206
+UC-019,Definir y aprobar perfil objetivo,Evaluador,1.0,06:L212
+UC-020,Consultar cálculo de madurez y cobertura,Usuario autorizado,1.0,06:L213
+UC-021,Consultar brechas y prioridades,Usuario autorizado,1.0,06:L214
+UC-022,Generar recomendaciones,Evaluador,1.0,06:L215
+UC-023,Revisar y aprobar recomendaciones,Evaluador,1.0,06:L216
+UC-024,Enviar evaluación a revisión,Evaluador,1.0,06:L222
+UC-025,Devolver evaluación para correcciones,Evaluador,1.0,06:L223
+UC-026,Finalizar evaluación,Evaluador,1.0,06:L224
+UC-027,Archivar evaluación finalizada,Evaluador,1.0,06:L225
+UC-028,Rectificar evaluación finalizada,Evaluador,1.0,06:L226
+UC-029,Consultar dashboard,Usuario autorizado,1.0,06:L232
+UC-030,Visualizar gráfico radar,Usuario autorizado,1.0,06:L233
+UC-031,Solicitar informe PDF o Excel,Usuario autorizado,1.0,06:L234
+UC-032,Consultar estado y descargar informe,Usuario autorizado,1.0,06:L235
+UC-033,Comparar evaluaciones históricas,Usuario autorizado,1.0,06:L236
+UC-034,Consultar registros de auditoría,Administrador / Auditor,1.0,06:L242
+UC-035,Gestionar configuración e idioma,Usuario autorizado,1.0,06:L243
+UC-036,Gestionar acceso y retención de evidencia,Usuario autorizado,1.0,06:L244
+UC-037,Registrar y evaluar escenario de riesgo,Evaluador,2.0,06:L250
+UC-038,Gestionar tratamiento y riesgo residual,Evaluador / Administrador,2.0,06:L251
+UC-039,Crear plan de mejora,Evaluador / Administrador,2.0,06:L252
+UC-040,Dar seguimiento a acciones de mejora,Responsable autorizado,2.0,06:L253

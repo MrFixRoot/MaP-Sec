@@ -1,0 +1,8024 @@
+[
+  {
+    "from": "RF-01",
+    "to": "UC-003",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-01",
+    "to": "UC-004",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-01",
+    "to": "UC-005",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-01",
+    "to": "US-003",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-01",
+    "to": "US-004",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-01",
+    "to": "US-005",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-01",
+    "to": "QA-T07",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-01",
+    "to": "DB-T01",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-01",
+    "to": "DB-T03",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-02",
+    "to": "UC-001",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-02",
+    "to": "UC-002",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-02",
+    "to": "UC-003",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-02",
+    "to": "UC-006",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-02",
+    "to": "UC-007",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-02",
+    "to": "US-001",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-02",
+    "to": "US-002",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-02",
+    "to": "US-003",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-02",
+    "to": "US-006",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-02",
+    "to": "US-007",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-02",
+    "to": "US-041",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-02",
+    "to": "SEC-T01",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-02",
+    "to": "SEC-T02",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-02",
+    "to": "SEC-T03",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-02",
+    "to": "SEC-T04",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-02",
+    "to": "SEC-T05",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-02",
+    "to": "SEC-T06",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-02",
+    "to": "QA-T07",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-03",
+    "to": "UC-010",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-03",
+    "to": "UC-011",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-03",
+    "to": "UC-012",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-03",
+    "to": "UC-013",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-03",
+    "to": "UC-024",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-03",
+    "to": "UC-025",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-03",
+    "to": "UC-026",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-03",
+    "to": "UC-027",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-03",
+    "to": "UC-028",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-03",
+    "to": "US-010",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-03",
+    "to": "US-011",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-03",
+    "to": "US-012",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-03",
+    "to": "US-013",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-03",
+    "to": "US-024",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-03",
+    "to": "US-025",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-03",
+    "to": "US-026",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-03",
+    "to": "US-027",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-03",
+    "to": "US-028",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-03",
+    "to": "US-042",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-03",
+    "to": "QA-T08",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-03",
+    "to": "QA-T09",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-03",
+    "to": "QA-T10",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-03",
+    "to": "DB-T07",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-03",
+    "to": "DB-T08",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-04",
+    "to": "UC-008",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-04",
+    "to": "UC-009",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-04",
+    "to": "UC-010",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-04",
+    "to": "UC-012",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-04",
+    "to": "US-008",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-04",
+    "to": "US-009",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-04",
+    "to": "US-010",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-04",
+    "to": "US-012",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-04",
+    "to": "DB-T06",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-04",
+    "to": "DB-T18",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-04",
+    "to": "SEC-T23",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-05",
+    "to": "UC-012",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-05",
+    "to": "UC-013",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-05",
+    "to": "UC-014",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-05",
+    "to": "UC-015",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-05",
+    "to": "UC-024",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-05",
+    "to": "US-012",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-05",
+    "to": "US-013",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-05",
+    "to": "US-014",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-05",
+    "to": "US-015",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-05",
+    "to": "US-024",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-05",
+    "to": "US-042",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-05",
+    "to": "MM-T01",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-05",
+    "to": "MM-T02",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-05",
+    "to": "MM-T03",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-05",
+    "to": "MM-T04",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-05",
+    "to": "MM-T05",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-05",
+    "to": "MM-T06",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-05",
+    "to": "QA-T01",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-05",
+    "to": "QA-T09",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-06",
+    "to": "UC-016",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-06",
+    "to": "UC-017",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-06",
+    "to": "UC-018",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-06",
+    "to": "UC-026",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-06",
+    "to": "UC-036",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-06",
+    "to": "US-016",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-06",
+    "to": "US-017",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-06",
+    "to": "US-018",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-06",
+    "to": "US-026",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-06",
+    "to": "US-036",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-06",
+    "to": "US-044",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-06",
+    "to": "SEC-T11",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-06",
+    "to": "SEC-T12",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-06",
+    "to": "SEC-T13",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-06",
+    "to": "UCS-T08",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-06",
+    "to": "UCS-T09",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-06",
+    "to": "UCS-T10",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-07",
+    "to": "UC-015",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-07",
+    "to": "UC-018",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-07",
+    "to": "UC-020",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-07",
+    "to": "UC-026",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-07",
+    "to": "US-015",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-07",
+    "to": "US-018",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-07",
+    "to": "US-020",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-07",
+    "to": "US-026",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-07",
+    "to": "MM-T01",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-07",
+    "to": "MM-T02",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-07",
+    "to": "MM-T03",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-07",
+    "to": "MM-T04",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-07",
+    "to": "MM-T05",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-07",
+    "to": "MM-T06",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-07",
+    "to": "MM-T11",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-07",
+    "to": "MM-T12",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-07",
+    "to": "MM-T13",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-07",
+    "to": "API-T11",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-08",
+    "to": "UC-019",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-08",
+    "to": "UC-021",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-08",
+    "to": "UC-026",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-08",
+    "to": "US-019",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-08",
+    "to": "US-021",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-08",
+    "to": "US-026",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-08",
+    "to": "MM-T07",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-08",
+    "to": "MM-T08",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-08",
+    "to": "MM-T09",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-08",
+    "to": "MM-T10",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-08",
+    "to": "QA-T05",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-09",
+    "to": "UC-037",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-09",
+    "to": "UC-038",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-09",
+    "to": "US-037",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-09",
+    "to": "US-038",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-10",
+    "to": "UC-021",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-10",
+    "to": "UC-022",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-10",
+    "to": "UC-023",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-10",
+    "to": "US-021",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-10",
+    "to": "US-022",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-10",
+    "to": "US-023",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-10",
+    "to": "QA-T10",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-11",
+    "to": "UC-029",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-11",
+    "to": "US-029",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-11",
+    "to": "QA-T10",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-11",
+    "to": "QA-T13",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-12",
+    "to": "UC-030",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-12",
+    "to": "US-030",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-12",
+    "to": "UCS-T16",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-12",
+    "to": "QA-T10",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-12",
+    "to": "QA-T16",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-13",
+    "to": "UC-039",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-13",
+    "to": "UC-040",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-13",
+    "to": "US-039",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-13",
+    "to": "US-040",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-14",
+    "to": "UC-031",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-14",
+    "to": "UC-032",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-14",
+    "to": "US-031",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-14",
+    "to": "US-032",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-14",
+    "to": "US-043",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-14",
+    "to": "API-T14",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-14",
+    "to": "API-T15",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-14",
+    "to": "QA-T11",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-14",
+    "to": "QA-T14",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-15",
+    "to": "UC-027",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-15",
+    "to": "UC-028",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-15",
+    "to": "UC-033",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-15",
+    "to": "US-027",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-15",
+    "to": "US-028",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-15",
+    "to": "US-033",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-15",
+    "to": "MM-T12",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-15",
+    "to": "UCS-T15",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-15",
+    "to": "UCS-T19",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-16",
+    "to": "UC-034",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-16",
+    "to": "US-026",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-16",
+    "to": "US-034",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-16",
+    "to": "DB-T15",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-16",
+    "to": "SEC-T17",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-16",
+    "to": "QA-T11",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-17",
+    "to": "UC-008",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-17",
+    "to": "UC-009",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-17",
+    "to": "UC-035",
+    "relation": "described_by",
+    "status": "DOCUMENTED",
+    "source": "06:§14"
+  },
+  {
+    "from": "RF-17",
+    "to": "US-008",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-17",
+    "to": "US-009",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-17",
+    "to": "US-035",
+    "relation": "planned_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "RF-17",
+    "to": "QA-T11",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-17",
+    "to": "QA-T17",
+    "relation": "group_test",
+    "status": "DOCUMENTED",
+    "source": "10:§28"
+  },
+  {
+    "from": "RF-16",
+    "to": "EN-002",
+    "relation": "supported_by",
+    "status": "DOCUMENTED",
+    "source": "07:§19"
+  },
+  {
+    "from": "UC-001",
+    "to": "US-001",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "US-001",
+    "to": "AUTH-01",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-001",
+    "to": "AUTH-02",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-001",
+    "to": "API-OP-001",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-001",
+    "to": "API-OP-002",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-001",
+    "to": "API-OP-003",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-001",
+    "to": "SEC-T01",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-001",
+    "to": "API-T01",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-001",
+    "to": "UCS-T01",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-001",
+    "to": "UX-AC01",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-001",
+    "to": "iam.users",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-001",
+    "to": "iam.sessions",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "UC-002",
+    "to": "US-002",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "US-002",
+    "to": "AUTH-03",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-002",
+    "to": "API-OP-004",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-002",
+    "to": "SEC-T02",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-002",
+    "to": "UX-AC03",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-002",
+    "to": "iam.sessions",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "UC-003",
+    "to": "US-003",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "US-003",
+    "to": "AUTH-02",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-003",
+    "to": "API-OP-008",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-003",
+    "to": "API-OP-012",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-003",
+    "to": "API-OP-003",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-003",
+    "to": "UCS-T02",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-003",
+    "to": "API-T03",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-003",
+    "to": "DB-T01",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-003",
+    "to": "UX-AC02",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-003",
+    "to": "iam.memberships",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-003",
+    "to": "iam.membership_roles",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-003",
+    "to": "iam.sessions",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-003",
+    "to": "organization.organizations",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "UC-004",
+    "to": "US-004",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "US-004",
+    "to": "ADM-01",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-004",
+    "to": "ORG-01",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-004",
+    "to": "API-OP-008",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-004",
+    "to": "API-OP-009",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-004",
+    "to": "API-OP-010",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-004",
+    "to": "API-OP-011",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-004",
+    "to": "QA-T07",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-004",
+    "to": "DB-T01",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-004",
+    "to": "DB-T03",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-004",
+    "to": "organization.organizations",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "UC-005",
+    "to": "US-005",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "US-005",
+    "to": "ORG-02",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-005",
+    "to": "API-OP-013",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-005",
+    "to": "API-OP-014",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-005",
+    "to": "API-OP-015",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-005",
+    "to": "QA-T07",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-005",
+    "to": "DB-T03",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-005",
+    "to": "organization.departments",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "UC-006",
+    "to": "US-006",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "US-006",
+    "to": "ADM-02",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-006",
+    "to": "ORG-03",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-006",
+    "to": "API-OP-016",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-006",
+    "to": "API-OP-017",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-006",
+    "to": "API-OP-018",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-006",
+    "to": "API-OP-021",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-006",
+    "to": "API-OP-022",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-006",
+    "to": "API-OP-023",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-006",
+    "to": "QA-T07",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-006",
+    "to": "SEC-T05",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-006",
+    "to": "API-T20",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-006",
+    "to": "iam.users",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-006",
+    "to": "iam.memberships",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "UC-007",
+    "to": "US-007",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "US-007",
+    "to": "ADM-02",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-007",
+    "to": "ORG-03",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-007",
+    "to": "API-OP-019",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-007",
+    "to": "API-OP-020",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-007",
+    "to": "API-OP-024",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-007",
+    "to": "UCS-T03",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-007",
+    "to": "SEC-T05",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-007",
+    "to": "UX-AC37",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-007",
+    "to": "iam.roles",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-007",
+    "to": "iam.permissions",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-007",
+    "to": "iam.role_permissions",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-007",
+    "to": "iam.platform_roles",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-007",
+    "to": "iam.membership_roles",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "UC-008",
+    "to": "US-008",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "US-008",
+    "to": "ADM-03",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-008",
+    "to": "API-OP-025",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-008",
+    "to": "API-OP-026",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-008",
+    "to": "API-OP-027",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-008",
+    "to": "API-OP-028",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-008",
+    "to": "API-OP-029",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-008",
+    "to": "API-OP-030",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-008",
+    "to": "API-OP-031",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-008",
+    "to": "API-OP-032",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-008",
+    "to": "UCS-T04",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-008",
+    "to": "API-T21",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-008",
+    "to": "DB-T06",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-008",
+    "to": "DB-T18",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-008",
+    "to": "SEC-T23",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-008",
+    "to": "RES-AC26",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-008",
+    "to": "UX-AC29",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-008",
+    "to": "catalog.frameworks",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-008",
+    "to": "catalog.framework_versions",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-008",
+    "to": "catalog.functions",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-008",
+    "to": "catalog.categories",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-008",
+    "to": "catalog.subcategories",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-008",
+    "to": "catalog.methodology_versions",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-008",
+    "to": "catalog.instrument_versions",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-008",
+    "to": "catalog.questions",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-008",
+    "to": "catalog.question_prompts",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-008",
+    "to": "catalog.rubric_criteria",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-008",
+    "to": "catalog.recommendation_rules",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "UC-009",
+    "to": "US-009",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "US-009",
+    "to": "CAT-01",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-009",
+    "to": "ASM-06",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-009",
+    "to": "API-OP-025",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-009",
+    "to": "API-OP-026",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-009",
+    "to": "API-OP-027",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-009",
+    "to": "API-OP-028",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-009",
+    "to": "API-OP-029",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-009",
+    "to": "API-OP-043",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-009",
+    "to": "API-OP-044",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-009",
+    "to": "QA-T08",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-009",
+    "to": "DB-T18",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-009",
+    "to": "catalog.frameworks",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-009",
+    "to": "catalog.framework_versions",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-009",
+    "to": "catalog.functions",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-009",
+    "to": "catalog.categories",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-009",
+    "to": "catalog.subcategories",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-009",
+    "to": "catalog.instrument_versions",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-009",
+    "to": "catalog.questions",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-009",
+    "to": "catalog.question_prompts",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-009",
+    "to": "catalog.rubric_criteria",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "UC-010",
+    "to": "US-010",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "US-010",
+    "to": "ASM-01",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-010",
+    "to": "ASM-02",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-010",
+    "to": "ASM-03",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-010",
+    "to": "ASM-04",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-010",
+    "to": "API-OP-033",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-010",
+    "to": "API-OP-034",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-010",
+    "to": "API-OP-035",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-010",
+    "to": "API-OP-036",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-010",
+    "to": "API-OP-037",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-010",
+    "to": "API-OP-038",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-010",
+    "to": "API-OP-028",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-010",
+    "to": "API-OP-013",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-010",
+    "to": "QA-T08",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-010",
+    "to": "UX-AC04",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-010",
+    "to": "assessment.assessments",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-010",
+    "to": "assessment.assessment_revisions",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-010",
+    "to": "assessment.revision_departments",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-010",
+    "to": "assessment.assessment_units",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "UC-011",
+    "to": "US-011",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "US-011",
+    "to": "ASM-05",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-011",
+    "to": "API-OP-039",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-011",
+    "to": "API-OP-040",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-011",
+    "to": "API-OP-041",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-011",
+    "to": "API-OP-021",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-011",
+    "to": "QA-T08",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-011",
+    "to": "SEC-T05",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-011",
+    "to": "assessment.assessment_assignments",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "UC-012",
+    "to": "US-012",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "US-012",
+    "to": "ASM-04",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-012",
+    "to": "ASM-06",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-012",
+    "to": "API-OP-037",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-012",
+    "to": "API-OP-042",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-012",
+    "to": "API-OP-043",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-012",
+    "to": "QA-T08",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-012",
+    "to": "QA-T09",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-012",
+    "to": "UX-AC05",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-012",
+    "to": "assessment.assessment_revisions",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-012",
+    "to": "assessment.assessment_units",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "UC-013",
+    "to": "US-013",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "US-013",
+    "to": "ASM-06",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-013",
+    "to": "ASM-07",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-013",
+    "to": "API-OP-044",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-013",
+    "to": "API-OP-045",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-013",
+    "to": "API-OP-046",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-013",
+    "to": "API-OP-047",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-013",
+    "to": "UCS-T05",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-013",
+    "to": "UCS-T06",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-013",
+    "to": "API-T04",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-013",
+    "to": "API-T05",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-013",
+    "to": "QA-T01",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-013",
+    "to": "SES-AC01",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-013",
+    "to": "SES-AC02",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-013",
+    "to": "SES-AC03",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-013",
+    "to": "UX-AC06",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-013",
+    "to": "UX-AC07",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-013",
+    "to": "UX-AC08",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-013",
+    "to": "UX-AC09",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-013",
+    "to": "UX-AC36",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-013",
+    "to": "assessment.responses",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-013",
+    "to": "assessment.criterion_checks",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-013",
+    "to": "assessment.response_history",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "UC-014",
+    "to": "US-014",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "US-014",
+    "to": "ASM-08",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-014",
+    "to": "API-OP-044",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-014",
+    "to": "API-OP-050",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-014",
+    "to": "API-OP-052",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-014",
+    "to": "UCS-T07",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-014",
+    "to": "API-T06",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-014",
+    "to": "SES-AC04",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-014",
+    "to": "UX-AC10",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-014",
+    "to": "assessment.assessment_units",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-014",
+    "to": "assessment.responses",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-014",
+    "to": "assessment.response_history",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "UC-015",
+    "to": "US-015",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "US-015",
+    "to": "ASM-08",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-015",
+    "to": "API-OP-044",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-015",
+    "to": "API-OP-051",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-015",
+    "to": "UCS-T07",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-015",
+    "to": "API-T06",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-015",
+    "to": "SES-AC05",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-015",
+    "to": "assessment.assessment_units",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-015",
+    "to": "assessment.responses",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-015",
+    "to": "assessment.response_history",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "UC-016",
+    "to": "US-016",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "US-016",
+    "to": "EVD-01",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-016",
+    "to": "EVD-02",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-016",
+    "to": "API-OP-056",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-016",
+    "to": "API-OP-057",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-016",
+    "to": "API-OP-058",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-016",
+    "to": "API-OP-059",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-016",
+    "to": "SEC-T11",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-016",
+    "to": "API-T09",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-016",
+    "to": "EMM-T07",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-016",
+    "to": "EMM-T13",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-016",
+    "to": "UX-AC12",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-016",
+    "to": "UX-AC13",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-016",
+    "to": "evidence.evidence_items",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-016",
+    "to": "evidence.evidence_files",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-016",
+    "to": "evidence.evidence_links",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-016",
+    "to": "system.jobs",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "UC-017",
+    "to": "US-017",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "US-017",
+    "to": "EVD-03",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-017",
+    "to": "API-OP-059",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-017",
+    "to": "API-OP-061",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-017",
+    "to": "API-OP-062",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-017",
+    "to": "UCS-T08",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-017",
+    "to": "EMM-T01",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-017",
+    "to": "EMM-T18",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-017",
+    "to": "UX-AC14",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-017",
+    "to": "evidence.evidence_reviews",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-017",
+    "to": "evidence.evidence_links",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "UC-018",
+    "to": "US-018",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "US-018",
+    "to": "EVD-04",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-018",
+    "to": "API-OP-056",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-018",
+    "to": "API-OP-063",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-018",
+    "to": "API-OP-064",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-018",
+    "to": "UCS-T09",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-018",
+    "to": "UCS-T10",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-018",
+    "to": "API-T10",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-018",
+    "to": "EMM-T02",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-018",
+    "to": "EMM-T03",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-018",
+    "to": "EMM-T04",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-018",
+    "to": "EMM-T06",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-018",
+    "to": "EMM-T08",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-018",
+    "to": "EMM-T09",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-018",
+    "to": "EMM-T10",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-018",
+    "to": "EMM-T19",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-018",
+    "to": "EMM-T20",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-018",
+    "to": "SES-AC08",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-018",
+    "to": "UX-AC15",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-018",
+    "to": "evidence.unit_reviews",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-018",
+    "to": "assessment.criterion_checks",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "UC-019",
+    "to": "US-019",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "US-019",
+    "to": "ASM-09",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-019",
+    "to": "API-OP-053",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-019",
+    "to": "API-OP-054",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-019",
+    "to": "API-OP-055",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-019",
+    "to": "API-OP-043",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-019",
+    "to": "QA-T05",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-019",
+    "to": "SES-AC09",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-019",
+    "to": "UX-AC11",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-019",
+    "to": "assessment.targets",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "UC-020",
+    "to": "US-020",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "US-020",
+    "to": "ANA-02",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-020",
+    "to": "API-OP-067",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-020",
+    "to": "MM-T01",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-020",
+    "to": "MM-T02",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-020",
+    "to": "MM-T03",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-020",
+    "to": "MM-T04",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-020",
+    "to": "MM-T05",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-020",
+    "to": "MM-T06",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-020",
+    "to": "MM-T11",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-020",
+    "to": "MM-T13",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-020",
+    "to": "API-T11",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-020",
+    "to": "QA-T02",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-020",
+    "to": "QA-T03",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-020",
+    "to": "QA-T04",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-020",
+    "to": "SES-AC06",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-020",
+    "to": "SES-AC07",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-020",
+    "to": "SES-AC11",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-020",
+    "to": "SES-AC12",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-020",
+    "to": "SES-AC13",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-020",
+    "to": "SES-AC20",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-020",
+    "to": "UX-AC16",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-020",
+    "to": "UX-AC17",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-020",
+    "to": "analysis.result_snapshots",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-020",
+    "to": "analysis.aggregate_results",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-020",
+    "to": "analysis.unit_results",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "UC-021",
+    "to": "US-021",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "US-021",
+    "to": "ANA-03",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-021",
+    "to": "API-OP-068",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-021",
+    "to": "API-OP-069",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-021",
+    "to": "MM-T07",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-021",
+    "to": "MM-T08",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-021",
+    "to": "MM-T09",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-021",
+    "to": "MM-T10",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-021",
+    "to": "UCS-T12",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-021",
+    "to": "UCS-T21",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-021",
+    "to": "QA-T05",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-021",
+    "to": "SES-AC10",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-021",
+    "to": "RES-AC09",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-021",
+    "to": "RES-AC16",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-021",
+    "to": "UX-AC19",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-021",
+    "to": "analysis.unit_results",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-021",
+    "to": "assessment.targets",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "UC-022",
+    "to": "US-022",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "US-022",
+    "to": "REC-01",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-022",
+    "to": "API-OP-073",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-022",
+    "to": "API-OP-074",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-022",
+    "to": "RES-AC01",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-022",
+    "to": "RES-AC02",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-022",
+    "to": "RES-AC03",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-022",
+    "to": "RES-AC04",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-022",
+    "to": "RES-AC05",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-022",
+    "to": "RES-AC06",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-022",
+    "to": "RES-AC07",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-022",
+    "to": "RES-AC08",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-022",
+    "to": "RES-AC09",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-022",
+    "to": "RES-AC10",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-022",
+    "to": "RES-AC11",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-022",
+    "to": "RES-AC12",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-022",
+    "to": "RES-AC13",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-022",
+    "to": "RES-AC14",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-022",
+    "to": "RES-AC15",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-022",
+    "to": "RES-AC18",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-022",
+    "to": "RES-AC19",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-022",
+    "to": "RES-AC20",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-022",
+    "to": "RES-AC21",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-022",
+    "to": "RES-AC22",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-022",
+    "to": "RES-AC23",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-022",
+    "to": "RES-AC29",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-022",
+    "to": "UX-AC21",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-022",
+    "to": "UX-AC38",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-022",
+    "to": "catalog.recommendation_rules",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-022",
+    "to": "analysis.recommendations",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-022",
+    "to": "analysis.recommendation_revisions",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "UC-023",
+    "to": "US-023",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "US-023",
+    "to": "REC-02",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-023",
+    "to": "REC-03",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-023",
+    "to": "API-OP-073",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-023",
+    "to": "API-OP-075",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-023",
+    "to": "API-OP-076",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-023",
+    "to": "API-OP-077",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-023",
+    "to": "RES-AC14",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-023",
+    "to": "RES-AC16",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-023",
+    "to": "RES-AC17",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-023",
+    "to": "RES-AC19",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-023",
+    "to": "RES-AC20",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-023",
+    "to": "RES-AC27",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-023",
+    "to": "UX-AC22",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-023",
+    "to": "UX-AC23",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-023",
+    "to": "analysis.recommendations",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-023",
+    "to": "analysis.recommendation_revisions",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "UC-024",
+    "to": "US-024",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "US-024",
+    "to": "LIF-01",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-024",
+    "to": "API-OP-078",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-024",
+    "to": "QA-T10",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-024",
+    "to": "assessment.assessment_revisions",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "UC-025",
+    "to": "US-025",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "US-025",
+    "to": "LIF-01",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-025",
+    "to": "API-OP-079",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-025",
+    "to": "QA-T10",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-025",
+    "to": "assessment.assessment_revisions",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "UC-026",
+    "to": "US-026",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "US-026",
+    "to": "LIF-01",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-026",
+    "to": "API-OP-080",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-026",
+    "to": "API-OP-081",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-026",
+    "to": "UCS-T13",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-026",
+    "to": "UCS-T14",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-026",
+    "to": "DB-T07",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-026",
+    "to": "DB-T16",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-026",
+    "to": "API-T12",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-026",
+    "to": "EMM-T14",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-026",
+    "to": "SES-AC15",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-026",
+    "to": "SES-AC17",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-026",
+    "to": "SES-AC19",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-026",
+    "to": "RES-AC24",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-026",
+    "to": "UX-AC24",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-026",
+    "to": "UX-AC25",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-026",
+    "to": "assessment.assessment_revisions",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-026",
+    "to": "analysis.result_snapshots",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-026",
+    "to": "analysis.aggregate_results",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-026",
+    "to": "analysis.unit_results",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "UC-027",
+    "to": "US-027",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "US-027",
+    "to": "LIF-02",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-027",
+    "to": "API-OP-082",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-027",
+    "to": "DB-T08",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-027",
+    "to": "QA-T10",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-027",
+    "to": "assessment.assessment_revisions",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "UC-028",
+    "to": "US-028",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "US-028",
+    "to": "LIF-02",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-028",
+    "to": "ASM-03",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-028",
+    "to": "API-OP-083",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-028",
+    "to": "API-OP-036",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-028",
+    "to": "API-OP-037",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-028",
+    "to": "UCS-T15",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-028",
+    "to": "API-T13",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-028",
+    "to": "MM-T12",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-028",
+    "to": "EMM-T15",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-028",
+    "to": "SES-AC14",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-028",
+    "to": "RES-AC25",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-028",
+    "to": "UX-AC26",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-028",
+    "to": "assessment.assessment_revisions",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-028",
+    "to": "assessment.assessment_units",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-028",
+    "to": "assessment.response_history",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-028",
+    "to": "analysis.result_snapshots",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "UC-029",
+    "to": "US-029",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "US-029",
+    "to": "ANA-01",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-029",
+    "to": "API-OP-070",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-029",
+    "to": "QA-T10",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-029",
+    "to": "QA-T13",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-029",
+    "to": "UX-AC16",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-029",
+    "to": "UX-AC17",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-029",
+    "to": "UX-AC40",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-029",
+    "to": "analysis.result_snapshots",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-029",
+    "to": "analysis.aggregate_results",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-029",
+    "to": "analysis.unit_results",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "UC-030",
+    "to": "US-030",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "US-030",
+    "to": "ANA-02",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-030",
+    "to": "API-OP-071",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-030",
+    "to": "UCS-T16",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-030",
+    "to": "API-T17",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-030",
+    "to": "QA-T16",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-030",
+    "to": "UX-AC18",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-030",
+    "to": "UX-AC33",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-030",
+    "to": "analysis.aggregate_results",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-030",
+    "to": "analysis.unit_results",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "UC-031",
+    "to": "US-031",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "US-031",
+    "to": "REP-01",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-031",
+    "to": "API-OP-084",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-031",
+    "to": "UCS-T17",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-031",
+    "to": "API-T14",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-031",
+    "to": "QA-T14",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-031",
+    "to": "RES-AC28",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-031",
+    "to": "reporting.reports",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-031",
+    "to": "system.jobs",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "UC-032",
+    "to": "US-032",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "US-032",
+    "to": "REP-01",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-032",
+    "to": "API-OP-085",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-032",
+    "to": "API-OP-086",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-032",
+    "to": "API-OP-087",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-032",
+    "to": "API-OP-088",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-032",
+    "to": "API-OP-095",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-032",
+    "to": "UCS-T18",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-032",
+    "to": "API-T15",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-032",
+    "to": "DB-T17",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-032",
+    "to": "UX-AC27",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-032",
+    "to": "UX-AC28",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-032",
+    "to": "reporting.reports",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-032",
+    "to": "system.jobs",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "UC-033",
+    "to": "US-033",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "US-033",
+    "to": "ANA-04",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-033",
+    "to": "API-OP-072",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-033",
+    "to": "UCS-T19",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-033",
+    "to": "QA-T06",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-033",
+    "to": "SES-AC18",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-033",
+    "to": "UX-AC20",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-033",
+    "to": "analysis.result_snapshots",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-033",
+    "to": "analysis.aggregate_results",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-033",
+    "to": "analysis.unit_results",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "UC-034",
+    "to": "US-034",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "US-034",
+    "to": "AUD-01",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-034",
+    "to": "ADM-05",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-034",
+    "to": "API-OP-093",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-034",
+    "to": "API-OP-094",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-034",
+    "to": "DB-T15",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-034",
+    "to": "SEC-T17",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-034",
+    "to": "QA-T11",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-034",
+    "to": "audit.events",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-034",
+    "to": "audit.platform_events",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "UC-035",
+    "to": "US-035",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "US-035",
+    "to": "AUTH-03",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-035",
+    "to": "ADM-04",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-035",
+    "to": "ORG-01",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-035",
+    "to": "API-OP-006",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-035",
+    "to": "API-OP-007",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-035",
+    "to": "API-OP-089",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-035",
+    "to": "API-OP-090",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-035",
+    "to": "API-OP-091",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-035",
+    "to": "API-OP-092",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-035",
+    "to": "QA-T17",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-035",
+    "to": "UX-AC34",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-035",
+    "to": "system.instance_settings",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-035",
+    "to": "system.organization_settings",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-035",
+    "to": "iam.users",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "UC-036",
+    "to": "US-036",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "US-036",
+    "to": "EVD-02",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-036",
+    "to": "EVD-03",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-036",
+    "to": "API-OP-056",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-036",
+    "to": "API-OP-059",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-036",
+    "to": "API-OP-060",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-036",
+    "to": "SEC-T12",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-036",
+    "to": "EMM-T05",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-036",
+    "to": "EMM-T11",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-036",
+    "to": "UX-AC28",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-036",
+    "to": "evidence.evidence_items",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-036",
+    "to": "evidence.evidence_files",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-036",
+    "to": "evidence.evidence_links",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "UC-037",
+    "to": "US-037",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "UC-038",
+    "to": "US-038",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "UC-039",
+    "to": "US-039",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "UC-040",
+    "to": "US-040",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "UC-002",
+    "to": "US-041",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "US-041",
+    "to": "AUTH-01",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-041",
+    "to": "API-OP-005",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-041",
+    "to": "SEC-T01",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-041",
+    "to": "iam.users",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "UC-013",
+    "to": "US-042",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "US-042",
+    "to": "ASM-07",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-042",
+    "to": "API-OP-048",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-042",
+    "to": "API-OP-049",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-042",
+    "to": "QA-T09",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-042",
+    "to": "UCS-T05",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-042",
+    "to": "assessment.response_history",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "UC-031",
+    "to": "US-043",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "US-043",
+    "to": "REP-01",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-043",
+    "to": "API-OP-084",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-043",
+    "to": "API-OP-085",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-043",
+    "to": "API-OP-087",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-043",
+    "to": "API-T23",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-043",
+    "to": "SEC-T16",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-043",
+    "to": "QA-T11",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-043",
+    "to": "reporting.reports",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-043",
+    "to": "system.jobs",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "UC-036",
+    "to": "US-044",
+    "relation": "realized_by",
+    "status": "CANDIDATE",
+    "source": "06/07: ID and purpose match"
+  },
+  {
+    "from": "US-044",
+    "to": "EVD-02",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-044",
+    "to": "EVD-05",
+    "relation": "presented_in",
+    "status": "CANDIDATE",
+    "source": "13: screen inventory / RTM mapping"
+  },
+  {
+    "from": "US-044",
+    "to": "API-OP-065",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-044",
+    "to": "API-OP-066",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08: operation catalog / RTM mapping"
+  },
+  {
+    "from": "US-044",
+    "to": "UCS-T20",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-044",
+    "to": "DB-T20",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-044",
+    "to": "SEC-T13",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-044",
+    "to": "API-T18",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-044",
+    "to": "EMM-T12",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-044",
+    "to": "EMM-T16",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-044",
+    "to": "UX-AC39",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "10 / 03.3–03.5 / 13: RTM mapping"
+  },
+  {
+    "from": "US-044",
+    "to": "evidence.evidence_items",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-044",
+    "to": "evidence.evidence_files",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-044",
+    "to": "evidence.evidence_links",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "US-044",
+    "to": "system.jobs",
+    "relation": "uses_table",
+    "status": "CANDIDATE",
+    "source": "05: table purpose / RTM mapping"
+  },
+  {
+    "from": "AUTH-01",
+    "to": "API-OP-001",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "AUTH-01",
+    "to": "API-OP-002",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "AUTH-01",
+    "to": "API-OP-005",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "AUTH-02",
+    "to": "API-OP-003",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "AUTH-02",
+    "to": "API-OP-008",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "AUTH-02",
+    "to": "API-OP-012",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "AUTH-03",
+    "to": "API-OP-004",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "AUTH-03",
+    "to": "API-OP-006",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "AUTH-03",
+    "to": "API-OP-007",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ORG-01",
+    "to": "API-OP-010",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ORG-01",
+    "to": "API-OP-011",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ORG-01",
+    "to": "API-OP-091",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ORG-01",
+    "to": "API-OP-092",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ORG-02",
+    "to": "API-OP-013",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ORG-02",
+    "to": "API-OP-014",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ORG-02",
+    "to": "API-OP-015",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ORG-03",
+    "to": "API-OP-020",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ORG-03",
+    "to": "API-OP-021",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ORG-03",
+    "to": "API-OP-022",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ORG-03",
+    "to": "API-OP-023",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ORG-03",
+    "to": "API-OP-024",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "CAT-01",
+    "to": "API-OP-025",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "CAT-01",
+    "to": "API-OP-026",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "CAT-01",
+    "to": "API-OP-027",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "CAT-01",
+    "to": "API-OP-028",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "CAT-01",
+    "to": "API-OP-029",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ASM-01",
+    "to": "API-OP-033",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ASM-02",
+    "to": "API-OP-034",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ASM-02",
+    "to": "API-OP-028",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ASM-02",
+    "to": "API-OP-013",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ASM-02",
+    "to": "API-OP-021",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ASM-03",
+    "to": "API-OP-035",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ASM-03",
+    "to": "API-OP-036",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ASM-04",
+    "to": "API-OP-037",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ASM-04",
+    "to": "API-OP-038",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ASM-04",
+    "to": "API-OP-042",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ASM-05",
+    "to": "API-OP-039",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ASM-05",
+    "to": "API-OP-040",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ASM-05",
+    "to": "API-OP-041",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ASM-05",
+    "to": "API-OP-021",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ASM-06",
+    "to": "API-OP-043",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ASM-07",
+    "to": "API-OP-044",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ASM-07",
+    "to": "API-OP-045",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ASM-07",
+    "to": "API-OP-046",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ASM-07",
+    "to": "API-OP-047",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ASM-07",
+    "to": "API-OP-048",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ASM-07",
+    "to": "API-OP-049",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ASM-08",
+    "to": "API-OP-044",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ASM-08",
+    "to": "API-OP-050",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ASM-08",
+    "to": "API-OP-051",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ASM-08",
+    "to": "API-OP-052",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ASM-09",
+    "to": "API-OP-043",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ASM-09",
+    "to": "API-OP-053",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ASM-09",
+    "to": "API-OP-054",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ASM-09",
+    "to": "API-OP-055",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "EVD-01",
+    "to": "API-OP-043",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "EVD-01",
+    "to": "API-OP-056",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "EVD-02",
+    "to": "API-OP-056",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "EVD-02",
+    "to": "API-OP-057",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "EVD-02",
+    "to": "API-OP-058",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "EVD-02",
+    "to": "API-OP-059",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "EVD-02",
+    "to": "API-OP-060",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "EVD-02",
+    "to": "API-OP-065",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "EVD-03",
+    "to": "API-OP-059",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "EVD-03",
+    "to": "API-OP-060",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "EVD-03",
+    "to": "API-OP-061",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "EVD-03",
+    "to": "API-OP-062",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "EVD-04",
+    "to": "API-OP-056",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "EVD-04",
+    "to": "API-OP-063",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "EVD-04",
+    "to": "API-OP-064",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "EVD-05",
+    "to": "API-OP-059",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "EVD-05",
+    "to": "API-OP-066",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ANA-01",
+    "to": "API-OP-037",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ANA-01",
+    "to": "API-OP-070",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ANA-02",
+    "to": "API-OP-067",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ANA-02",
+    "to": "API-OP-071",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ANA-03",
+    "to": "API-OP-068",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ANA-03",
+    "to": "API-OP-069",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ANA-04",
+    "to": "API-OP-033",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ANA-04",
+    "to": "API-OP-072",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "REC-01",
+    "to": "API-OP-073",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "REC-01",
+    "to": "API-OP-074",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "REC-02",
+    "to": "API-OP-073",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "REC-02",
+    "to": "API-OP-076",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "REC-02",
+    "to": "API-OP-077",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "REC-03",
+    "to": "API-OP-043",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "REC-03",
+    "to": "API-OP-068",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "REC-03",
+    "to": "API-OP-075",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "LIF-01",
+    "to": "API-OP-078",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "LIF-01",
+    "to": "API-OP-079",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "LIF-01",
+    "to": "API-OP-080",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "LIF-01",
+    "to": "API-OP-081",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "LIF-02",
+    "to": "API-OP-036",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "LIF-02",
+    "to": "API-OP-037",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "LIF-02",
+    "to": "API-OP-082",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "LIF-02",
+    "to": "API-OP-083",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "REP-01",
+    "to": "API-OP-084",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "REP-01",
+    "to": "API-OP-085",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "REP-01",
+    "to": "API-OP-086",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "REP-01",
+    "to": "API-OP-087",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "REP-01",
+    "to": "API-OP-088",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "REP-01",
+    "to": "API-OP-095",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "AUD-01",
+    "to": "API-OP-093",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ADM-01",
+    "to": "API-OP-008",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ADM-01",
+    "to": "API-OP-009",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ADM-02",
+    "to": "API-OP-016",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ADM-02",
+    "to": "API-OP-017",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ADM-02",
+    "to": "API-OP-018",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ADM-02",
+    "to": "API-OP-019",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ADM-02",
+    "to": "API-OP-020",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ADM-03",
+    "to": "API-OP-025",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ADM-03",
+    "to": "API-OP-026",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ADM-03",
+    "to": "API-OP-027",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ADM-03",
+    "to": "API-OP-028",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ADM-03",
+    "to": "API-OP-029",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ADM-03",
+    "to": "API-OP-030",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ADM-03",
+    "to": "API-OP-031",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ADM-03",
+    "to": "API-OP-032",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ADM-04",
+    "to": "API-OP-089",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ADM-04",
+    "to": "API-OP-090",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "ADM-05",
+    "to": "API-OP-094",
+    "relation": "calls_api",
+    "status": "CANDIDATE",
+    "source": "13: prior proposed screen mapping / 08 exact operation"
+  },
+  {
+    "from": "EN-001",
+    "to": "system.jobs",
+    "relation": "supports_table",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-001",
+    "to": "DB-T14",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-001",
+    "to": "QA-T12",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-001",
+    "to": "SEC-T19",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-001",
+    "to": "SYS-01",
+    "relation": "supports_screen",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-002",
+    "to": "iam.permissions",
+    "relation": "supports_table",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-002",
+    "to": "iam.role_permissions",
+    "relation": "supports_table",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-002",
+    "to": "audit.events",
+    "relation": "supports_table",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-002",
+    "to": "audit.platform_events",
+    "relation": "supports_table",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-002",
+    "to": "DB-T01",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-002",
+    "to": "DB-T02",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-002",
+    "to": "DB-T03",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-002",
+    "to": "DB-T11",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-002",
+    "to": "SEC-T03",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-002",
+    "to": "SEC-T04",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-002",
+    "to": "SEC-T05",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-002",
+    "to": "SEC-T06",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-002",
+    "to": "API-T02",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-002",
+    "to": "API-T03",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-002",
+    "to": "API-T19",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-002",
+    "to": "API-T20",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-002",
+    "to": "UX-AC30",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-002",
+    "to": "UX-AC37",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-002",
+    "to": "SES-AC16",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-002",
+    "to": "RES-AC20",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-002",
+    "to": "EMM-T11",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-002",
+    "to": "SYS-01",
+    "relation": "supports_screen",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-003",
+    "to": "SEC-T20",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-003",
+    "to": "QA-T12",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-004",
+    "to": "catalog.instrument_versions",
+    "relation": "supports_table",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-004",
+    "to": "catalog.rubric_criteria",
+    "relation": "supports_table",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-004",
+    "to": "catalog.recommendation_rules",
+    "relation": "supports_table",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-004",
+    "to": "DB-T06",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-004",
+    "to": "DB-T18",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-004",
+    "to": "SEC-T23",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-004",
+    "to": "RES-AC26",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-004",
+    "to": "UCS-T04",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-004",
+    "to": "ADM-03",
+    "relation": "supports_screen",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-005",
+    "to": "system.jobs",
+    "relation": "supports_table",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-005",
+    "to": "system.idempotency_keys",
+    "relation": "supports_table",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-005",
+    "to": "evidence.evidence_files",
+    "relation": "supports_table",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-005",
+    "to": "reporting.reports",
+    "relation": "supports_table",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-005",
+    "to": "DB-T12",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-005",
+    "to": "DB-T13",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-005",
+    "to": "API-T08",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-005",
+    "to": "API-T24",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-005",
+    "to": "SEC-T11",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-005",
+    "to": "SEC-T15",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-005",
+    "to": "SEC-T16",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-006",
+    "to": "analysis.aggregate_results",
+    "relation": "supports_table",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-006",
+    "to": "analysis.unit_results",
+    "relation": "supports_table",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-006",
+    "to": "analysis.result_snapshots",
+    "relation": "supports_table",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-006",
+    "to": "MM-T01",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-006",
+    "to": "MM-T02",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-006",
+    "to": "MM-T03",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-006",
+    "to": "MM-T04",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-006",
+    "to": "MM-T05",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-006",
+    "to": "MM-T06",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-006",
+    "to": "MM-T07",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-006",
+    "to": "MM-T08",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-006",
+    "to": "MM-T09",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-006",
+    "to": "MM-T10",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-006",
+    "to": "MM-T11",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-006",
+    "to": "MM-T12",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-006",
+    "to": "MM-T13",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-006",
+    "to": "QA-T01",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-006",
+    "to": "QA-T02",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-006",
+    "to": "QA-T03",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-006",
+    "to": "QA-T04",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-006",
+    "to": "QA-T05",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-006",
+    "to": "QA-T06",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-007",
+    "to": "system.jobs",
+    "relation": "supports_table",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-007",
+    "to": "audit.events",
+    "relation": "supports_table",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-007",
+    "to": "DB-T14",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-007",
+    "to": "SEC-T21",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-007",
+    "to": "SEC-T22",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-007",
+    "to": "EMM-T17",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-007",
+    "to": "QA-T15",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-007",
+    "to": "SYS-01",
+    "relation": "supports_screen",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-008",
+    "to": "SEC-T24",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-008",
+    "to": "API-T22",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-008",
+    "to": "SEC-T07",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-008",
+    "to": "SEC-T08",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-008",
+    "to": "SEC-T09",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-008",
+    "to": "SEC-T10",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-008",
+    "to": "SYS-01",
+    "relation": "supports_screen",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-009",
+    "to": "QA-T13",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-009",
+    "to": "QA-T14",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-009",
+    "to": "QA-T15",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-009",
+    "to": "QA-T16",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-009",
+    "to": "QA-T17",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-009",
+    "to": "UX-AC31",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-009",
+    "to": "UX-AC32",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-009",
+    "to": "UX-AC33",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-009",
+    "to": "UX-AC35",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-009",
+    "to": "SYS-01",
+    "relation": "supports_screen",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-010",
+    "to": "catalog.instrument_versions",
+    "relation": "supports_table",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-010",
+    "to": "QA-T18",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-010",
+    "to": "QA-T19",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-010",
+    "to": "QA-T20",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "07:§10 / RTM mapping"
+  },
+  {
+    "from": "EN-007",
+    "to": "API-OP-096",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08:§7.11 / operational"
+  },
+  {
+    "from": "EN-007",
+    "to": "API-OP-097",
+    "relation": "uses_api",
+    "status": "CANDIDATE",
+    "source": "08:§7.11 / operational"
+  },
+  {
+    "from": "SEC-01",
+    "to": "SEC-T01",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-01",
+    "to": "API-T01",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-02",
+    "to": "SEC-T01",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-02",
+    "to": "UCS-T01",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-03",
+    "to": "SEC-T02",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-03",
+    "to": "UX-AC03",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-04",
+    "to": "SEC-T03",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-04",
+    "to": "API-T02",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-05",
+    "to": "SEC-T04",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-05",
+    "to": "SEC-T05",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-05",
+    "to": "API-T03",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-05",
+    "to": "API-T04",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-05",
+    "to": "API-T20",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-05",
+    "to": "UX-AC30",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-06",
+    "to": "SEC-T06",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-06",
+    "to": "DB-T01",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-06",
+    "to": "DB-T02",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-06",
+    "to": "DB-T03",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-06",
+    "to": "DB-T11",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-07",
+    "to": "SEC-T05",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-07",
+    "to": "UCS-T03",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-07",
+    "to": "API-T20",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-08",
+    "to": "SEC-T07",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-08",
+    "to": "API-T05",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-08",
+    "to": "API-T19",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-09",
+    "to": "SEC-T08",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-10",
+    "to": "SEC-T09",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-11",
+    "to": "SEC-T10",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-11",
+    "to": "SEC-T22",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-12",
+    "to": "SEC-T10",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-13",
+    "to": "SEC-T11",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-13",
+    "to": "DB-T13",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-13",
+    "to": "EMM-T13",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-14",
+    "to": "SEC-T12",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-14",
+    "to": "API-T09",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-14",
+    "to": "UCS-T08",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-15",
+    "to": "SEC-T13",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-15",
+    "to": "DB-T20",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-15",
+    "to": "API-T18",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-16",
+    "to": "SEC-T14",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-16",
+    "to": "DB-T07",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-16",
+    "to": "DB-T08",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-16",
+    "to": "API-T12",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-17",
+    "to": "SEC-T15",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-17",
+    "to": "API-T07",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-17",
+    "to": "API-T08",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-17",
+    "to": "API-T24",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-18",
+    "to": "SEC-T16",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-18",
+    "to": "API-T14",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-18",
+    "to": "API-T15",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-18",
+    "to": "API-T23",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-19",
+    "to": "SEC-T17",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-19",
+    "to": "DB-T15",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-20",
+    "to": "SEC-T18",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-20",
+    "to": "QA-T13",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-21",
+    "to": "SEC-T19",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-22",
+    "to": "SEC-T20",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-23",
+    "to": "SEC-T21",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-24",
+    "to": "SEC-T22",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-24",
+    "to": "DB-T14",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-25",
+    "to": "SEC-T23",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-25",
+    "to": "DB-T06",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-25",
+    "to": "DB-T18",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "SEC-26",
+    "to": "SEC-T24",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "09: control and test purpose / RTM mapping"
+  },
+  {
+    "from": "RF-06",
+    "to": "BR-EV-001",
+    "relation": "constrained_by",
+    "status": "DOCUMENTED_GROUP_CONTEXT",
+    "source": "03.3:L1355–1369"
+  },
+  {
+    "from": "BR-EV-001",
+    "to": "SES-AC08",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "BR-EV-001",
+    "to": "RES-AC27",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "RF-06",
+    "to": "BR-EV-002",
+    "relation": "constrained_by",
+    "status": "DOCUMENTED_GROUP_CONTEXT",
+    "source": "03.3:L1355–1369"
+  },
+  {
+    "from": "BR-EV-002",
+    "to": "EMM-T01",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "RF-06",
+    "to": "BR-EV-003",
+    "relation": "constrained_by",
+    "status": "DOCUMENTED_GROUP_CONTEXT",
+    "source": "03.3:L1355–1369"
+  },
+  {
+    "from": "BR-EV-003",
+    "to": "EMM-T02",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "RF-06",
+    "to": "BR-EV-004",
+    "relation": "constrained_by",
+    "status": "DOCUMENTED_GROUP_CONTEXT",
+    "source": "03.3:L1355–1369"
+  },
+  {
+    "from": "BR-EV-004",
+    "to": "SEC-T05",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "RF-06",
+    "to": "BR-EV-005",
+    "relation": "constrained_by",
+    "status": "DOCUMENTED_GROUP_CONTEXT",
+    "source": "03.3:L1355–1369"
+  },
+  {
+    "from": "BR-EV-005",
+    "to": "EMM-T20",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "RF-06",
+    "to": "BR-EV-006",
+    "relation": "constrained_by",
+    "status": "DOCUMENTED_GROUP_CONTEXT",
+    "source": "03.3:L1355–1369"
+  },
+  {
+    "from": "BR-EV-006",
+    "to": "EMM-T11",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "RF-06",
+    "to": "BR-EV-007",
+    "relation": "constrained_by",
+    "status": "DOCUMENTED_GROUP_CONTEXT",
+    "source": "03.3:L1355–1369"
+  },
+  {
+    "from": "BR-EV-007",
+    "to": "EMM-T17",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "RF-06",
+    "to": "BR-EV-008",
+    "relation": "constrained_by",
+    "status": "DOCUMENTED_GROUP_CONTEXT",
+    "source": "03.3:L1355–1369"
+  },
+  {
+    "from": "BR-EV-008",
+    "to": "EMM-T18",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "RF-06",
+    "to": "BR-EV-009",
+    "relation": "constrained_by",
+    "status": "DOCUMENTED_GROUP_CONTEXT",
+    "source": "03.3:L1355–1369"
+  },
+  {
+    "from": "BR-EV-009",
+    "to": "EMM-T04",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "BR-EV-009",
+    "to": "EMM-T05",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "BR-EV-009",
+    "to": "EMM-T12",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "RF-06",
+    "to": "BR-EV-010",
+    "relation": "constrained_by",
+    "status": "DOCUMENTED_GROUP_CONTEXT",
+    "source": "03.3:L1355–1369"
+  },
+  {
+    "from": "BR-EV-010",
+    "to": "QA-T04",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "BR-EV-010",
+    "to": "SES-AC08",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "RF-06",
+    "to": "BR-EV-011",
+    "relation": "constrained_by",
+    "status": "DOCUMENTED_GROUP_CONTEXT",
+    "source": "03.3:L1355–1369"
+  },
+  {
+    "from": "BR-EV-011",
+    "to": "UCS-T13",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "BR-EV-011",
+    "to": "DB-T16",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "RF-06",
+    "to": "BR-EV-012",
+    "relation": "constrained_by",
+    "status": "DOCUMENTED_GROUP_CONTEXT",
+    "source": "03.3:L1355–1369"
+  },
+  {
+    "from": "BR-EV-012",
+    "to": "EMM-T16",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "BR-EV-012",
+    "to": "DB-T20",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "RF-06",
+    "to": "BR-EV-013",
+    "relation": "constrained_by",
+    "status": "DOCUMENTED_GROUP_CONTEXT",
+    "source": "03.3:L1355–1369"
+  },
+  {
+    "from": "BR-EV-013",
+    "to": "EMM-T15",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "BR-EV-013",
+    "to": "SES-AC14",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "RF-06",
+    "to": "BR-EV-014",
+    "relation": "constrained_by",
+    "status": "DOCUMENTED_GROUP_CONTEXT",
+    "source": "03.3:L1355–1369"
+  },
+  {
+    "from": "BR-EV-014",
+    "to": "EMM-T02",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "BR-EV-014",
+    "to": "QA-T04",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "RF-06",
+    "to": "BR-EV-015",
+    "relation": "constrained_by",
+    "status": "DOCUMENTED_GROUP_CONTEXT",
+    "source": "03.3:L1355–1369"
+  },
+  {
+    "from": "BR-EV-015",
+    "to": "SES-AC03",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "BR-EV-015",
+    "to": "EMM-T08",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "RF-10",
+    "to": "BR-REC-001",
+    "relation": "constrained_by",
+    "status": "DOCUMENTED_GROUP_CONTEXT",
+    "source": "03.5:L1414–1431"
+  },
+  {
+    "from": "BR-REC-001",
+    "to": "RES-AC12",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "RF-10",
+    "to": "BR-REC-002",
+    "relation": "constrained_by",
+    "status": "DOCUMENTED_GROUP_CONTEXT",
+    "source": "03.5:L1414–1431"
+  },
+  {
+    "from": "BR-REC-002",
+    "to": "RES-AC07",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "BR-REC-002",
+    "to": "RES-AC26",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "RF-10",
+    "to": "BR-REC-003",
+    "relation": "constrained_by",
+    "status": "DOCUMENTED_GROUP_CONTEXT",
+    "source": "03.5:L1414–1431"
+  },
+  {
+    "from": "BR-REC-003",
+    "to": "RES-AC01",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "BR-REC-003",
+    "to": "RES-AC02",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "RF-10",
+    "to": "BR-REC-004",
+    "relation": "constrained_by",
+    "status": "DOCUMENTED_GROUP_CONTEXT",
+    "source": "03.5:L1414–1431"
+  },
+  {
+    "from": "BR-REC-004",
+    "to": "RES-AC04",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "RF-10",
+    "to": "BR-REC-005",
+    "relation": "constrained_by",
+    "status": "DOCUMENTED_GROUP_CONTEXT",
+    "source": "03.5:L1414–1431"
+  },
+  {
+    "from": "BR-REC-005",
+    "to": "RES-AC05",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "RF-10",
+    "to": "BR-REC-006",
+    "relation": "constrained_by",
+    "status": "DOCUMENTED_GROUP_CONTEXT",
+    "source": "03.5:L1414–1431"
+  },
+  {
+    "from": "BR-REC-006",
+    "to": "RES-AC03",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "RF-10",
+    "to": "BR-REC-007",
+    "relation": "constrained_by",
+    "status": "DOCUMENTED_GROUP_CONTEXT",
+    "source": "03.5:L1414–1431"
+  },
+  {
+    "from": "BR-REC-007",
+    "to": "RES-AC09",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "BR-REC-007",
+    "to": "RES-AC16",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "RF-10",
+    "to": "BR-REC-008",
+    "relation": "constrained_by",
+    "status": "DOCUMENTED_GROUP_CONTEXT",
+    "source": "03.5:L1414–1431"
+  },
+  {
+    "from": "BR-REC-008",
+    "to": "RES-AC16",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "RF-10",
+    "to": "BR-REC-009",
+    "relation": "constrained_by",
+    "status": "DOCUMENTED_GROUP_CONTEXT",
+    "source": "03.5:L1414–1431"
+  },
+  {
+    "from": "BR-REC-009",
+    "to": "RES-AC13",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "BR-REC-009",
+    "to": "RES-AC22",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "RF-10",
+    "to": "BR-REC-010",
+    "relation": "constrained_by",
+    "status": "DOCUMENTED_GROUP_CONTEXT",
+    "source": "03.5:L1414–1431"
+  },
+  {
+    "from": "BR-REC-010",
+    "to": "RES-AC15",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "BR-REC-010",
+    "to": "RES-AC18",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "BR-REC-010",
+    "to": "RES-AC19",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "RF-10",
+    "to": "BR-REC-011",
+    "relation": "constrained_by",
+    "status": "DOCUMENTED_GROUP_CONTEXT",
+    "source": "03.5:L1414–1431"
+  },
+  {
+    "from": "BR-REC-011",
+    "to": "RES-AC14",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "BR-REC-011",
+    "to": "RES-AC17",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "RF-10",
+    "to": "BR-REC-012",
+    "relation": "constrained_by",
+    "status": "DOCUMENTED_GROUP_CONTEXT",
+    "source": "03.5:L1414–1431"
+  },
+  {
+    "from": "BR-REC-012",
+    "to": "RES-AC19",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "RF-10",
+    "to": "BR-REC-013",
+    "relation": "constrained_by",
+    "status": "DOCUMENTED_GROUP_CONTEXT",
+    "source": "03.5:L1414–1431"
+  },
+  {
+    "from": "BR-REC-013",
+    "to": "RES-AC27",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "RF-10",
+    "to": "BR-REC-014",
+    "relation": "constrained_by",
+    "status": "DOCUMENTED_GROUP_CONTEXT",
+    "source": "03.5:L1414–1431"
+  },
+  {
+    "from": "BR-REC-014",
+    "to": "UCS-T21",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "RF-10",
+    "to": "BR-REC-015",
+    "relation": "constrained_by",
+    "status": "DOCUMENTED_GROUP_CONTEXT",
+    "source": "03.5:L1414–1431"
+  },
+  {
+    "from": "BR-REC-015",
+    "to": "RES-AC25",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "RF-10",
+    "to": "BR-REC-016",
+    "relation": "constrained_by",
+    "status": "DOCUMENTED_GROUP_CONTEXT",
+    "source": "03.5:L1414–1431"
+  },
+  {
+    "from": "BR-REC-016",
+    "to": "RES-AC07",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "BR-REC-016",
+    "to": "RES-AC26",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "RF-10",
+    "to": "BR-REC-017",
+    "relation": "constrained_by",
+    "status": "DOCUMENTED_GROUP_CONTEXT",
+    "source": "03.5:L1414–1431"
+  },
+  {
+    "from": "BR-REC-017",
+    "to": "RES-AC23",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "RF-10",
+    "to": "BR-REC-018",
+    "relation": "constrained_by",
+    "status": "DOCUMENTED_GROUP_CONTEXT",
+    "source": "03.5:L1414–1431"
+  },
+  {
+    "from": "BR-REC-018",
+    "to": "RES-AC20",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM semantic mapping; check full assertions"
+  },
+  {
+    "from": "US-020",
+    "to": "SES-TASK-01",
+    "relation": "implemented_by",
+    "status": "CANDIDATE",
+    "source": "03.4/03.5 task catalog / RTM mapping"
+  },
+  {
+    "from": "US-013",
+    "to": "SES-TASK-02",
+    "relation": "implemented_by",
+    "status": "CANDIDATE",
+    "source": "03.4/03.5 task catalog / RTM mapping"
+  },
+  {
+    "from": "US-013",
+    "to": "SES-TASK-03",
+    "relation": "implemented_by",
+    "status": "CANDIDATE",
+    "source": "03.4/03.5 task catalog / RTM mapping"
+  },
+  {
+    "from": "US-020",
+    "to": "SES-TASK-04",
+    "relation": "implemented_by",
+    "status": "CANDIDATE",
+    "source": "03.4/03.5 task catalog / RTM mapping"
+  },
+  {
+    "from": "US-020",
+    "to": "SES-TASK-05",
+    "relation": "implemented_by",
+    "status": "CANDIDATE",
+    "source": "03.4/03.5 task catalog / RTM mapping"
+  },
+  {
+    "from": "US-020",
+    "to": "SES-TASK-06",
+    "relation": "implemented_by",
+    "status": "CANDIDATE",
+    "source": "03.4/03.5 task catalog / RTM mapping"
+  },
+  {
+    "from": "US-021",
+    "to": "SES-TASK-07",
+    "relation": "implemented_by",
+    "status": "CANDIDATE",
+    "source": "03.4/03.5 task catalog / RTM mapping"
+  },
+  {
+    "from": "US-020",
+    "to": "SES-TASK-08",
+    "relation": "implemented_by",
+    "status": "CANDIDATE",
+    "source": "03.4/03.5 task catalog / RTM mapping"
+  },
+  {
+    "from": "US-020",
+    "to": "SES-TASK-09",
+    "relation": "implemented_by",
+    "status": "CANDIDATE",
+    "source": "03.4/03.5 task catalog / RTM mapping"
+  },
+  {
+    "from": "US-013",
+    "to": "SES-TASK-10",
+    "relation": "implemented_by",
+    "status": "CANDIDATE",
+    "source": "03.4/03.5 task catalog / RTM mapping"
+  },
+  {
+    "from": "US-018",
+    "to": "SES-TASK-11",
+    "relation": "implemented_by",
+    "status": "CANDIDATE",
+    "source": "03.4/03.5 task catalog / RTM mapping"
+  },
+  {
+    "from": "US-026",
+    "to": "SES-TASK-12",
+    "relation": "implemented_by",
+    "status": "CANDIDATE",
+    "source": "03.4/03.5 task catalog / RTM mapping"
+  },
+  {
+    "from": "US-026",
+    "to": "SES-TASK-13",
+    "relation": "implemented_by",
+    "status": "CANDIDATE",
+    "source": "03.4/03.5 task catalog / RTM mapping"
+  },
+  {
+    "from": "US-020",
+    "to": "SES-TASK-14",
+    "relation": "implemented_by",
+    "status": "CANDIDATE",
+    "source": "03.4/03.5 task catalog / RTM mapping"
+  },
+  {
+    "from": "US-020",
+    "to": "SES-TASK-15",
+    "relation": "implemented_by",
+    "status": "CANDIDATE",
+    "source": "03.4/03.5 task catalog / RTM mapping"
+  },
+  {
+    "from": "US-033",
+    "to": "SES-TASK-16",
+    "relation": "implemented_by",
+    "status": "CANDIDATE",
+    "source": "03.4/03.5 task catalog / RTM mapping"
+  },
+  {
+    "from": "US-026",
+    "to": "SES-TASK-17",
+    "relation": "implemented_by",
+    "status": "CANDIDATE",
+    "source": "03.4/03.5 task catalog / RTM mapping"
+  },
+  {
+    "from": "US-029",
+    "to": "SES-TASK-18",
+    "relation": "implemented_by",
+    "status": "CANDIDATE",
+    "source": "03.4/03.5 task catalog / RTM mapping"
+  },
+  {
+    "from": "US-022",
+    "to": "RES-TASK-01",
+    "relation": "implemented_by",
+    "status": "CANDIDATE",
+    "source": "03.4/03.5 task catalog / RTM mapping"
+  },
+  {
+    "from": "US-008",
+    "to": "RES-TASK-02",
+    "relation": "implemented_by",
+    "status": "CANDIDATE",
+    "source": "03.4/03.5 task catalog / RTM mapping"
+  },
+  {
+    "from": "US-022",
+    "to": "RES-TASK-03",
+    "relation": "implemented_by",
+    "status": "CANDIDATE",
+    "source": "03.4/03.5 task catalog / RTM mapping"
+  },
+  {
+    "from": "US-022",
+    "to": "RES-TASK-04",
+    "relation": "implemented_by",
+    "status": "CANDIDATE",
+    "source": "03.4/03.5 task catalog / RTM mapping"
+  },
+  {
+    "from": "US-022",
+    "to": "RES-TASK-05",
+    "relation": "implemented_by",
+    "status": "CANDIDATE",
+    "source": "03.4/03.5 task catalog / RTM mapping"
+  },
+  {
+    "from": "US-021",
+    "to": "RES-TASK-06",
+    "relation": "implemented_by",
+    "status": "CANDIDATE",
+    "source": "03.4/03.5 task catalog / RTM mapping"
+  },
+  {
+    "from": "US-022",
+    "to": "RES-TASK-07",
+    "relation": "implemented_by",
+    "status": "CANDIDATE",
+    "source": "03.4/03.5 task catalog / RTM mapping"
+  },
+  {
+    "from": "US-022",
+    "to": "RES-TASK-08",
+    "relation": "implemented_by",
+    "status": "CANDIDATE",
+    "source": "03.4/03.5 task catalog / RTM mapping"
+  },
+  {
+    "from": "US-023",
+    "to": "RES-TASK-09",
+    "relation": "implemented_by",
+    "status": "CANDIDATE",
+    "source": "03.4/03.5 task catalog / RTM mapping"
+  },
+  {
+    "from": "US-023",
+    "to": "RES-TASK-10",
+    "relation": "implemented_by",
+    "status": "CANDIDATE",
+    "source": "03.4/03.5 task catalog / RTM mapping"
+  },
+  {
+    "from": "US-022",
+    "to": "RES-TASK-11",
+    "relation": "implemented_by",
+    "status": "CANDIDATE",
+    "source": "03.4/03.5 task catalog / RTM mapping"
+  },
+  {
+    "from": "US-022",
+    "to": "RES-TASK-12",
+    "relation": "implemented_by",
+    "status": "CANDIDATE",
+    "source": "03.4/03.5 task catalog / RTM mapping"
+  },
+  {
+    "from": "US-022",
+    "to": "RES-TASK-13",
+    "relation": "implemented_by",
+    "status": "CANDIDATE",
+    "source": "03.4/03.5 task catalog / RTM mapping"
+  },
+  {
+    "from": "US-026",
+    "to": "RES-TASK-14",
+    "relation": "implemented_by",
+    "status": "CANDIDATE",
+    "source": "03.4/03.5 task catalog / RTM mapping"
+  },
+  {
+    "from": "US-023",
+    "to": "RES-TASK-15",
+    "relation": "implemented_by",
+    "status": "CANDIDATE",
+    "source": "03.4/03.5 task catalog / RTM mapping"
+  },
+  {
+    "from": "US-031",
+    "to": "RES-TASK-16",
+    "relation": "implemented_by",
+    "status": "CANDIDATE",
+    "source": "03.4/03.5 task catalog / RTM mapping"
+  },
+  {
+    "from": "US-022",
+    "to": "RES-TASK-17",
+    "relation": "implemented_by",
+    "status": "CANDIDATE",
+    "source": "03.4/03.5 task catalog / RTM mapping"
+  },
+  {
+    "from": "US-022",
+    "to": "RES-TASK-18",
+    "relation": "implemented_by",
+    "status": "CANDIDATE",
+    "source": "03.4/03.5 task catalog / RTM mapping"
+  },
+  {
+    "from": "US-013",
+    "to": "DB-T04",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM corrective candidate; original test title"
+  },
+  {
+    "from": "US-013",
+    "to": "DB-T05",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM corrective candidate; original test title"
+  },
+  {
+    "from": "US-018",
+    "to": "DB-T09",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM corrective candidate; original test title"
+  },
+  {
+    "from": "US-020",
+    "to": "DB-T10",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM corrective candidate; original test title"
+  },
+  {
+    "from": "US-031",
+    "to": "DB-T19",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM corrective candidate; original test title"
+  },
+  {
+    "from": "US-020",
+    "to": "UCS-T11",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM corrective candidate; original test title"
+  },
+  {
+    "from": "EN-002",
+    "to": "API-T16",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "RTM corrective candidate; original test title"
+  },
+  {
+    "from": "US-040",
+    "to": "UCS-T22",
+    "relation": "verified_by",
+    "status": "CANDIDATE",
+    "source": "06:§16 / v2.0 follow-up"
+  }
+]

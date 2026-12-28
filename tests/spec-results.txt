@@ -1,0 +1,11 @@
+test_acceptance (__main__.Spec.test_acceptance) ... ok
+test_api_count (__main__.Spec.test_api_count) ... ok
+test_contrast (__main__.Spec.test_contrast) ... ok
+test_csv_parity (__main__.Spec.test_csv_parity) ... ok
+test_ids (__main__.Spec.test_ids) ... ok
+test_routes (__main__.Spec.test_routes) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.002s
+
+OK

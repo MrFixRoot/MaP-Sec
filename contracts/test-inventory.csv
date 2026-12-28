@@ -1,0 +1,212 @@
+﻿id,scenario,expected_or_type,scope,source,status
+API-T01,Validación de callback OIDC,,1.0,08:L1380 array 1,NOT_RUN_PRODUCT
+API-T02,Protección CSRF,,1.0,08:L1380 array 2,NOT_RUN_PRODUCT
+API-T03,Aislamiento multi-tenant,,1.0,08:L1380 array 3,NOT_RUN_PRODUCT
+API-T04,Restricciones de calificación por rol,,1.0,08:L1380 array 4,NOT_RUN_PRODUCT
+API-T05,Validación de puntuaciones,,1.0,08:L1380 array 5,NOT_RUN_PRODUCT
+API-T06,Tratamiento de N/A,,1.0,08:L1380 array 6,NOT_RUN_PRODUCT
+API-T07,Control de concurrencia,,1.0,08:L1380 array 7,NOT_RUN_PRODUCT
+API-T08,Idempotencia,,1.0,08:L1380 array 8,NOT_RUN_PRODUCT
+API-T09,Protección de archivos,,1.0,08:L1380 array 9,NOT_RUN_PRODUCT
+API-T10,Invalidación de suficiencia,,1.0,08:L1380 array 10,NOT_RUN_PRODUCT
+API-T11,Exactitud de indicadores MMAM,,1.0,08:L1380 array 11,NOT_RUN_PRODUCT
+API-T12,Cierre transaccional,,1.0,08:L1380 array 12,NOT_RUN_PRODUCT
+API-T13,Rectificación histórica,,1.0,08:L1380 array 13,NOT_RUN_PRODUCT
+API-T14,Informes provisionales,,1.0,08:L1380 array 14,NOT_RUN_PRODUCT
+API-T15,Revocación de permisos,,1.0,08:L1380 array 15,NOT_RUN_PRODUCT
+API-T16,Seguridad de cursores,,1.0,08:L1380 array 16,NOT_RUN_PRODUCT
+API-T17,Comparaciones y radar,,1.0,08:L1380 array 17,NOT_RUN_PRODUCT
+API-T18,Retención y legal hold,,1.0,08:L1380 array 18,NOT_RUN_PRODUCT
+API-T19,Prevención de mass assignment,,1.0,08:L1380 array 19,NOT_RUN_PRODUCT
+API-T20,Restricciones del superadministrador,,1.0,08:L1380 array 20,NOT_RUN_PRODUCT
+API-T21,Publicación de instrumentos,,1.0,08:L1380 array 21,NOT_RUN_PRODUCT
+API-T22,Formato seguro de errores,,1.0,08:L1380 array 22,NOT_RUN_PRODUCT
+API-T23,Prevención de fórmulas maliciosas en Excel,,1.0,08:L1380 array 23,NOT_RUN_PRODUCT
+API-T24,Protección frente a workers con lease expirado,,1.0,08:L1380 array 24,NOT_RUN_PRODUCT
+DB-T01,Aislamiento de organizaciones,,1.0,10:L559,NOT_RUN_PRODUCT
+DB-T02,Acceso sin contexto organizacional,,1.0,10:L560,NOT_RUN_PRODUCT
+DB-T03,Integridad de claves foráneas compuestas,,1.0,10:L561,NOT_RUN_PRODUCT
+DB-T04,Restricciones de puntuaciones,,1.0,10:L562,NOT_RUN_PRODUCT
+DB-T05,Prevención de respuestas duplicadas,,1.0,10:L563,NOT_RUN_PRODUCT
+DB-T06,Inmutabilidad del catálogo publicado,,1.0,10:L564,NOT_RUN_PRODUCT
+DB-T07,Cierre concurrente,,1.0,10:L565,NOT_RUN_PRODUCT
+DB-T08,Protección de evaluaciones finalizadas,,1.0,10:L566,NOT_RUN_PRODUCT
+DB-T09,Suficiencia de evidencias,,1.0,10:L567,NOT_RUN_PRODUCT
+DB-T10,Persistencia de indicadores MMAM,,1.0,10:L568,NOT_RUN_PRODUCT
+DB-T11,Aislamiento del pool de conexiones,,1.0,10:L569,NOT_RUN_PRODUCT
+DB-T12,Concurrencia de workers,,1.0,10:L570,NOT_RUN_PRODUCT
+DB-T13,Protección de archivos en cuarentena,,1.0,10:L571,NOT_RUN_PRODUCT
+DB-T14,Restauración coordinada,,1.0,10:L572,NOT_RUN_PRODUCT
+DB-T15,Protección de auditoría,,1.0,10:L573,NOT_RUN_PRODUCT
+DB-T16,Rechazo de cierres incompletos,,1.0,10:L574,NOT_RUN_PRODUCT
+DB-T17,Revocación de permisos de exportación,,1.0,10:L575,NOT_RUN_PRODUCT
+DB-T18,Integridad del catálogo,,1.0,10:L576,NOT_RUN_PRODUCT
+DB-T19,Consistencia de informes provisionales,,1.0,10:L577,NOT_RUN_PRODUCT
+DB-T20,Retención y eliminación de evidencias,,1.0,10:L578,NOT_RUN_PRODUCT
+EMM-T01,Archivo limpio sin revisión humana.,No respalda la calificación.,1.0,03.3:L1326,NOT_RUN_PRODUCT
+EMM-T02,Vínculo validado sin suficiencia.,No contabilizar respaldo.,1.0,03.3:L1327,NOT_RUN_PRODUCT
+EMM-T03,Suficiencia aprobada y vigente.,Contabilizar respaldo.,1.0,03.3:L1328,NOT_RUN_PRODUCT
+EMM-T04,Modificación de la calificación.,Invalidar la suficiencia anterior.,1.0,03.3:L1329,NOT_RUN_PRODUCT
+EMM-T05,Archivo no disponible.,Invalidar respaldo operativo.,1.0,03.3:L1330,NOT_RUN_PRODUCT
+EMM-T06,Contradicción material.,Bloquear aprobación de suficiencia.,1.0,03.3:L1331,NOT_RUN_PRODUCT
+EMM-T07,Observación válida sin archivo.,Admitir respaldo cuando sea suficiente.,1.0,03.3:L1332,NOT_RUN_PRODUCT
+EMM-T08,Calificación de cero corroborada.,Contabilizar en EVI.,1.0,03.3:L1333,NOT_RUN_PRODUCT
+EMM-T09,Ausencia de unidades calificadas.,EVI igual a null.,1.0,03.3:L1334,NOT_RUN_PRODUCT
+EMM-T10,Unidades duplicadas.,Rechazar entrada inconsistente.,1.0,03.3:L1335,NOT_RUN_PRODUCT
+EMM-T11,Acceso a otra organización.,Denegar acceso.,1.0,03.3:L1336,NOT_RUN_PRODUCT
+EMM-T12,Vínculo retirado.,No utilizar como respaldo vigente.,1.0,03.3:L1337,NOT_RUN_PRODUCT
+EMM-T13,Fallo del escáner.,Mantener archivo bloqueado.,1.0,03.3:L1338,NOT_RUN_PRODUCT
+EMM-T14,Modificación concurrente con cierre.,Rechazar cierre obsoleto.,1.0,03.3:L1339,NOT_RUN_PRODUCT
+EMM-T15,Modificación posterior al cierre.,Preservar snapshot original.,1.0,03.3:L1340,NOT_RUN_PRODUCT
+EMM-T16,Purga con legal hold activo.,Bloquear eliminación.,1.0,03.3:L1341,NOT_RUN_PRODUCT
+EMM-T17,Hash inconsistente al restaurar.,Restringir acceso e investigar.,1.0,03.3:L1342,NOT_RUN_PRODUCT
+EMM-T18,Revisión anterior a la vigente.,No sustituir revisión actual.,1.0,03.3:L1343,NOT_RUN_PRODUCT
+EMM-T19,Datos de respaldo incompletos.,No aprobar automáticamente.,1.0,03.3:L1344,NOT_RUN_PRODUCT
+EMM-T20,Evidencia compartida entre unidades.,Validar cada vínculo independientemente.,1.0,03.3:L1345,NOT_RUN_PRODUCT
+MM-T01,"2, 3, 4",MMI = 3.00,1.0,10:L359,NOT_RUN_PRODUCT
+MM-T02,"0, 4, pendiente, N/A aprobado",MMI = 2.00; ACI = 66.67%,1.0,10:L360,NOT_RUN_PRODUCT
+MM-T03,Todas pendientes,MMI = N/D; ACI = 0%,1.0,10:L361,NOT_RUN_PRODUCT
+MM-T04,Todas N/A aprobadas,MMI y ACI = N/D,1.0,10:L362,NOT_RUN_PRODUCT
+MM-T05,0 y N/A solicitado,MMI = 0; ACI = 50%,1.0,10:L363,NOT_RUN_PRODUCT
+MM-T06,Puntuación −1 o 6,Rechazar,1.0,10:L364,NOT_RUN_PRODUCT
+MM-T07,"Actual 2, objetivo 4",Brecha = 2,1.0,10:L365,NOT_RUN_PRODUCT
+MM-T08,"Actual 5, objetivo 4",Brecha = 0,1.0,10:L366,NOT_RUN_PRODUCT
+MM-T09,"Actual pendiente, objetivo 4",Brecha = N/D,1.0,10:L367,NOT_RUN_PRODUCT
+MM-T10,Brechas de 0 y 3,MGI = 1.50,1.0,10:L368,NOT_RUN_PRODUCT
+MM-T11,"Grupo A: 5; grupo B: 0, 0, 0",MMI global = 1.25,1.0,10:L369,NOT_RUN_PRODUCT
+MM-T12,Actualización de metodología,Conservar resultados históricos,1.0,10:L370,NOT_RUN_PRODUCT
+MM-T13,Clasificar MMI 3.9999,"Avanzado, antes del redondeo",1.0,10:L371,NOT_RUN_PRODUCT
+QA-T01,Verificar criterios acumulativos,Unit,1.0,10:L722,NOT_RUN_PRODUCT
+QA-T02,Límites de clasificación,Unit,1.0,10:L723,NOT_RUN_PRODUCT
+QA-T03,Permutación y agregación,Property-based,1.0,10:L724,NOT_RUN_PRODUCT
+QA-T04,EVI y evidencias redundantes,Integration,1.0,10:L725,NOT_RUN_PRODUCT
+QA-T05,GPI y objetivos faltantes,Unit,1.0,10:L726,NOT_RUN_PRODUCT
+QA-T06,Comparaciones compatibles,Integration,1.0,10:L727,NOT_RUN_PRODUCT
+QA-T07,Identidad y organizaciones,E2E,1.0,10:L728,NOT_RUN_PRODUCT
+QA-T08,Catálogo y evaluación,E2E,1.0,10:L729,NOT_RUN_PRODUCT
+QA-T09,Colaboración y evidencias,E2E,1.0,10:L730,NOT_RUN_PRODUCT
+QA-T10,Análisis y cierre,E2E,1.0,10:L731,NOT_RUN_PRODUCT
+QA-T11,Informes y auditoría,E2E,1.0,10:L732,NOT_RUN_PRODUCT
+QA-T12,Migraciones y actualizaciones,Integration,1.0,10:L733,NOT_RUN_PRODUCT
+QA-T13,Carga nominal,Performance,1.0,10:L734,NOT_RUN_PRODUCT
+QA-T14,Generación de PDF,Performance,1.0,10:L735,NOT_RUN_PRODUCT
+QA-T15,Estrés y resistencia prolongada,Resilience,1.0,10:L736,NOT_RUN_PRODUCT
+QA-T16,Accesibilidad,Accessibility,1.0,10:L737,NOT_RUN_PRODUCT
+QA-T17,Internacionalización,UI,1.0,10:L738,NOT_RUN_PRODUCT
+QA-T18,Juicio de expertos,Methodology,1.0,10:L739,NOT_RUN_PRODUCT
+QA-T19,Concordancia entre evaluadores,Methodology,1.0,10:L740,NOT_RUN_PRODUCT
+QA-T20,Piloto y análisis de sensibilidad,Methodology,1.0,10:L741,NOT_RUN_PRODUCT
+RES-AC01,Actual 2 y objetivo 4.,Generar solamente L3.,1.0,03.5:L1439,NOT_RUN_PRODUCT
+RES-AC02,Nivel 0 confirmado.,Seleccionar L1.,1.0,03.5:L1440,NOT_RUN_PRODUCT
+RES-AC03,Objetivo alcanzado.,No generar acción correctiva.,1.0,03.5:L1441,NOT_RUN_PRODUCT
+RES-AC04,Unidad pendiente.,No asignar recomendación de madurez.,1.0,03.5:L1442,NOT_RUN_PRODUCT
+RES-AC05,N/A aprobado.,Excluir.,1.0,03.5:L1443,NOT_RUN_PRODUCT
+RES-AC06,Objetivo sin aprobación.,Informar diagnóstico.,1.0,03.5:L1444,NOT_RUN_PRODUCT
+RES-AC07,Regla necesaria faltante.,Detectar inconsistencia.,1.0,03.5:L1445,NOT_RUN_PRODUCT
+RES-AC08,Evidencia insuficiente.,Marcar propuesta provisional.,1.0,03.5:L1446,NOT_RUN_PRODUCT
+RES-AC09,Importancia desconocida.,GPI null.,1.0,03.5:L1447,NOT_RUN_PRODUCT
+RES-AC10,Regla duplicada.,Rechazar catálogo inconsistente.,1.0,03.5:L1448,NOT_RUN_PRODUCT
+RES-AC11,Dependencia no satisfecha.,Mostrar advertencia.,1.0,03.5:L1449,NOT_RUN_PRODUCT
+RES-AC12,Orden diferente de entradas.,Mismos resultados.,1.0,03.5:L1450,NOT_RUN_PRODUCT
+RES-AC13,Regeneración idéntica.,No duplicar.,1.0,03.5:L1451,NOT_RUN_PRODUCT
+RES-AC14,Cambio de base.,Solicitar nueva revisión.,1.0,03.5:L1452,NOT_RUN_PRODUCT
+RES-AC15,Desaparición de brecha.,Retirar acción activa y conservar historial.,1.0,03.5:L1453,NOT_RUN_PRODUCT
+RES-AC16,Elevación de prioridad.,Mantener GPI original.,1.0,03.5:L1454,NOT_RUN_PRODUCT
+RES-AC17,Aprobación desactualizada.,No considerarla vigente.,1.0,03.5:L1455,NOT_RUN_PRODUCT
+RES-AC18,Regla anteriormente retirada vuelve a aplicar.,Nueva revisión sin reutilizar aprobación histórica.,1.0,03.5:L1456,NOT_RUN_PRODUCT
+RES-AC19,Recomendación manual existente.,Conservarla al regenerar.,1.0,03.5:L1457,NOT_RUN_PRODUCT
+RES-AC20,Acceso desde otro tenant.,Denegar.,1.0,03.5:L1458,NOT_RUN_PRODUCT
+RES-AC21,Modificación concurrente.,Detectar conflicto.,1.0,03.5:L1459,NOT_RUN_PRODUCT
+RES-AC22,Reintento idempotente.,No crear duplicados.,1.0,03.5:L1460,NOT_RUN_PRODUCT
+RES-AC23,Fallo durante generación.,Rollback.,1.0,03.5:L1461,NOT_RUN_PRODUCT
+RES-AC24,Recomendaciones sin revisar al finalizar.,Bloquear cierre.,1.0,03.5:L1462,NOT_RUN_PRODUCT
+RES-AC25,Cambio posterior al cierre.,Snapshot intacto.,1.0,03.5:L1463,NOT_RUN_PRODUCT
+RES-AC26,Publicación del instrumento.,530 reglas completas y trazables.,1.0,03.5:L1464,NOT_RUN_PRODUCT
+RES-AC27,Aprobación de una acción.,MMI permanece igual.,1.0,03.5:L1465,NOT_RUN_PRODUCT
+RES-AC28,Informe ejecutivo.,No presentar acciones rechazadas como aprobadas.,1.0,03.5:L1466,NOT_RUN_PRODUCT
+RES-AC29,Ciclo de dependencias.,Detectar y advertir sin entrar en bucle.,1.0,03.5:L1467,NOT_RUN_PRODUCT
+SEC-T01,Autenticación OIDC y MFA,,1.0,09:L1239 array 1,NOT_RUN_PRODUCT
+SEC-T02,Expiración y revocación de sesiones,,1.0,09:L1239 array 2,NOT_RUN_PRODUCT
+SEC-T03,Protección CSRF,,1.0,09:L1239 array 3,NOT_RUN_PRODUCT
+SEC-T04,Aislamiento de objetos entre tenants,,1.0,09:L1239 array 4,NOT_RUN_PRODUCT
+SEC-T05,Restricciones de roles y privilegios,,1.0,09:L1239 array 5,NOT_RUN_PRODUCT
+SEC-T06,PostgreSQL RLS y pool de conexiones,,1.0,09:L1239 array 6,NOT_RUN_PRODUCT
+SEC-T07,Validación estricta de entradas,,1.0,09:L1239 array 7,NOT_RUN_PRODUCT
+SEC-T08,Protección XSS y CSP,,1.0,09:L1239 array 8,NOT_RUN_PRODUCT
+SEC-T09,TLS y encabezados HTTP,,1.0,09:L1239 array 9,NOT_RUN_PRODUCT
+SEC-T10,Protección de secretos y cifrado,,1.0,09:L1239 array 10,NOT_RUN_PRODUCT
+SEC-T11,Inspección y cuarentena de archivos,,1.0,09:L1239 array 11,NOT_RUN_PRODUCT
+SEC-T12,Descarga segura de evidencias,,1.0,09:L1239 array 12,NOT_RUN_PRODUCT
+SEC-T13,"Retención, purga y legal hold",,1.0,09:L1239 array 13,NOT_RUN_PRODUCT
+SEC-T14,Integridad y cierre concurrente,,1.0,09:L1239 array 14,NOT_RUN_PRODUCT
+SEC-T15,Idempotencia y seguridad del worker,,1.0,09:L1239 array 15,NOT_RUN_PRODUCT
+SEC-T16,Generación segura de PDF y Excel,,1.0,09:L1239 array 16,NOT_RUN_PRODUCT
+SEC-T17,Protección de auditoría,,1.0,09:L1239 array 17,NOT_RUN_PRODUCT
+SEC-T18,Cuotas y limitación de recursos,,1.0,09:L1239 array 18,NOT_RUN_PRODUCT
+SEC-T19,Hardening de contenedores,,1.0,09:L1239 array 19,NOT_RUN_PRODUCT
+SEC-T20,Seguridad del pipeline CI/CD,,1.0,09:L1239 array 20,NOT_RUN_PRODUCT
+SEC-T21,Detección y respuesta a incidentes,,1.0,09:L1239 array 21,NOT_RUN_PRODUCT
+SEC-T22,Restauración coordinada,,1.0,09:L1239 array 22,NOT_RUN_PRODUCT
+SEC-T23,Integridad del catálogo MMAM,,1.0,09:L1239 array 23,NOT_RUN_PRODUCT
+SEC-T24,Verificación OWASP ASVS,,1.0,09:L1239 array 24,NOT_RUN_PRODUCT
+SES-AC01,Puntuación superior a 5.,Rechazar.,1.0,03.4:L1419,NOT_RUN_PRODUCT
+SES-AC02,Puntuación legítima de cero.,Incluir en cálculo.,1.0,03.4:L1420,NOT_RUN_PRODUCT
+SES-AC03,Información insuficiente.,Mantener pendiente.,1.0,03.4:L1421,NOT_RUN_PRODUCT
+SES-AC04,Unidad N/A solicitada.,Mantener en denominador ACI.,1.0,03.4:L1422,NOT_RUN_PRODUCT
+SES-AC05,Unidad N/A aprobada.,Excluir correctamente.,1.0,03.4:L1423,NOT_RUN_PRODUCT
+SES-AC06,Unidades duplicadas.,Rechazar.,1.0,03.4:L1424,NOT_RUN_PRODUCT
+SES-AC07,Unidad del catálogo faltante.,Rechazar conjunto incompleto.,1.0,03.4:L1425,NOT_RUN_PRODUCT
+SES-AC08,Respaldo desactualizado.,No contabilizar en EVI.,1.0,03.4:L1426,NOT_RUN_PRODUCT
+SES-AC09,Objetivo no aprobado.,No calcular brecha definitiva.,1.0,03.4:L1427,NOT_RUN_PRODUCT
+SES-AC10,Diferencia negativa respecto del objetivo.,Brecha igual a cero.,1.0,03.4:L1428,NOT_RUN_PRODUCT
+SES-AC11,Denominador igual a cero.,Retornar null.,1.0,03.4:L1429,NOT_RUN_PRODUCT
+SES-AC12,Cambio de orden de unidades.,Resultado idéntico.,1.0,03.4:L1430,NOT_RUN_PRODUCT
+SES-AC13,MMI exacto de 3.9999.,Clasificar como avanzado.,1.0,03.4:L1431,NOT_RUN_PRODUCT
+SES-AC14,Actualización de metodología posterior al cierre.,Conservar resultados históricos.,1.0,03.4:L1432,NOT_RUN_PRODUCT
+SES-AC15,Modificación concurrente durante cierre.,Detectar conflicto.,1.0,03.4:L1433,NOT_RUN_PRODUCT
+SES-AC16,Acceso a resultados de otro tenant.,Denegar.,1.0,03.4:L1434,NOT_RUN_PRODUCT
+SES-AC17,Fallo de persistencia del snapshot.,Rollback completo.,1.0,03.4:L1435,NOT_RUN_PRODUCT
+SES-AC18,Comparación histórica incompatible.,MEI null y explicación.,1.0,03.4:L1436,NOT_RUN_PRODUCT
+SES-AC19,Reintento de una finalización idempotente.,No duplicar snapshot.,1.0,03.4:L1437,NOT_RUN_PRODUCT
+SES-AC20,Indicador no disponible en el frontend.,"Representar N/D, no cero.",1.0,03.4:L1438,NOT_RUN_PRODUCT
+UCS-T01,Acceso sin MFA requerido,Denegado.,1.0,06:L1176,NOT_RUN_PRODUCT
+UCS-T02,Consultar organización ajena,Denegado.,1.0,06:L1177,NOT_RUN_PRODUCT
+UCS-T03,Asignar rol no autorizado,Denegado y auditado.,1.0,06:L1178,NOT_RUN_PRODUCT
+UCS-T04,Publicar instrumento incompleto,Rechazado.,1.0,06:L1179,NOT_RUN_PRODUCT
+UCS-T05,Colaborador asigna puntuación definitiva,Denegado.,1.0,06:L1180,NOT_RUN_PRODUCT
+UCS-T06,Evaluador confirma puntuación cero,Registro válido.,1.0,06:L1181,NOT_RUN_PRODUCT
+UCS-T07,N/A sin aprobación,Permanece en el denominador aplicable.,1.0,06:L1182,NOT_RUN_PRODUCT
+UCS-T08,Evidencia bloqueada,Descarga no permitida.,1.0,06:L1183,NOT_RUN_PRODUCT
+UCS-T09,Evidencia individual válida pero insuficiente,No se considera respaldada la unidad.,1.0,06:L1184,NOT_RUN_PRODUCT
+UCS-T10,Cambiar respuesta validada,Invalidar suficiencia anterior.,1.0,06:L1185,NOT_RUN_PRODUCT
+UCS-T11,Calcular madurez con pendientes,Resultado provisional.,1.0,06:L1186,NOT_RUN_PRODUCT
+UCS-T12,Calcular brecha sin datos,Mostrar desconocida.,1.0,06:L1187,NOT_RUN_PRODUCT
+UCS-T13,Finalizar evaluación incompleta,Rechazado.,1.0,06:L1188,NOT_RUN_PRODUCT
+UCS-T14,Dos cierres concurrentes,Un único snapshot coherente.,1.0,06:L1189,NOT_RUN_PRODUCT
+UCS-T15,Rectificar evaluación finalizada,Crear nueva revisión.,1.0,06:L1190,NOT_RUN_PRODUCT
+UCS-T16,Radar con datos faltantes,Mostrar N/D.,1.0,06:L1191,NOT_RUN_PRODUCT
+UCS-T17,Exportar evaluación provisional,Informe identificado como provisional.,1.0,06:L1192,NOT_RUN_PRODUCT
+UCS-T18,Descargar informe tras revocar permiso,Denegado.,1.0,06:L1193,NOT_RUN_PRODUCT
+UCS-T19,Comparar metodologías incompatibles,No generar evolución engañosa.,1.0,06:L1194,NOT_RUN_PRODUCT
+UCS-T20,Eliminar evidencia bajo retención obligatoria,Denegado.,1.0,06:L1195,NOT_RUN_PRODUCT
+UCS-T21,Inferir riesgo únicamente desde una brecha,No permitido.,1.0,06:L1196,NOT_RUN_PRODUCT
+UCS-T22,Completar acción de mejora,No modifica madurez histórica.,2.0,06:L1197,NOT_RUN_PRODUCT
+UX-AC01,Usuario sin sesión.,Redirección OIDC.,1.0,13:L1613,NOT_RUN_PRODUCT
+UX-AC02,Cambio de organización.,Aislamiento y limpieza de contexto.,1.0,13:L1614,NOT_RUN_PRODUCT
+UX-AC04,Instrumento retirado.,No permitir nueva evaluación.,1.0,13:L1615,NOT_RUN_PRODUCT
+UX-AC05,Evaluación finalizada.,Solo lectura.,1.0,13:L1616,NOT_RUN_PRODUCT
+UX-AC06,Calificación válida de cero.,"Mostrar 0, no N/D.",1.0,13:L1617,NOT_RUN_PRODUCT
+UX-AC07,Criterio desconocido.,No asignar cero automáticamente.,1.0,13:L1618,NOT_RUN_PRODUCT
+UX-AC08,Cambios sin guardar.,Solicitar confirmación de abandono.,1.0,13:L1619,NOT_RUN_PRODUCT
+UX-AC09,Conflicto de versión.,No sobrescribir información.,1.0,13:L1620,NOT_RUN_PRODUCT
+UX-AC12,Archivo pendiente de inspección.,Descarga no disponible.,1.0,13:L1621,NOT_RUN_PRODUCT
+UX-AC14,Archivo limpio sin revisión.,Mostrar estados independientes.,1.0,13:L1622,NOT_RUN_PRODUCT
+UX-AC16,Indicador null.,Representar N/D.,1.0,13:L1623,NOT_RUN_PRODUCT
+UX-AC18,Radar con datos faltantes.,No representar valores ficticios.,1.0,13:L1624,NOT_RUN_PRODUCT
+UX-AC22,Recomendación desactualizada.,Solicitar nueva revisión.,1.0,13:L1625,NOT_RUN_PRODUCT
+UX-AC24,Bloqueos de cierre.,No habilitar finalización.,1.0,13:L1626,NOT_RUN_PRODUCT
+UX-AC29,Catálogo incompleto.,Bloquear publicación.,1.0,13:L1627,NOT_RUN_PRODUCT
+UX-AC30,Enlace de otro tenant.,Denegar sin revelar datos.,1.0,13:L1628,NOT_RUN_PRODUCT
+UX-AC31,Navegación por teclado.,Controles accesibles.,1.0,13:L1629,NOT_RUN_PRODUCT
+UX-AC32,Pantalla de 320 px.,Adaptación del contenido.,1.0,13:L1630,NOT_RUN_PRODUCT
+UX-AC34,Cambio de idioma.,No modificar metodología.,1.0,13:L1631,NOT_RUN_PRODUCT

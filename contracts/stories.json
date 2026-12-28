@@ -1,0 +1,548 @@
+[
+  {
+    "id": "US-001",
+    "title": "Iniciar sesión con OIDC y MFA",
+    "epic": "EP-01",
+    "priority": "M",
+    "points": 8,
+    "scope": "1.0",
+    "requirements": [
+      "RF-02"
+    ],
+    "source": "07:L185"
+  },
+  {
+    "id": "US-002",
+    "title": "Cerrar sesión",
+    "epic": "EP-01",
+    "priority": "M",
+    "points": 3,
+    "scope": "1.0",
+    "requirements": [
+      "RF-02"
+    ],
+    "source": "07:L186"
+  },
+  {
+    "id": "US-003",
+    "title": "Seleccionar organización",
+    "epic": "EP-01",
+    "priority": "M",
+    "points": 5,
+    "scope": "1.0",
+    "requirements": [
+      "RF-01",
+      "RF-02"
+    ],
+    "source": "07:L187"
+  },
+  {
+    "id": "US-004",
+    "title": "Administrar organizaciones",
+    "epic": "EP-02",
+    "priority": "M",
+    "points": 5,
+    "scope": "1.0",
+    "requirements": [
+      "RF-01"
+    ],
+    "source": "07:L197"
+  },
+  {
+    "id": "US-005",
+    "title": "Administrar departamentos",
+    "epic": "EP-02",
+    "priority": "M",
+    "points": 5,
+    "scope": "1.0",
+    "requirements": [
+      "RF-01"
+    ],
+    "source": "07:L198"
+  },
+  {
+    "id": "US-006",
+    "title": "Gestionar identidades y membresías",
+    "epic": "EP-01",
+    "priority": "M",
+    "points": 8,
+    "scope": "1.0",
+    "requirements": [
+      "RF-02"
+    ],
+    "source": "07:L188"
+  },
+  {
+    "id": "US-007",
+    "title": "Asignar y revocar roles",
+    "epic": "EP-01",
+    "priority": "M",
+    "points": 5,
+    "scope": "1.0",
+    "requirements": [
+      "RF-02"
+    ],
+    "source": "07:L189"
+  },
+  {
+    "id": "US-008",
+    "title": "Importar y publicar catálogo e instrumento",
+    "epic": "EP-03",
+    "priority": "M",
+    "points": 8,
+    "scope": "1.0",
+    "requirements": [
+      "RF-04",
+      "RF-17"
+    ],
+    "source": "07:L205"
+  },
+  {
+    "id": "US-009",
+    "title": "Consultar catálogo y cuestionario",
+    "epic": "EP-03",
+    "priority": "M",
+    "points": 3,
+    "scope": "1.0",
+    "requirements": [
+      "RF-04",
+      "RF-17"
+    ],
+    "source": "07:L206"
+  },
+  {
+    "id": "US-010",
+    "title": "Crear evaluación",
+    "epic": "EP-04",
+    "priority": "M",
+    "points": 8,
+    "scope": "1.0",
+    "requirements": [
+      "RF-03",
+      "RF-04"
+    ],
+    "source": "07:L213"
+  },
+  {
+    "id": "US-011",
+    "title": "Asignar participantes",
+    "epic": "EP-04",
+    "priority": "M",
+    "points": 5,
+    "scope": "1.0",
+    "requirements": [
+      "RF-03"
+    ],
+    "source": "07:L214"
+  },
+  {
+    "id": "US-012",
+    "title": "Iniciar y reanudar evaluación",
+    "epic": "EP-04",
+    "priority": "M",
+    "points": 3,
+    "scope": "1.0",
+    "requirements": [
+      "RF-03",
+      "RF-04",
+      "RF-05"
+    ],
+    "source": "07:L215"
+  },
+  {
+    "id": "US-013",
+    "title": "Calificar una unidad con criterios acumulativos",
+    "epic": "EP-04",
+    "priority": "M",
+    "points": 8,
+    "scope": "1.0",
+    "requirements": [
+      "RF-03",
+      "RF-05"
+    ],
+    "source": "07:L216"
+  },
+  {
+    "id": "US-014",
+    "title": "Solicitar no aplicabilidad",
+    "epic": "EP-04",
+    "priority": "M",
+    "points": 3,
+    "scope": "1.0",
+    "requirements": [
+      "RF-05"
+    ],
+    "source": "07:L217"
+  },
+  {
+    "id": "US-015",
+    "title": "Resolver no aplicabilidad",
+    "epic": "EP-04",
+    "priority": "M",
+    "points": 3,
+    "scope": "1.0",
+    "requirements": [
+      "RF-05",
+      "RF-07"
+    ],
+    "source": "07:L218"
+  },
+  {
+    "id": "US-016",
+    "title": "Adjuntar evidencias de forma segura",
+    "epic": "EP-05",
+    "priority": "M",
+    "points": 8,
+    "scope": "1.0",
+    "requirements": [
+      "RF-06"
+    ],
+    "source": "07:L227"
+  },
+  {
+    "id": "US-017",
+    "title": "Revisar evidencia individual",
+    "epic": "EP-05",
+    "priority": "M",
+    "points": 5,
+    "scope": "1.0",
+    "requirements": [
+      "RF-06"
+    ],
+    "source": "07:L228"
+  },
+  {
+    "id": "US-018",
+    "title": "Validar suficiencia por unidad",
+    "epic": "EP-05",
+    "priority": "M",
+    "points": 8,
+    "scope": "1.0",
+    "requirements": [
+      "RF-06",
+      "RF-07"
+    ],
+    "source": "07:L229"
+  },
+  {
+    "id": "US-019",
+    "title": "Definir y aprobar objetivos",
+    "epic": "EP-04",
+    "priority": "M",
+    "points": 5,
+    "scope": "1.0",
+    "requirements": [
+      "RF-08"
+    ],
+    "source": "07:L219"
+  },
+  {
+    "id": "US-020",
+    "title": "Consultar indicadores de madurez",
+    "epic": "EP-06",
+    "priority": "M",
+    "points": 8,
+    "scope": "1.0",
+    "requirements": [
+      "RF-07"
+    ],
+    "source": "07:L238"
+  },
+  {
+    "id": "US-021",
+    "title": "Consultar brechas y prioridades",
+    "epic": "EP-06",
+    "priority": "M",
+    "points": 8,
+    "scope": "1.0",
+    "requirements": [
+      "RF-08",
+      "RF-10"
+    ],
+    "source": "07:L239"
+  },
+  {
+    "id": "US-022",
+    "title": "Generar recomendaciones básicas",
+    "epic": "EP-07",
+    "priority": "M",
+    "points": 5,
+    "scope": "1.0",
+    "requirements": [
+      "RF-10"
+    ],
+    "source": "07:L246"
+  },
+  {
+    "id": "US-023",
+    "title": "Revisar y aprobar recomendaciones",
+    "epic": "EP-07",
+    "priority": "M",
+    "points": 5,
+    "scope": "1.0",
+    "requirements": [
+      "RF-10"
+    ],
+    "source": "07:L247"
+  },
+  {
+    "id": "US-024",
+    "title": "Enviar evaluación a revisión",
+    "epic": "EP-08",
+    "priority": "M",
+    "points": 3,
+    "scope": "1.0",
+    "requirements": [
+      "RF-03",
+      "RF-05"
+    ],
+    "source": "07:L254"
+  },
+  {
+    "id": "US-025",
+    "title": "Devolver evaluación para correcciones",
+    "epic": "EP-08",
+    "priority": "M",
+    "points": 3,
+    "scope": "1.0",
+    "requirements": [
+      "RF-03"
+    ],
+    "source": "07:L255"
+  },
+  {
+    "id": "US-026",
+    "title": "Finalizar evaluación documentada",
+    "epic": "EP-08",
+    "priority": "M",
+    "points": 8,
+    "scope": "1.0",
+    "requirements": [
+      "RF-03",
+      "RF-06",
+      "RF-07",
+      "RF-08",
+      "RF-16"
+    ],
+    "source": "07:L256"
+  },
+  {
+    "id": "US-027",
+    "title": "Archivar evaluación finalizada",
+    "epic": "EP-08",
+    "priority": "S",
+    "points": 2,
+    "scope": "1.0",
+    "requirements": [
+      "RF-03",
+      "RF-15"
+    ],
+    "source": "07:L257"
+  },
+  {
+    "id": "US-028",
+    "title": "Rectificar evaluación cerrada",
+    "epic": "EP-08",
+    "priority": "M",
+    "points": 8,
+    "scope": "1.0",
+    "requirements": [
+      "RF-03",
+      "RF-15"
+    ],
+    "source": "07:L258"
+  },
+  {
+    "id": "US-029",
+    "title": "Consultar dashboard",
+    "epic": "EP-09",
+    "priority": "M",
+    "points": 5,
+    "scope": "1.0",
+    "requirements": [
+      "RF-11"
+    ],
+    "source": "07:L265"
+  },
+  {
+    "id": "US-030",
+    "title": "Visualizar radar actual y objetivo",
+    "epic": "EP-09",
+    "priority": "S",
+    "points": 5,
+    "scope": "1.0",
+    "requirements": [
+      "RF-12"
+    ],
+    "source": "07:L266"
+  },
+  {
+    "id": "US-031",
+    "title": "Solicitar informe PDF",
+    "epic": "EP-10",
+    "priority": "M",
+    "points": 8,
+    "scope": "1.0",
+    "requirements": [
+      "RF-14"
+    ],
+    "source": "07:L274"
+  },
+  {
+    "id": "US-032",
+    "title": "Consultar y descargar informe",
+    "epic": "EP-10",
+    "priority": "M",
+    "points": 5,
+    "scope": "1.0",
+    "requirements": [
+      "RF-14"
+    ],
+    "source": "07:L275"
+  },
+  {
+    "id": "US-033",
+    "title": "Comparar evaluaciones históricas",
+    "epic": "EP-09",
+    "priority": "S",
+    "points": 8,
+    "scope": "1.0",
+    "requirements": [
+      "RF-15"
+    ],
+    "source": "07:L267"
+  },
+  {
+    "id": "US-034",
+    "title": "Consultar auditoría",
+    "epic": "EP-11",
+    "priority": "M",
+    "points": 5,
+    "scope": "1.0",
+    "requirements": [
+      "RF-16"
+    ],
+    "source": "07:L283"
+  },
+  {
+    "id": "US-035",
+    "title": "Gestionar preferencias e idioma",
+    "epic": "EP-11",
+    "priority": "M",
+    "points": 5,
+    "scope": "1.0",
+    "requirements": [
+      "RF-17"
+    ],
+    "source": "07:L284"
+  },
+  {
+    "id": "US-036",
+    "title": "Consultar y descargar evidencias",
+    "epic": "EP-05",
+    "priority": "M",
+    "points": 5,
+    "scope": "1.0",
+    "requirements": [
+      "RF-06"
+    ],
+    "source": "07:L230"
+  },
+  {
+    "id": "US-037",
+    "title": "Registrar y evaluar riesgo",
+    "epic": "EP-12",
+    "priority": "W",
+    "points": null,
+    "scope": "2.0",
+    "requirements": [
+      "RF-09"
+    ],
+    "source": "07:L293"
+  },
+  {
+    "id": "US-038",
+    "title": "Gestionar tratamiento y riesgo residual",
+    "epic": "EP-12",
+    "priority": "W",
+    "points": null,
+    "scope": "2.0",
+    "requirements": [
+      "RF-09"
+    ],
+    "source": "07:L294"
+  },
+  {
+    "id": "US-039",
+    "title": "Crear plan de mejora",
+    "epic": "EP-12",
+    "priority": "W",
+    "points": null,
+    "scope": "2.0",
+    "requirements": [
+      "RF-13"
+    ],
+    "source": "07:L295"
+  },
+  {
+    "id": "US-040",
+    "title": "Dar seguimiento a acciones de mejora",
+    "epic": "EP-12",
+    "priority": "W",
+    "points": null,
+    "scope": "2.0",
+    "requirements": [
+      "RF-13"
+    ],
+    "source": "07:L296"
+  },
+  {
+    "id": "US-041",
+    "title": "Recuperar acceso mediante IdP",
+    "epic": "EP-01",
+    "priority": "M",
+    "points": 2,
+    "scope": "1.0",
+    "requirements": [
+      "RF-02"
+    ],
+    "source": "07:L190"
+  },
+  {
+    "id": "US-042",
+    "title": "Aportar observaciones como colaborador",
+    "epic": "EP-04",
+    "priority": "M",
+    "points": 3,
+    "scope": "1.0",
+    "requirements": [
+      "RF-03",
+      "RF-05"
+    ],
+    "source": "07:L220"
+  },
+  {
+    "id": "US-043",
+    "title": "Exportar resultados Excel",
+    "epic": "EP-10",
+    "priority": "S",
+    "points": 5,
+    "scope": "1.0",
+    "requirements": [
+      "RF-14"
+    ],
+    "source": "07:L276"
+  },
+  {
+    "id": "US-044",
+    "title": "Gestionar retención y retiro de evidencia",
+    "epic": "EP-05",
+    "priority": "M",
+    "points": 8,
+    "scope": "1.0",
+    "requirements": [
+      "RF-06"
+    ],
+    "source": "07:L231"
+  }
+]

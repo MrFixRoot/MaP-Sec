@@ -1,0 +1,11 @@
+id,theme,source,criterion,related_enablers,related_tests,status
+RTM-Q01,Seguridad,09:SEC-01–SEC-26,Verificar autorización contextual y aislamiento en todas las operaciones,EN-002; EN-008,SEC-T01–SEC-T24; DB-T01–DB-T03,PROVISIONAL_NOT_SRS_ID
+RTM-Q02,Integridad matemática,03 y 03.4,Indicadores exactos y reproducibles con estados y denominadores correctos,EN-006,MM-T01–MM-T13; SES-AC01–SES-AC20,PROVISIONAL_NOT_SRS_ID
+RTM-Q03,Integridad evidencias,03.3 y 09,Inspección técnica independiente de calidad y suficiencia; vigencia de respaldo,EN-005,EMM-T01–EMM-T20,PROVISIONAL_NOT_SRS_ID
+RTM-Q04,Fiabilidad,05 y 12,Atomicidad y snapshots inmutables; recuperación coordinada,EN-005; EN-007,DB-T07; DB-T08; DB-T14; API-T12,PROVISIONAL_NOT_SRS_ID
+RTM-Q05,Rendimiento,10 y 11,Medir carga nominal y generación de informes en perfil aprobado,EN-009,QA-T13–QA-T15,PROVISIONAL_NOT_SRS_ID
+RTM-Q06,Accesibilidad,13,Verificar objetivo WCAG 2.2 AA con pruebas automáticas y manuales,EN-009,QA-T16; UX-AC31–UX-AC33,PROVISIONAL_NOT_SRS_ID
+RTM-Q07,Internacionalización,13,ES/EN sin alterar códigos ni resultados de metodología,EN-009,QA-T17; UX-AC34,PROVISIONAL_NOT_SRS_ID
+RTM-Q08,Operabilidad,12,Despliegue reproducible y restauración verificada,EN-001; EN-007,QA-T12; DB-T14; SEC-T19; SEC-T22,PROVISIONAL_NOT_SRS_ID
+RTM-Q09,Validez metodológica,03.1.7 y 03.1.8,Publicar solo instrumento completo aprobado y validado,EN-004; EN-010,QA-T18–QA-T20; DB-T18; RES-AC26,PROVISIONAL_NOT_SRS_ID
+RTM-Q10,Mantenibilidad,04 y 11,Monolito modular con dominio independiente y controles CI,EN-001; EN-003,QA-T12; SEC-T20,PROVISIONAL_NOT_SRS_ID

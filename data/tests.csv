@@ -1,0 +1,233 @@
+﻿id,scenario,expected_or_type,scope,source,execution
+MM-T01,"2, 3, 4",MMI = 3.00,1.0,10:L359,NOT_RUN_PRODUCT
+MM-T02,"0, 4, pendiente, N/A aprobado",MMI = 2.00; ACI = 66.67%,1.0,10:L360,NOT_RUN_PRODUCT
+MM-T03,Todas pendientes,MMI = N/D; ACI = 0%,1.0,10:L361,NOT_RUN_PRODUCT
+MM-T04,Todas N/A aprobadas,MMI y ACI = N/D,1.0,10:L362,NOT_RUN_PRODUCT
+MM-T05,0 y N/A solicitado,MMI = 0; ACI = 50%,1.0,10:L363,NOT_RUN_PRODUCT
+MM-T06,Puntuación −1 o 6,Rechazar,1.0,10:L364,NOT_RUN_PRODUCT
+MM-T07,"Actual 2, objetivo 4",Brecha = 2,1.0,10:L365,NOT_RUN_PRODUCT
+MM-T08,"Actual 5, objetivo 4",Brecha = 0,1.0,10:L366,NOT_RUN_PRODUCT
+MM-T09,"Actual pendiente, objetivo 4",Brecha = N/D,1.0,10:L367,NOT_RUN_PRODUCT
+MM-T10,Brechas de 0 y 3,MGI = 1.50,1.0,10:L368,NOT_RUN_PRODUCT
+MM-T11,"Grupo A: 5; grupo B: 0, 0, 0",MMI global = 1.25,1.0,10:L369,NOT_RUN_PRODUCT
+MM-T12,Actualización de metodología,Conservar resultados históricos,1.0,10:L370,NOT_RUN_PRODUCT
+MM-T13,Clasificar MMI 3.9999,"Avanzado, antes del redondeo",1.0,10:L371,NOT_RUN_PRODUCT
+DB-T01,Aislamiento de organizaciones,,1.0,10:L559,NOT_RUN_PRODUCT
+DB-T02,Acceso sin contexto organizacional,,1.0,10:L560,NOT_RUN_PRODUCT
+DB-T03,Integridad de claves foráneas compuestas,,1.0,10:L561,NOT_RUN_PRODUCT
+DB-T04,Restricciones de puntuaciones,,1.0,10:L562,NOT_RUN_PRODUCT
+DB-T05,Prevención de respuestas duplicadas,,1.0,10:L563,NOT_RUN_PRODUCT
+DB-T06,Inmutabilidad del catálogo publicado,,1.0,10:L564,NOT_RUN_PRODUCT
+DB-T07,Cierre concurrente,,1.0,10:L565,NOT_RUN_PRODUCT
+DB-T08,Protección de evaluaciones finalizadas,,1.0,10:L566,NOT_RUN_PRODUCT
+DB-T09,Suficiencia de evidencias,,1.0,10:L567,NOT_RUN_PRODUCT
+DB-T10,Persistencia de indicadores MMAM,,1.0,10:L568,NOT_RUN_PRODUCT
+DB-T11,Aislamiento del pool de conexiones,,1.0,10:L569,NOT_RUN_PRODUCT
+DB-T12,Concurrencia de workers,,1.0,10:L570,NOT_RUN_PRODUCT
+DB-T13,Protección de archivos en cuarentena,,1.0,10:L571,NOT_RUN_PRODUCT
+DB-T14,Restauración coordinada,,1.0,10:L572,NOT_RUN_PRODUCT
+DB-T15,Protección de auditoría,,1.0,10:L573,NOT_RUN_PRODUCT
+DB-T16,Rechazo de cierres incompletos,,1.0,10:L574,NOT_RUN_PRODUCT
+DB-T17,Revocación de permisos de exportación,,1.0,10:L575,NOT_RUN_PRODUCT
+DB-T18,Integridad del catálogo,,1.0,10:L576,NOT_RUN_PRODUCT
+DB-T19,Consistencia de informes provisionales,,1.0,10:L577,NOT_RUN_PRODUCT
+DB-T20,Retención y eliminación de evidencias,,1.0,10:L578,NOT_RUN_PRODUCT
+UCS-T01,Acceso sin MFA requerido,Denegado.,1.0,06:L1176,NOT_RUN_PRODUCT
+UCS-T02,Consultar organización ajena,Denegado.,1.0,06:L1177,NOT_RUN_PRODUCT
+UCS-T03,Asignar rol no autorizado,Denegado y auditado.,1.0,06:L1178,NOT_RUN_PRODUCT
+UCS-T04,Publicar instrumento incompleto,Rechazado.,1.0,06:L1179,NOT_RUN_PRODUCT
+UCS-T05,Colaborador asigna puntuación definitiva,Denegado.,1.0,06:L1180,NOT_RUN_PRODUCT
+UCS-T06,Evaluador confirma puntuación cero,Registro válido.,1.0,06:L1181,NOT_RUN_PRODUCT
+UCS-T07,N/A sin aprobación,Permanece en el denominador aplicable.,1.0,06:L1182,NOT_RUN_PRODUCT
+UCS-T08,Evidencia bloqueada,Descarga no permitida.,1.0,06:L1183,NOT_RUN_PRODUCT
+UCS-T09,Evidencia individual válida pero insuficiente,No se considera respaldada la unidad.,1.0,06:L1184,NOT_RUN_PRODUCT
+UCS-T10,Cambiar respuesta validada,Invalidar suficiencia anterior.,1.0,06:L1185,NOT_RUN_PRODUCT
+UCS-T11,Calcular madurez con pendientes,Resultado provisional.,1.0,06:L1186,NOT_RUN_PRODUCT
+UCS-T12,Calcular brecha sin datos,Mostrar desconocida.,1.0,06:L1187,NOT_RUN_PRODUCT
+UCS-T13,Finalizar evaluación incompleta,Rechazado.,1.0,06:L1188,NOT_RUN_PRODUCT
+UCS-T14,Dos cierres concurrentes,Un único snapshot coherente.,1.0,06:L1189,NOT_RUN_PRODUCT
+UCS-T15,Rectificar evaluación finalizada,Crear nueva revisión.,1.0,06:L1190,NOT_RUN_PRODUCT
+UCS-T16,Radar con datos faltantes,Mostrar N/D.,1.0,06:L1191,NOT_RUN_PRODUCT
+UCS-T17,Exportar evaluación provisional,Informe identificado como provisional.,1.0,06:L1192,NOT_RUN_PRODUCT
+UCS-T18,Descargar informe tras revocar permiso,Denegado.,1.0,06:L1193,NOT_RUN_PRODUCT
+UCS-T19,Comparar metodologías incompatibles,No generar evolución engañosa.,1.0,06:L1194,NOT_RUN_PRODUCT
+UCS-T20,Eliminar evidencia bajo retención obligatoria,Denegado.,1.0,06:L1195,NOT_RUN_PRODUCT
+UCS-T21,Inferir riesgo únicamente desde una brecha,No permitido.,1.0,06:L1196,NOT_RUN_PRODUCT
+UCS-T22,Completar acción de mejora,No modifica madurez histórica.,2.0,06:L1197,NOT_RUN_PRODUCT
+QA-T01,Verificar criterios acumulativos,Unit,1.0,10:L722,NOT_RUN_PRODUCT
+QA-T02,Límites de clasificación,Unit,1.0,10:L723,NOT_RUN_PRODUCT
+QA-T03,Permutación y agregación,Property-based,1.0,10:L724,NOT_RUN_PRODUCT
+QA-T04,EVI y evidencias redundantes,Integration,1.0,10:L725,NOT_RUN_PRODUCT
+QA-T05,GPI y objetivos faltantes,Unit,1.0,10:L726,NOT_RUN_PRODUCT
+QA-T06,Comparaciones compatibles,Integration,1.0,10:L727,NOT_RUN_PRODUCT
+QA-T07,Identidad y organizaciones,E2E,1.0,10:L728,NOT_RUN_PRODUCT
+QA-T08,Catálogo y evaluación,E2E,1.0,10:L729,NOT_RUN_PRODUCT
+QA-T09,Colaboración y evidencias,E2E,1.0,10:L730,NOT_RUN_PRODUCT
+QA-T10,Análisis y cierre,E2E,1.0,10:L731,NOT_RUN_PRODUCT
+QA-T11,Informes y auditoría,E2E,1.0,10:L732,NOT_RUN_PRODUCT
+QA-T12,Migraciones y actualizaciones,Integration,1.0,10:L733,NOT_RUN_PRODUCT
+QA-T13,Carga nominal,Performance,1.0,10:L734,NOT_RUN_PRODUCT
+QA-T14,Generación de PDF,Performance,1.0,10:L735,NOT_RUN_PRODUCT
+QA-T15,Estrés y resistencia prolongada,Resilience,1.0,10:L736,NOT_RUN_PRODUCT
+QA-T16,Accesibilidad,Accessibility,1.0,10:L737,NOT_RUN_PRODUCT
+QA-T17,Internacionalización,UI,1.0,10:L738,NOT_RUN_PRODUCT
+QA-T18,Juicio de expertos,Methodology,1.0,10:L739,NOT_RUN_PRODUCT
+QA-T19,Concordancia entre evaluadores,Methodology,1.0,10:L740,NOT_RUN_PRODUCT
+QA-T20,Piloto y análisis de sensibilidad,Methodology,1.0,10:L741,NOT_RUN_PRODUCT
+API-T01,Validación de callback OIDC,,1.0,08:L1380 (posición 1),NOT_RUN_PRODUCT
+API-T02,Protección CSRF,,1.0,08:L1380 (posición 2),NOT_RUN_PRODUCT
+API-T03,Aislamiento multi-tenant,,1.0,08:L1380 (posición 3),NOT_RUN_PRODUCT
+API-T04,Restricciones de calificación por rol,,1.0,08:L1380 (posición 4),NOT_RUN_PRODUCT
+API-T05,Validación de puntuaciones,,1.0,08:L1380 (posición 5),NOT_RUN_PRODUCT
+API-T06,Tratamiento de N/A,,1.0,08:L1380 (posición 6),NOT_RUN_PRODUCT
+API-T07,Control de concurrencia,,1.0,08:L1380 (posición 7),NOT_RUN_PRODUCT
+API-T08,Idempotencia,,1.0,08:L1380 (posición 8),NOT_RUN_PRODUCT
+API-T09,Protección de archivos,,1.0,08:L1380 (posición 9),NOT_RUN_PRODUCT
+API-T10,Invalidación de suficiencia,,1.0,08:L1380 (posición 10),NOT_RUN_PRODUCT
+API-T11,Exactitud de indicadores MMAM,,1.0,08:L1380 (posición 11),NOT_RUN_PRODUCT
+API-T12,Cierre transaccional,,1.0,08:L1380 (posición 12),NOT_RUN_PRODUCT
+API-T13,Rectificación histórica,,1.0,08:L1380 (posición 13),NOT_RUN_PRODUCT
+API-T14,Informes provisionales,,1.0,08:L1380 (posición 14),NOT_RUN_PRODUCT
+API-T15,Revocación de permisos,,1.0,08:L1380 (posición 15),NOT_RUN_PRODUCT
+API-T16,Seguridad de cursores,,1.0,08:L1380 (posición 16),NOT_RUN_PRODUCT
+API-T17,Comparaciones y radar,,1.0,08:L1380 (posición 17),NOT_RUN_PRODUCT
+API-T18,Retención y legal hold,,1.0,08:L1380 (posición 18),NOT_RUN_PRODUCT
+API-T19,Prevención de mass assignment,,1.0,08:L1380 (posición 19),NOT_RUN_PRODUCT
+API-T20,Restricciones del superadministrador,,1.0,08:L1380 (posición 20),NOT_RUN_PRODUCT
+API-T21,Publicación de instrumentos,,1.0,08:L1380 (posición 21),NOT_RUN_PRODUCT
+API-T22,Formato seguro de errores,,1.0,08:L1380 (posición 22),NOT_RUN_PRODUCT
+API-T23,Prevención de fórmulas maliciosas en Excel,,1.0,08:L1380 (posición 23),NOT_RUN_PRODUCT
+API-T24,Protección frente a workers con lease expirado,,1.0,08:L1380 (posición 24),NOT_RUN_PRODUCT
+SEC-T01,Autenticación OIDC y MFA,,1.0,09:L1239 (posición 1),NOT_RUN_PRODUCT
+SEC-T02,Expiración y revocación de sesiones,,1.0,09:L1239 (posición 2),NOT_RUN_PRODUCT
+SEC-T03,Protección CSRF,,1.0,09:L1239 (posición 3),NOT_RUN_PRODUCT
+SEC-T04,Aislamiento de objetos entre tenants,,1.0,09:L1239 (posición 4),NOT_RUN_PRODUCT
+SEC-T05,Restricciones de roles y privilegios,,1.0,09:L1239 (posición 5),NOT_RUN_PRODUCT
+SEC-T06,PostgreSQL RLS y pool de conexiones,,1.0,09:L1239 (posición 6),NOT_RUN_PRODUCT
+SEC-T07,Validación estricta de entradas,,1.0,09:L1239 (posición 7),NOT_RUN_PRODUCT
+SEC-T08,Protección XSS y CSP,,1.0,09:L1239 (posición 8),NOT_RUN_PRODUCT
+SEC-T09,TLS y encabezados HTTP,,1.0,09:L1239 (posición 9),NOT_RUN_PRODUCT
+SEC-T10,Protección de secretos y cifrado,,1.0,09:L1239 (posición 10),NOT_RUN_PRODUCT
+SEC-T11,Inspección y cuarentena de archivos,,1.0,09:L1239 (posición 11),NOT_RUN_PRODUCT
+SEC-T12,Descarga segura de evidencias,,1.0,09:L1239 (posición 12),NOT_RUN_PRODUCT
+SEC-T13,"Retención, purga y legal hold",,1.0,09:L1239 (posición 13),NOT_RUN_PRODUCT
+SEC-T14,Integridad y cierre concurrente,,1.0,09:L1239 (posición 14),NOT_RUN_PRODUCT
+SEC-T15,Idempotencia y seguridad del worker,,1.0,09:L1239 (posición 15),NOT_RUN_PRODUCT
+SEC-T16,Generación segura de PDF y Excel,,1.0,09:L1239 (posición 16),NOT_RUN_PRODUCT
+SEC-T17,Protección de auditoría,,1.0,09:L1239 (posición 17),NOT_RUN_PRODUCT
+SEC-T18,Cuotas y limitación de recursos,,1.0,09:L1239 (posición 18),NOT_RUN_PRODUCT
+SEC-T19,Hardening de contenedores,,1.0,09:L1239 (posición 19),NOT_RUN_PRODUCT
+SEC-T20,Seguridad del pipeline CI/CD,,1.0,09:L1239 (posición 20),NOT_RUN_PRODUCT
+SEC-T21,Detección y respuesta a incidentes,,1.0,09:L1239 (posición 21),NOT_RUN_PRODUCT
+SEC-T22,Restauración coordinada,,1.0,09:L1239 (posición 22),NOT_RUN_PRODUCT
+SEC-T23,Integridad del catálogo MMAM,,1.0,09:L1239 (posición 23),NOT_RUN_PRODUCT
+SEC-T24,Verificación OWASP ASVS,,1.0,09:L1239 (posición 24),NOT_RUN_PRODUCT
+EMM-T01,Archivo limpio sin revisión,Consultar especificación original,1.0,03.3:L1326–1345,NOT_RUN_PRODUCT
+EMM-T02,Vínculo validado sin suficiencia,Consultar especificación original,1.0,03.3:L1326–1345,NOT_RUN_PRODUCT
+EMM-T03,Suficiencia vigente,Consultar especificación original,1.0,03.3:L1326–1345,NOT_RUN_PRODUCT
+EMM-T04,Cambio de score,Consultar especificación original,1.0,03.3:L1326–1345,NOT_RUN_PRODUCT
+EMM-T05,Archivo no disponible,Consultar especificación original,1.0,03.3:L1326–1345,NOT_RUN_PRODUCT
+EMM-T06,Contradicción material,Consultar especificación original,1.0,03.3:L1326–1345,NOT_RUN_PRODUCT
+EMM-T07,Registro sin archivo,Consultar especificación original,1.0,03.3:L1326–1345,NOT_RUN_PRODUCT
+EMM-T08,Cero corroborado,Consultar especificación original,1.0,03.3:L1326–1345,NOT_RUN_PRODUCT
+EMM-T09,EVI sin calificadas,Consultar especificación original,1.0,03.3:L1326–1345,NOT_RUN_PRODUCT
+EMM-T10,Duplicados,Consultar especificación original,1.0,03.3:L1326–1345,NOT_RUN_PRODUCT
+EMM-T11,Otro tenant,Consultar especificación original,1.0,03.3:L1326–1345,NOT_RUN_PRODUCT
+EMM-T12,Vínculo retirado,Consultar especificación original,1.0,03.3:L1326–1345,NOT_RUN_PRODUCT
+EMM-T13,Fallo escáner,Consultar especificación original,1.0,03.3:L1326–1345,NOT_RUN_PRODUCT
+EMM-T14,Concurrencia cierre,Consultar especificación original,1.0,03.3:L1326–1345,NOT_RUN_PRODUCT
+EMM-T15,Snapshot intacto,Consultar especificación original,1.0,03.3:L1326–1345,NOT_RUN_PRODUCT
+EMM-T16,Legal hold,Consultar especificación original,1.0,03.3:L1326–1345,NOT_RUN_PRODUCT
+EMM-T17,Hash restauración,Consultar especificación original,1.0,03.3:L1326–1345,NOT_RUN_PRODUCT
+EMM-T18,Revisión antigua,Consultar especificación original,1.0,03.3:L1326–1345,NOT_RUN_PRODUCT
+EMM-T19,Datos de respaldo incompletos,Consultar especificación original,1.0,03.3:L1326–1345,NOT_RUN_PRODUCT
+EMM-T20,Validación por vínculo,Consultar especificación original,1.0,03.3:L1326–1345,NOT_RUN_PRODUCT
+SES-AC01,Score fuera de rango,Consultar especificación original,1.0,03.4:L1419–1438,NOT_RUN_PRODUCT
+SES-AC02,Cero válido,Consultar especificación original,1.0,03.4:L1419–1438,NOT_RUN_PRODUCT
+SES-AC03,Información insuficiente,Consultar especificación original,1.0,03.4:L1419–1438,NOT_RUN_PRODUCT
+SES-AC04,N/A solicitado,Consultar especificación original,1.0,03.4:L1419–1438,NOT_RUN_PRODUCT
+SES-AC05,N/A aprobado,Consultar especificación original,1.0,03.4:L1419–1438,NOT_RUN_PRODUCT
+SES-AC06,Duplicados,Consultar especificación original,1.0,03.4:L1419–1438,NOT_RUN_PRODUCT
+SES-AC07,Catálogo incompleto,Consultar especificación original,1.0,03.4:L1419–1438,NOT_RUN_PRODUCT
+SES-AC08,Respaldo stale,Consultar especificación original,1.0,03.4:L1419–1438,NOT_RUN_PRODUCT
+SES-AC09,Objetivo no aprobado,Consultar especificación original,1.0,03.4:L1419–1438,NOT_RUN_PRODUCT
+SES-AC10,Brecha negativa,Consultar especificación original,1.0,03.4:L1419–1438,NOT_RUN_PRODUCT
+SES-AC11,Denominador cero,Consultar especificación original,1.0,03.4:L1419–1438,NOT_RUN_PRODUCT
+SES-AC12,Permutación,Consultar especificación original,1.0,03.4:L1419–1438,NOT_RUN_PRODUCT
+SES-AC13,Clasificación exacta,Consultar especificación original,1.0,03.4:L1419–1438,NOT_RUN_PRODUCT
+SES-AC14,Historia inmutable,Consultar especificación original,1.0,03.4:L1419–1438,NOT_RUN_PRODUCT
+SES-AC15,Concurrencia,Consultar especificación original,1.0,03.4:L1419–1438,NOT_RUN_PRODUCT
+SES-AC16,Otro tenant,Consultar especificación original,1.0,03.4:L1419–1438,NOT_RUN_PRODUCT
+SES-AC17,Rollback snapshot,Consultar especificación original,1.0,03.4:L1419–1438,NOT_RUN_PRODUCT
+SES-AC18,Comparación incompatible,Consultar especificación original,1.0,03.4:L1419–1438,NOT_RUN_PRODUCT
+SES-AC19,Finalización idempotente,Consultar especificación original,1.0,03.4:L1419–1438,NOT_RUN_PRODUCT
+SES-AC20,N/D en frontend,Consultar especificación original,1.0,03.4:L1419–1438,NOT_RUN_PRODUCT
+RES-AC01,Transición L3,Consultar especificación original,1.0,03.5:L1439–1467,NOT_RUN_PRODUCT
+RES-AC02,Cero a L1,Consultar especificación original,1.0,03.5:L1439–1467,NOT_RUN_PRODUCT
+RES-AC03,Objetivo alcanzado,Consultar especificación original,1.0,03.5:L1439–1467,NOT_RUN_PRODUCT
+RES-AC04,Pendiente,Consultar especificación original,1.0,03.5:L1439–1467,NOT_RUN_PRODUCT
+RES-AC05,N/A aprobado,Consultar especificación original,1.0,03.5:L1439–1467,NOT_RUN_PRODUCT
+RES-AC06,Objetivo borrador,Consultar especificación original,1.0,03.5:L1439–1467,NOT_RUN_PRODUCT
+RES-AC07,Regla faltante,Consultar especificación original,1.0,03.5:L1439–1467,NOT_RUN_PRODUCT
+RES-AC08,Provisional,Consultar especificación original,1.0,03.5:L1439–1467,NOT_RUN_PRODUCT
+RES-AC09,Importancia desconocida,Consultar especificación original,1.0,03.5:L1439–1467,NOT_RUN_PRODUCT
+RES-AC10,Regla duplicada,Consultar especificación original,1.0,03.5:L1439–1467,NOT_RUN_PRODUCT
+RES-AC11,Dependencia no satisfecha,Consultar especificación original,1.0,03.5:L1439–1467,NOT_RUN_PRODUCT
+RES-AC12,Orden determinista,Consultar especificación original,1.0,03.5:L1439–1467,NOT_RUN_PRODUCT
+RES-AC13,Regeneración idéntica,Consultar especificación original,1.0,03.5:L1439–1467,NOT_RUN_PRODUCT
+RES-AC14,Base cambia,Consultar especificación original,1.0,03.5:L1439–1467,NOT_RUN_PRODUCT
+RES-AC15,Brecha desaparece,Consultar especificación original,1.0,03.5:L1439–1467,NOT_RUN_PRODUCT
+RES-AC16,Elevación conserva GPI,Consultar especificación original,1.0,03.5:L1439–1467,NOT_RUN_PRODUCT
+RES-AC17,STALE,Consultar especificación original,1.0,03.5:L1439–1467,NOT_RUN_PRODUCT
+RES-AC18,Reactivación,Consultar especificación original,1.0,03.5:L1439–1467,NOT_RUN_PRODUCT
+RES-AC19,Manual existente,Consultar especificación original,1.0,03.5:L1439–1467,NOT_RUN_PRODUCT
+RES-AC20,Otro tenant,Consultar especificación original,1.0,03.5:L1439–1467,NOT_RUN_PRODUCT
+RES-AC21,Concurrencia,Consultar especificación original,1.0,03.5:L1439–1467,NOT_RUN_PRODUCT
+RES-AC22,Idempotencia,Consultar especificación original,1.0,03.5:L1439–1467,NOT_RUN_PRODUCT
+RES-AC23,Rollback,Consultar especificación original,1.0,03.5:L1439–1467,NOT_RUN_PRODUCT
+RES-AC24,Bloquear cierre,Consultar especificación original,1.0,03.5:L1439–1467,NOT_RUN_PRODUCT
+RES-AC25,Snapshot intacto,Consultar especificación original,1.0,03.5:L1439–1467,NOT_RUN_PRODUCT
+RES-AC26,530 reglas trazables,Consultar especificación original,1.0,03.5:L1439–1467,NOT_RUN_PRODUCT
+RES-AC27,MMI intacto,Consultar especificación original,1.0,03.5:L1439–1467,NOT_RUN_PRODUCT
+RES-AC28,Informe aprobado,Consultar especificación original,1.0,03.5:L1439–1467,NOT_RUN_PRODUCT
+RES-AC29,Ciclo dependencias,Consultar especificación original,1.0,03.5:L1439–1467,NOT_RUN_PRODUCT
+UX-AC01,Sin sesión,Consultar 13 y acceptance.csv de entrega previa,1.0,13:§29 / matriz de aceptación descrita en conversación anterior,NOT_RUN_PRODUCT
+UX-AC02,Cambio de organización con formulario sucio,Consultar 13 y acceptance.csv de entrega previa,1.0,13:§29 / matriz de aceptación descrita en conversación anterior,NOT_RUN_PRODUCT
+UX-AC03,Sesión expirada,Consultar 13 y acceptance.csv de entrega previa,1.0,13:§29 / matriz de aceptación descrita en conversación anterior,NOT_RUN_PRODUCT
+UX-AC04,Instrumento retirado,Consultar 13 y acceptance.csv de entrega previa,1.0,13:§29 / matriz de aceptación descrita en conversación anterior,NOT_RUN_PRODUCT
+UX-AC05,Revisión cerrada,Consultar 13 y acceptance.csv de entrega previa,1.0,13:§29 / matriz de aceptación descrita en conversación anterior,NOT_RUN_PRODUCT
+UX-AC06,Cero válido,Consultar 13 y acceptance.csv de entrega previa,1.0,13:§29 / matriz de aceptación descrita en conversación anterior,NOT_RUN_PRODUCT
+UX-AC07,Criterio desconocido,Consultar 13 y acceptance.csv de entrega previa,1.0,13:§29 / matriz de aceptación descrita en conversación anterior,NOT_RUN_PRODUCT
+UX-AC08,Cambios sin guardar,Consultar 13 y acceptance.csv de entrega previa,1.0,13:§29 / matriz de aceptación descrita en conversación anterior,NOT_RUN_PRODUCT
+UX-AC09,Conflicto 409,Consultar 13 y acceptance.csv de entrega previa,1.0,13:§29 / matriz de aceptación descrita en conversación anterior,NOT_RUN_PRODUCT
+UX-AC10,N/A solicitado,Consultar 13 y acceptance.csv de entrega previa,1.0,13:§29 / matriz de aceptación descrita en conversación anterior,NOT_RUN_PRODUCT
+UX-AC11,Objetivo borrador,Consultar 13 y acceptance.csv de entrega previa,1.0,13:§29 / matriz de aceptación descrita en conversación anterior,NOT_RUN_PRODUCT
+UX-AC12,Archivo pendiente scan,Consultar 13 y acceptance.csv de entrega previa,1.0,13:§29 / matriz de aceptación descrita en conversación anterior,NOT_RUN_PRODUCT
+UX-AC13,413/415,Consultar 13 y acceptance.csv de entrega previa,1.0,13:§29 / matriz de aceptación descrita en conversación anterior,NOT_RUN_PRODUCT
+UX-AC14,CLEAN sin revisión,Consultar 13 y acceptance.csv de entrega previa,1.0,13:§29 / matriz de aceptación descrita en conversación anterior,NOT_RUN_PRODUCT
+UX-AC15,Respaldo stale,Consultar 13 y acceptance.csv de entrega previa,1.0,13:§29 / matriz de aceptación descrita en conversación anterior,NOT_RUN_PRODUCT
+UX-AC16,N/D,Consultar 13 y acceptance.csv de entrega previa,1.0,13:§29 / matriz de aceptación descrita en conversación anterior,NOT_RUN_PRODUCT
+UX-AC17,Cobertura parcial,Consultar 13 y acceptance.csv de entrega previa,1.0,13:§29 / matriz de aceptación descrita en conversación anterior,NOT_RUN_PRODUCT
+UX-AC18,Radar con pares faltantes,Consultar 13 y acceptance.csv de entrega previa,1.0,13:§29 / matriz de aceptación descrita en conversación anterior,NOT_RUN_PRODUCT
+UX-AC19,GPI null,Consultar 13 y acceptance.csv de entrega previa,1.0,13:§29 / matriz de aceptación descrita en conversación anterior,NOT_RUN_PRODUCT
+UX-AC20,Comparaciones incompatibles,Consultar 13 y acceptance.csv de entrega previa,1.0,13:§29 / matriz de aceptación descrita en conversación anterior,NOT_RUN_PRODUCT
+UX-AC21,Generación idempotente,Consultar 13 y acceptance.csv de entrega previa,1.0,13:§29 / matriz de aceptación descrita en conversación anterior,NOT_RUN_PRODUCT
+UX-AC22,Aprobación stale,Consultar 13 y acceptance.csv de entrega previa,1.0,13:§29 / matriz de aceptación descrita en conversación anterior,NOT_RUN_PRODUCT
+UX-AC23,MMI no cambia,Consultar 13 y acceptance.csv de entrega previa,1.0,13:§29 / matriz de aceptación descrita en conversación anterior,NOT_RUN_PRODUCT
+UX-AC24,Bloqueo de cierre,Consultar 13 y acceptance.csv de entrega previa,1.0,13:§29 / matriz de aceptación descrita en conversación anterior,NOT_RUN_PRODUCT
+UX-AC25,Cierre concurrente,Consultar 13 y acceptance.csv de entrega previa,1.0,13:§29 / matriz de aceptación descrita en conversación anterior,NOT_RUN_PRODUCT
+UX-AC26,Snapshot histórico,Consultar 13 y acceptance.csv de entrega previa,1.0,13:§29 / matriz de aceptación descrita en conversación anterior,NOT_RUN_PRODUCT
+UX-AC27,Job fallido o pendiente,Consultar 13 y acceptance.csv de entrega previa,1.0,13:§29 / matriz de aceptación descrita en conversación anterior,NOT_RUN_PRODUCT
+UX-AC28,Revocación de descarga,Consultar 13 y acceptance.csv de entrega previa,1.0,13:§29 / matriz de aceptación descrita en conversación anterior,NOT_RUN_PRODUCT
+UX-AC29,Catálogo incompleto,Consultar 13 y acceptance.csv de entrega previa,1.0,13:§29 / matriz de aceptación descrita en conversación anterior,NOT_RUN_PRODUCT
+UX-AC30,Otro tenant,Consultar 13 y acceptance.csv de entrega previa,1.0,13:§29 / matriz de aceptación descrita en conversación anterior,NOT_RUN_PRODUCT
+UX-AC31,Teclado,Consultar 13 y acceptance.csv de entrega previa,1.0,13:§29 / matriz de aceptación descrita en conversación anterior,NOT_RUN_PRODUCT
+UX-AC32,Reflow 320 px,Consultar 13 y acceptance.csv de entrega previa,1.0,13:§29 / matriz de aceptación descrita en conversación anterior,NOT_RUN_PRODUCT
+UX-AC33,Lector de pantalla,Consultar 13 y acceptance.csv de entrega previa,1.0,13:§29 / matriz de aceptación descrita en conversación anterior,NOT_RUN_PRODUCT
+UX-AC34,Cambio idioma,Consultar 13 y acceptance.csv de entrega previa,1.0,13:§29 / matriz de aceptación descrita en conversación anterior,NOT_RUN_PRODUCT
+UX-AC35,Red o 429,Consultar 13 y acceptance.csv de entrega previa,1.0,13:§29 / matriz de aceptación descrita en conversación anterior,NOT_RUN_PRODUCT
+UX-AC36,Error 422,Consultar 13 y acceptance.csv de entrega previa,1.0,13:§29 / matriz de aceptación descrita en conversación anterior,NOT_RUN_PRODUCT
+UX-AC37,Revocar rol,Consultar 13 y acceptance.csv de entrega previa,1.0,13:§29 / matriz de aceptación descrita en conversación anterior,NOT_RUN_PRODUCT
+UX-AC38,Regla faltante,Consultar 13 y acceptance.csv de entrega previa,1.0,13:§29 / matriz de aceptación descrita en conversación anterior,NOT_RUN_PRODUCT
+UX-AC39,Legal hold,Consultar 13 y acceptance.csv de entrega previa,1.0,13:§29 / matriz de aceptación descrita en conversación anterior,NOT_RUN_PRODUCT
+UX-AC40,Resultados parciales,Consultar 13 y acceptance.csv de entrega previa,1.0,13:§29 / matriz de aceptación descrita en conversación anterior,NOT_RUN_PRODUCT

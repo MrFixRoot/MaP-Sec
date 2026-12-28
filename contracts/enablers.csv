@@ -1,0 +1,11 @@
+﻿id,title,points,source
+EN-001,Fundación del monorepo y entorno reproducible,5,07:L630
+EN-002,"Aislamiento, autorización y auditoría",8,07:L631
+EN-003,CI y controles de calidad de código,5,07:L632
+EN-004,Elaboración del instrumento MMAM: 106 rúbricas,,07:L633
+EN-005,Almacenamiento privado y trabajos durables,8,07:L634
+EN-006,Motor MMAM puro y pruebas de referencia,8,07:L635
+EN-007,Observabilidad y recuperación coordinada,8,07:L636
+EN-008,Verificación de seguridad integral,8,07:L637
+EN-009,"Rendimiento, accesibilidad y capacidad",8,07:L638
+EN-010,Piloto y validación metodológica de MMAM,,07:L639

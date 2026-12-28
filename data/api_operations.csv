@@ -1,0 +1,98 @@
+﻿id,operation,title,scope,source
+API-OP-001,GET /auth/login,Iniciar autenticación OIDC,1.0,08:L229
+API-OP-002,GET /auth/callback,Procesar respuesta del proveedor,1.0,08:L230
+API-OP-003,GET /auth/session,Consultar sesión vigente,1.0,08:L231
+API-OP-004,POST /auth/logout,Revocar sesión,1.0,08:L232
+API-OP-005,GET /auth/recovery,Recuperar acceso mediante IdP,1.0,08:L233
+API-OP-006,GET /me/preferences,Consultar preferencias,1.0,08:L234
+API-OP-007,PUT /me/preferences,Actualizar preferencias,1.0,08:L235
+API-OP-008,GET /organizations,Listar organizaciones autorizadas,1.0,08:L347
+API-OP-009,POST /organizations,Crear organización,1.0,08:L348
+API-OP-010,GET O,Consultar organización,1.0,08:L349
+API-OP-011,PATCH O,Actualizar organización,1.0,08:L350
+API-OP-012,GET O/context,Consultar permisos organizacionales,1.0,08:L351
+API-OP-013,GET O/departments,Listar departamentos,1.0,08:L352
+API-OP-014,POST O/departments,Crear departamento,1.0,08:L353
+API-OP-015,PATCH O/departments/{id},Actualizar departamento,1.0,08:L354
+API-OP-016,GET /admin/users,Listar identidades,1.0,08:L360
+API-OP-017,POST /admin/users,Registrar identidad verificada,1.0,08:L361
+API-OP-018,PATCH /admin/users/{id},Actualizar estado de identidad,1.0,08:L362
+API-OP-019,PUT /admin/users/{id}/roles,Gestionar roles globales,1.0,08:L363
+API-OP-020,GET /roles,Consultar roles y permisos,1.0,08:L364
+API-OP-021,GET O/memberships,Listar membresías,1.0,08:L365
+API-OP-022,POST O/memberships,Crear membresía,1.0,08:L366
+API-OP-023,PATCH O/memberships/{id},Actualizar membresía,1.0,08:L367
+API-OP-024,PUT O/memberships/{id}/roles,Gestionar roles organizacionales,1.0,08:L368
+API-OP-025,GET /frameworks,Listar frameworks,1.0,08:L374
+API-OP-026,GET /frameworks/{id}/versions,Consultar versiones,1.0,08:L375
+API-OP-027,GET /framework-versions/{id}/outcomes,Consultar subcategorías,1.0,08:L376
+API-OP-028,GET /instrument-versions,Listar instrumentos,1.0,08:L377
+API-OP-029,GET /instrument-versions/{id}/questions,Consultar cuestionario y rúbricas,1.0,08:L378
+API-OP-030,POST /admin/catalog/imports,Importar catálogo,1.0,08:L379
+API-OP-031,POST /admin/instrument-versions/{id}/publish,Publicar instrumento,1.0,08:L380
+API-OP-032,POST /admin/instrument-versions/{id}/retire,Retirar versión,1.0,08:L381
+API-OP-033,GET A,Listar evaluaciones,1.0,08:L389
+API-OP-034,POST A,Crear evaluación,1.0,08:L390
+API-OP-035,GET A/{assessment_id},Consultar evaluación,1.0,08:L391
+API-OP-036,GET A/{assessment_id}/revisions,Listar revisiones,1.0,08:L392
+API-OP-037,GET R,Consultar revisión,1.0,08:L393
+API-OP-038,PUT R/scope,Establecer alcance,1.0,08:L394
+API-OP-039,GET R/assignments,Consultar asignaciones,1.0,08:L395
+API-OP-040,POST R/assignments,Crear asignación,1.0,08:L396
+API-OP-041,DELETE R/assignments/{id},Revocar asignación,1.0,08:L397
+API-OP-042,POST R/start,Iniciar evaluación,1.0,08:L398
+API-OP-043,GET R/units,Consultar cuestionario,1.0,08:L399
+API-OP-044,GET U,Consultar unidad,1.0,08:L400
+API-OP-045,GET U/response,Consultar respuesta,1.0,08:L406
+API-OP-046,PUT U/response,Registrar calificación,1.0,08:L407
+API-OP-047,GET U/response/history,Consultar historial,1.0,08:L408
+API-OP-048,POST U/observations,Registrar observación,1.0,08:L409
+API-OP-049,GET U/observations,Consultar observaciones,1.0,08:L410
+API-OP-050,POST U/na-requests,Solicitar N/A,1.0,08:L411
+API-OP-051,POST U/na-decision,Aprobar o rechazar N/A,1.0,08:L412
+API-OP-052,POST U/na-withdrawal,Retirar solicitud N/A,1.0,08:L413
+API-OP-053,GET U/target,Consultar objetivo,1.0,08:L414
+API-OP-054,PUT U/target,Establecer objetivo,1.0,08:L415
+API-OP-055,POST U/target/approve,Aprobar objetivo,1.0,08:L416
+API-OP-056,GET U/evidence-links,Listar evidencias vinculadas,1.0,08:L422
+API-OP-057,POST U/evidence,Registrar evidencia nueva,1.0,08:L423
+API-OP-058,POST U/evidence-links,Vincular evidencia existente,1.0,08:L424
+API-OP-059,GET U/evidence-links/{id},Consultar evidencia,1.0,08:L425
+API-OP-060,GET U/evidence-links/{id}/download,Descargar archivo,1.0,08:L426
+API-OP-061,POST U/evidence-links/{id}/reviews,Revisar evidencia,1.0,08:L427
+API-OP-062,GET U/evidence-links/{id}/reviews,Consultar revisiones,1.0,08:L428
+API-OP-063,POST U/sufficiency-reviews,Validar suficiencia,1.0,08:L429
+API-OP-064,GET U/sufficiency-reviews,Consultar suficiencia,1.0,08:L430
+API-OP-065,POST U/evidence-links/{id}/withdraw,Retirar vínculo,1.0,08:L431
+API-OP-066,POST O/evidence/{id}/purge-requests,Solicitar purga autorizada,1.0,08:L432
+API-OP-067,GET R/results,Consultar indicadores MMAM,1.0,08:L438
+API-OP-068,GET R/gaps,Consultar brechas,1.0,08:L439
+API-OP-069,PUT U/priority-override,Elevar o ajustar prioridad autorizada,1.0,08:L440
+API-OP-070,GET R/dashboard,Consultar dashboard,1.0,08:L441
+API-OP-071,GET R/radar,Consultar datos del radar,1.0,08:L442
+API-OP-072,GET O/comparisons,Comparar evaluaciones históricas,1.0,08:L443
+API-OP-073,GET R/recommendations,Listar recomendaciones,1.0,08:L449
+API-OP-074,POST R/recommendations/generate,Generar recomendaciones,1.0,08:L450
+API-OP-075,POST R/recommendations,Crear recomendación manual,1.0,08:L451
+API-OP-076,PUT R/recommendations/{id},Revisar contenido,1.0,08:L452
+API-OP-077,POST R/recommendations/{id}/decision,Aprobar o rechazar,1.0,08:L453
+API-OP-078,POST R/submit-for-review,Enviar a revisión,1.0,08:L459
+API-OP-079,POST R/return-for-corrections,Devolver para correcciones,1.0,08:L460
+API-OP-080,GET R/closure-check,Verificar condiciones de cierre,1.0,08:L461
+API-OP-081,POST R/finalize,Finalizar evaluación,1.0,08:L462
+API-OP-082,POST R/archive,Archivar revisión,1.0,08:L463
+API-OP-083,POST R/rectifications,Crear rectificación,1.0,08:L464
+API-OP-084,POST R/reports,Solicitar informe,1.0,08:L470
+API-OP-085,GET R/reports,Listar informes,1.0,08:L471
+API-OP-086,GET O/reports/{id},Consultar estado,1.0,08:L472
+API-OP-087,GET O/reports/{id}/download,Descargar informe,1.0,08:L473
+API-OP-088,POST O/reports/{id}/retry,Reintentar generación fallida,1.0,08:L474
+API-OP-089,GET /admin/settings,Consultar configuración global,1.0,08:L480
+API-OP-090,PATCH /admin/settings,Actualizar configuración global,1.0,08:L481
+API-OP-091,GET O/settings,Consultar configuración organizacional,1.0,08:L482
+API-OP-092,PATCH O/settings,Actualizar configuración organizacional,1.0,08:L483
+API-OP-093,GET O/audit/events,Consultar auditoría organizacional,1.0,08:L484
+API-OP-094,GET /admin/audit/events,Consultar auditoría global,1.0,08:L485
+API-OP-095,GET O/jobs/{id},Consultar trabajo autorizado,1.0,08:L486
+API-OP-096,GET /health/live,Verificar funcionamiento,1.0,08:L487
+API-OP-097,GET /health/ready,Verificar disponibilidad operativa,1.0,08:L488

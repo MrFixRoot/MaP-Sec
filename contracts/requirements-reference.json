@@ -1,0 +1,438 @@
+[
+  {
+    "id": "RF-01",
+    "title": "Organizaciones",
+    "scope": "1.0",
+    "use_cases": [
+      "UC-003",
+      "UC-004",
+      "UC-005"
+    ],
+    "source": "06:L1121",
+    "status": "ORIGINAL_SRS_MISSING",
+    "stories": [
+      "US-003",
+      "US-004",
+      "US-005"
+    ],
+    "story_source": "07:L998",
+    "group_tests": [
+      "QA-T07",
+      "DB-T01",
+      "DB-T03"
+    ],
+    "test_source": "10:L1356"
+  },
+  {
+    "id": "RF-02",
+    "title": "Usuarios y roles",
+    "scope": "1.0",
+    "use_cases": [
+      "UC-001",
+      "UC-002",
+      "UC-003",
+      "UC-006",
+      "UC-007"
+    ],
+    "source": "06:L1122",
+    "status": "ORIGINAL_SRS_MISSING",
+    "stories": [
+      "US-001",
+      "US-002",
+      "US-003",
+      "US-006",
+      "US-007",
+      "US-041"
+    ],
+    "story_source": "07:L999",
+    "group_tests": [
+      "SEC-T01",
+      "SEC-T02",
+      "SEC-T03",
+      "SEC-T04",
+      "SEC-T05",
+      "SEC-T06",
+      "QA-T07"
+    ],
+    "test_source": "10:L1357"
+  },
+  {
+    "id": "RF-03",
+    "title": "Evaluaciones",
+    "scope": "1.0",
+    "use_cases": [
+      "UC-010",
+      "UC-011",
+      "UC-012",
+      "UC-013",
+      "UC-024",
+      "UC-025",
+      "UC-026",
+      "UC-027",
+      "UC-028"
+    ],
+    "source": "06:L1123",
+    "status": "ORIGINAL_SRS_MISSING",
+    "stories": [
+      "US-010",
+      "US-011",
+      "US-012",
+      "US-013",
+      "US-024",
+      "US-025",
+      "US-026",
+      "US-027",
+      "US-028",
+      "US-042"
+    ],
+    "story_source": "07:L1000",
+    "group_tests": [
+      "QA-T08",
+      "QA-T09",
+      "QA-T10",
+      "DB-T07",
+      "DB-T08"
+    ],
+    "test_source": "10:L1358"
+  },
+  {
+    "id": "RF-04",
+    "title": "Frameworks",
+    "scope": "1.0",
+    "use_cases": [
+      "UC-008",
+      "UC-009",
+      "UC-010",
+      "UC-012"
+    ],
+    "source": "06:L1124",
+    "status": "ORIGINAL_SRS_MISSING",
+    "stories": [
+      "US-008",
+      "US-009",
+      "US-010",
+      "US-012"
+    ],
+    "story_source": "07:L1001",
+    "group_tests": [
+      "DB-T06",
+      "DB-T18",
+      "SEC-T23"
+    ],
+    "test_source": "10:L1359"
+  },
+  {
+    "id": "RF-05",
+    "title": "Respuestas",
+    "scope": "1.0",
+    "use_cases": [
+      "UC-012",
+      "UC-013",
+      "UC-014",
+      "UC-015",
+      "UC-024"
+    ],
+    "source": "06:L1125",
+    "status": "ORIGINAL_SRS_MISSING",
+    "stories": [
+      "US-012",
+      "US-013",
+      "US-014",
+      "US-015",
+      "US-024",
+      "US-042"
+    ],
+    "story_source": "07:L1002",
+    "group_tests": [
+      "MM-T01",
+      "MM-T02",
+      "MM-T03",
+      "MM-T04",
+      "MM-T05",
+      "MM-T06",
+      "QA-T01",
+      "QA-T09"
+    ],
+    "test_source": "10:L1360"
+  },
+  {
+    "id": "RF-06",
+    "title": "Evidencias",
+    "scope": "1.0",
+    "use_cases": [
+      "UC-016",
+      "UC-017",
+      "UC-018",
+      "UC-026",
+      "UC-036"
+    ],
+    "source": "06:L1126",
+    "status": "ORIGINAL_SRS_MISSING",
+    "stories": [
+      "US-016",
+      "US-017",
+      "US-018",
+      "US-026",
+      "US-036",
+      "US-044"
+    ],
+    "story_source": "07:L1003",
+    "group_tests": [
+      "SEC-T11",
+      "SEC-T12",
+      "SEC-T13",
+      "UCS-T08",
+      "UCS-T09",
+      "UCS-T10"
+    ],
+    "test_source": "10:L1361"
+  },
+  {
+    "id": "RF-07",
+    "title": "Madurez",
+    "scope": "1.0",
+    "use_cases": [
+      "UC-015",
+      "UC-018",
+      "UC-020",
+      "UC-026"
+    ],
+    "source": "06:L1127",
+    "status": "ORIGINAL_SRS_MISSING",
+    "stories": [
+      "US-015",
+      "US-018",
+      "US-020",
+      "US-026"
+    ],
+    "story_source": "07:L1004",
+    "group_tests": [
+      "MM-T01",
+      "MM-T02",
+      "MM-T03",
+      "MM-T04",
+      "MM-T05",
+      "MM-T06",
+      "MM-T11",
+      "MM-T12",
+      "MM-T13",
+      "API-T11"
+    ],
+    "test_source": "10:L1362"
+  },
+  {
+    "id": "RF-08",
+    "title": "Brechas",
+    "scope": "1.0",
+    "use_cases": [
+      "UC-019",
+      "UC-021",
+      "UC-026"
+    ],
+    "source": "06:L1128",
+    "status": "ORIGINAL_SRS_MISSING",
+    "stories": [
+      "US-019",
+      "US-021",
+      "US-026"
+    ],
+    "story_source": "07:L1005",
+    "group_tests": [
+      "MM-T07",
+      "MM-T08",
+      "MM-T09",
+      "MM-T10",
+      "QA-T05"
+    ],
+    "test_source": "10:L1363"
+  },
+  {
+    "id": "RF-09",
+    "title": "Riesgos",
+    "scope": "2.0",
+    "use_cases": [
+      "UC-037",
+      "UC-038"
+    ],
+    "source": "06:L1129",
+    "status": "ORIGINAL_SRS_MISSING",
+    "stories": [
+      "US-037",
+      "US-038"
+    ],
+    "story_source": "07:L1006",
+    "group_tests": [],
+    "test_source": "10:L1364"
+  },
+  {
+    "id": "RF-10",
+    "title": "Recomendaciones",
+    "scope": "1.0",
+    "use_cases": [
+      "UC-021",
+      "UC-022",
+      "UC-023"
+    ],
+    "source": "06:L1130",
+    "status": "ORIGINAL_SRS_MISSING",
+    "stories": [
+      "US-021",
+      "US-022",
+      "US-023"
+    ],
+    "story_source": "07:L1007",
+    "group_tests": [
+      "QA-T10"
+    ],
+    "test_source": "10:L1365"
+  },
+  {
+    "id": "RF-11",
+    "title": "Dashboard",
+    "scope": "1.0",
+    "use_cases": [
+      "UC-029"
+    ],
+    "source": "06:L1131",
+    "status": "ORIGINAL_SRS_MISSING",
+    "stories": [
+      "US-029"
+    ],
+    "story_source": "07:L1008",
+    "group_tests": [
+      "QA-T10",
+      "QA-T13"
+    ],
+    "test_source": "10:L1366"
+  },
+  {
+    "id": "RF-12",
+    "title": "Radar",
+    "scope": "1.0",
+    "use_cases": [
+      "UC-030"
+    ],
+    "source": "06:L1132",
+    "status": "ORIGINAL_SRS_MISSING",
+    "stories": [
+      "US-030"
+    ],
+    "story_source": "07:L1009",
+    "group_tests": [
+      "UCS-T16",
+      "QA-T10",
+      "QA-T16"
+    ],
+    "test_source": "10:L1367"
+  },
+  {
+    "id": "RF-13",
+    "title": "Planes de mejora",
+    "scope": "2.0",
+    "use_cases": [
+      "UC-039",
+      "UC-040"
+    ],
+    "source": "06:L1133",
+    "status": "ORIGINAL_SRS_MISSING",
+    "stories": [
+      "US-039",
+      "US-040"
+    ],
+    "story_source": "07:L1010",
+    "group_tests": [],
+    "test_source": "10:L1368"
+  },
+  {
+    "id": "RF-14",
+    "title": "Informes",
+    "scope": "1.0",
+    "use_cases": [
+      "UC-031",
+      "UC-032"
+    ],
+    "source": "06:L1134",
+    "status": "ORIGINAL_SRS_MISSING",
+    "stories": [
+      "US-031",
+      "US-032",
+      "US-043"
+    ],
+    "story_source": "07:L1011",
+    "group_tests": [
+      "API-T14",
+      "API-T15",
+      "QA-T11",
+      "QA-T14"
+    ],
+    "test_source": "10:L1369"
+  },
+  {
+    "id": "RF-15",
+    "title": "Comparación histórica",
+    "scope": "1.0",
+    "use_cases": [
+      "UC-027",
+      "UC-028",
+      "UC-033"
+    ],
+    "source": "06:L1135",
+    "status": "ORIGINAL_SRS_MISSING",
+    "stories": [
+      "US-027",
+      "US-028",
+      "US-033"
+    ],
+    "story_source": "07:L1012",
+    "group_tests": [
+      "MM-T12",
+      "UCS-T15",
+      "UCS-T19"
+    ],
+    "test_source": "10:L1370"
+  },
+  {
+    "id": "RF-16",
+    "title": "Auditoría",
+    "scope": "1.0",
+    "use_cases": [
+      "UC-034"
+    ],
+    "source": "06:L1136",
+    "status": "ORIGINAL_SRS_MISSING",
+    "stories": [
+      "US-026",
+      "US-034"
+    ],
+    "story_source": "07:L1013",
+    "group_tests": [
+      "DB-T15",
+      "SEC-T17",
+      "QA-T11"
+    ],
+    "test_source": "10:L1371"
+  },
+  {
+    "id": "RF-17",
+    "title": "Configuración",
+    "scope": "1.0",
+    "use_cases": [
+      "UC-008",
+      "UC-009",
+      "UC-035"
+    ],
+    "source": "06:L1137",
+    "status": "ORIGINAL_SRS_MISSING",
+    "stories": [
+      "US-008",
+      "US-009",
+      "US-035"
+    ],
+    "story_source": "07:L1014",
+    "group_tests": [
+      "QA-T11",
+      "QA-T17"
+    ],
+    "test_source": "10:L1372"
+  }
+]

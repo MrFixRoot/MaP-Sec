@@ -1,0 +1,621 @@
+﻿id,kind,incoming,outgoing,in_degree,out_degree,source
+RF-01,requirement,,DB-T01; DB-T03; QA-T07; UC-003; UC-004; UC-005; US-003; US-004; US-005,0,9,06:L1121; 08:§21
+RF-02,requirement,,QA-T07; SEC-T01; SEC-T02; SEC-T03; SEC-T04; SEC-T05; SEC-T06; UC-001; UC-002; UC-003; UC-006; UC-007; US-001; US-002; US-003; US-006; US-007; US-041,0,18,06:L1122; 08:§21
+RF-03,requirement,,DB-T07; DB-T08; QA-T08; QA-T09; QA-T10; UC-010; UC-011; UC-012; UC-013; UC-024; UC-025; UC-026; UC-027; UC-028; US-010; US-011; US-012; US-013; US-024; US-025; US-026; US-027; US-028; US-042,0,24,06:L1123; 08:§21
+RF-04,requirement,,DB-T06; DB-T18; SEC-T23; UC-008; UC-009; UC-010; UC-012; US-008; US-009; US-010; US-012,0,11,06:L1124; 08:§21
+RF-05,requirement,,MM-T01; MM-T02; MM-T03; MM-T04; MM-T05; MM-T06; QA-T01; QA-T09; UC-012; UC-013; UC-014; UC-015; UC-024; US-012; US-013; US-014; US-015; US-024; US-042,0,19,06:L1125; 08:§21
+RF-06,requirement,,BR-EV-001; BR-EV-002; BR-EV-003; BR-EV-004; BR-EV-005; BR-EV-006; BR-EV-007; BR-EV-008; BR-EV-009; BR-EV-010; BR-EV-011; BR-EV-012; BR-EV-013; BR-EV-014; BR-EV-015; SEC-T11; SEC-T12; SEC-T13; UC-016; UC-017; UC-018; UC-026; UC-036; UCS-T08; UCS-T09; UCS-T10; US-016; US-017; US-018; US-026; US-036; US-044,0,32,06:L1126; 08:§21
+RF-07,requirement,,API-T11; MM-T01; MM-T02; MM-T03; MM-T04; MM-T05; MM-T06; MM-T11; MM-T12; MM-T13; UC-015; UC-018; UC-020; UC-026; US-015; US-018; US-020; US-026,0,18,06:L1127; 08:§21
+RF-08,requirement,,MM-T07; MM-T08; MM-T09; MM-T10; QA-T05; UC-019; UC-021; UC-026; US-019; US-021; US-026,0,11,06:L1128; 08:§21
+RF-09,requirement,,UC-037; UC-038; US-037; US-038,0,4,06:L1129; 08:§21
+RF-10,requirement,,BR-REC-001; BR-REC-002; BR-REC-003; BR-REC-004; BR-REC-005; BR-REC-006; BR-REC-007; BR-REC-008; BR-REC-009; BR-REC-010; BR-REC-011; BR-REC-012; BR-REC-013; BR-REC-014; BR-REC-015; BR-REC-016; BR-REC-017; BR-REC-018; QA-T10; UC-021; UC-022; UC-023; US-021; US-022; US-023,0,25,06:L1130; 08:§21
+RF-11,requirement,,QA-T10; QA-T13; UC-029; US-029,0,4,06:L1131; 08:§21
+RF-12,requirement,,QA-T10; QA-T16; UC-030; UCS-T16; US-030,0,5,06:L1132; 08:§21
+RF-13,requirement,,UC-039; UC-040; US-039; US-040,0,4,06:L1133; 08:§21
+RF-14,requirement,,API-T14; API-T15; QA-T11; QA-T14; UC-031; UC-032; US-031; US-032; US-043,0,9,06:L1134; 08:§21
+RF-15,requirement,,MM-T12; UC-027; UC-028; UC-033; UCS-T15; UCS-T19; US-027; US-028; US-033,0,9,06:L1135; 08:§21
+RF-16,requirement,,DB-T15; EN-002; QA-T11; SEC-T17; UC-034; US-026; US-034,0,7,06:L1136; 08:§21
+RF-17,requirement,,QA-T11; QA-T17; UC-008; UC-009; UC-035; US-008; US-009; US-035,0,8,06:L1137; 08:§21
+UC-001,use_case,RF-02,US-001,1,1,06:L174
+UC-002,use_case,RF-02,US-002; US-041,1,2,06:L175
+UC-003,use_case,RF-01; RF-02,US-003,2,1,06:L176
+UC-004,use_case,RF-01,US-004,1,1,06:L177
+UC-005,use_case,RF-01,US-005,1,1,06:L178
+UC-006,use_case,RF-02,US-006,1,1,06:L179
+UC-007,use_case,RF-02,US-007,1,1,06:L180
+UC-008,use_case,RF-04; RF-17,US-008,2,1,06:L186
+UC-009,use_case,RF-04; RF-17,US-009,2,1,06:L187
+UC-010,use_case,RF-03; RF-04,US-010,2,1,06:L193
+UC-011,use_case,RF-03,US-011,1,1,06:L194
+UC-012,use_case,RF-03; RF-04; RF-05,US-012,3,1,06:L195
+UC-013,use_case,RF-03; RF-05,US-013; US-042,2,2,06:L196
+UC-014,use_case,RF-05,US-014,1,1,06:L197
+UC-015,use_case,RF-05; RF-07,US-015,2,1,06:L198
+UC-016,use_case,RF-06,US-016,1,1,06:L204
+UC-017,use_case,RF-06,US-017,1,1,06:L205
+UC-018,use_case,RF-06; RF-07,US-018,2,1,06:L206
+UC-019,use_case,RF-08,US-019,1,1,06:L212
+UC-020,use_case,RF-07,US-020,1,1,06:L213
+UC-021,use_case,RF-08; RF-10,US-021,2,1,06:L214
+UC-022,use_case,RF-10,US-022,1,1,06:L215
+UC-023,use_case,RF-10,US-023,1,1,06:L216
+UC-024,use_case,RF-03; RF-05,US-024,2,1,06:L222
+UC-025,use_case,RF-03,US-025,1,1,06:L223
+UC-026,use_case,RF-03; RF-06; RF-07; RF-08,US-026,4,1,06:L224
+UC-027,use_case,RF-03; RF-15,US-027,2,1,06:L225
+UC-028,use_case,RF-03; RF-15,US-028,2,1,06:L226
+UC-029,use_case,RF-11,US-029,1,1,06:L232
+UC-030,use_case,RF-12,US-030,1,1,06:L233
+UC-031,use_case,RF-14,US-031; US-043,1,2,06:L234
+UC-032,use_case,RF-14,US-032,1,1,06:L235
+UC-033,use_case,RF-15,US-033,1,1,06:L236
+UC-034,use_case,RF-16,US-034,1,1,06:L242
+UC-035,use_case,RF-17,US-035,1,1,06:L243
+UC-036,use_case,RF-06,US-036; US-044,1,2,06:L244
+UC-037,use_case,RF-09,US-037,1,1,06:L250
+UC-038,use_case,RF-09,US-038,1,1,06:L251
+UC-039,use_case,RF-13,US-039,1,1,06:L252
+UC-040,use_case,RF-13,US-040,1,1,06:L253
+US-001,story,RF-02; UC-001,API-OP-001; API-OP-002; API-OP-003; API-T01; AUTH-01; AUTH-02; SEC-T01; UCS-T01; UX-AC01; iam.sessions; iam.users,2,11,07:L185
+US-002,story,RF-02; UC-002,API-OP-004; AUTH-03; SEC-T02; UX-AC03; iam.sessions,2,5,07:L186
+US-003,story,RF-01; RF-02; UC-003,API-OP-003; API-OP-008; API-OP-012; API-T03; AUTH-02; DB-T01; UCS-T02; UX-AC02; iam.membership_roles; iam.memberships; iam.sessions; organization.organizations,3,12,07:L187
+US-004,story,RF-01; UC-004,ADM-01; API-OP-008; API-OP-009; API-OP-010; API-OP-011; DB-T01; DB-T03; ORG-01; QA-T07; organization.organizations,2,10,07:L197
+US-005,story,RF-01; UC-005,API-OP-013; API-OP-014; API-OP-015; DB-T03; ORG-02; QA-T07; organization.departments,2,7,07:L198
+US-006,story,RF-02; UC-006,ADM-02; API-OP-016; API-OP-017; API-OP-018; API-OP-021; API-OP-022; API-OP-023; API-T20; ORG-03; QA-T07; SEC-T05; iam.memberships; iam.users,2,13,07:L188
+US-007,story,RF-02; UC-007,ADM-02; API-OP-019; API-OP-020; API-OP-024; ORG-03; SEC-T05; UCS-T03; UX-AC37; iam.membership_roles; iam.permissions; iam.platform_roles; iam.role_permissions; iam.roles,2,13,07:L189
+US-008,story,RF-04; RF-17; UC-008,ADM-03; API-OP-025; API-OP-026; API-OP-027; API-OP-028; API-OP-029; API-OP-030; API-OP-031; API-OP-032; API-T21; DB-T06; DB-T18; RES-AC26; RES-TASK-02; SEC-T23; UCS-T04; UX-AC29; catalog.categories; catalog.framework_versions; catalog.frameworks; catalog.functions; catalog.instrument_versions; catalog.methodology_versions; catalog.question_prompts; catalog.questions; catalog.recommendation_rules; catalog.rubric_criteria; catalog.subcategories,3,28,07:L205
+US-009,story,RF-04; RF-17; UC-009,API-OP-025; API-OP-026; API-OP-027; API-OP-028; API-OP-029; API-OP-043; API-OP-044; ASM-06; CAT-01; DB-T18; QA-T08; catalog.categories; catalog.framework_versions; catalog.frameworks; catalog.functions; catalog.instrument_versions; catalog.question_prompts; catalog.questions; catalog.rubric_criteria; catalog.subcategories,3,20,07:L206
+US-010,story,RF-03; RF-04; UC-010,API-OP-013; API-OP-028; API-OP-033; API-OP-034; API-OP-035; API-OP-036; API-OP-037; API-OP-038; ASM-01; ASM-02; ASM-03; ASM-04; QA-T08; UX-AC04; assessment.assessment_revisions; assessment.assessment_units; assessment.assessments; assessment.revision_departments,3,18,07:L213
+US-011,story,RF-03; UC-011,API-OP-021; API-OP-039; API-OP-040; API-OP-041; ASM-05; QA-T08; SEC-T05; assessment.assessment_assignments,2,8,07:L214
+US-012,story,RF-03; RF-04; RF-05; UC-012,API-OP-037; API-OP-042; API-OP-043; ASM-04; ASM-06; QA-T08; QA-T09; UX-AC05; assessment.assessment_revisions; assessment.assessment_units,4,10,07:L215
+US-013,story,RF-03; RF-05; UC-013,API-OP-044; API-OP-045; API-OP-046; API-OP-047; API-T04; API-T05; ASM-06; ASM-07; DB-T04; DB-T05; QA-T01; SES-AC01; SES-AC02; SES-AC03; SES-TASK-02; SES-TASK-03; SES-TASK-10; UCS-T05; UCS-T06; UX-AC06; UX-AC07; UX-AC08; UX-AC09; UX-AC36; assessment.criterion_checks; assessment.response_history; assessment.responses,3,27,07:L216
+US-014,story,RF-05; UC-014,API-OP-044; API-OP-050; API-OP-052; API-T06; ASM-08; SES-AC04; UCS-T07; UX-AC10; assessment.assessment_units; assessment.response_history; assessment.responses,2,11,07:L217
+US-015,story,RF-05; RF-07; UC-015,API-OP-044; API-OP-051; API-T06; ASM-08; SES-AC05; UCS-T07; assessment.assessment_units; assessment.response_history; assessment.responses,3,9,07:L218
+US-016,story,RF-06; UC-016,API-OP-056; API-OP-057; API-OP-058; API-OP-059; API-T09; EMM-T07; EMM-T13; EVD-01; EVD-02; SEC-T11; UX-AC12; UX-AC13; evidence.evidence_files; evidence.evidence_items; evidence.evidence_links; system.jobs,2,16,07:L227
+US-017,story,RF-06; UC-017,API-OP-059; API-OP-061; API-OP-062; EMM-T01; EMM-T18; EVD-03; UCS-T08; UX-AC14; evidence.evidence_links; evidence.evidence_reviews,2,10,07:L228
+US-018,story,RF-06; RF-07; UC-018,API-OP-056; API-OP-063; API-OP-064; API-T10; DB-T09; EMM-T02; EMM-T03; EMM-T04; EMM-T06; EMM-T08; EMM-T09; EMM-T10; EMM-T19; EMM-T20; EVD-04; SES-AC08; SES-TASK-11; UCS-T09; UCS-T10; UX-AC15; assessment.criterion_checks; evidence.unit_reviews,3,22,07:L229
+US-019,story,RF-08; UC-019,API-OP-043; API-OP-053; API-OP-054; API-OP-055; ASM-09; QA-T05; SES-AC09; UX-AC11; assessment.targets,2,9,07:L219
+US-020,story,RF-07; UC-020,ANA-02; API-OP-067; API-T11; DB-T10; MM-T01; MM-T02; MM-T03; MM-T04; MM-T05; MM-T06; MM-T11; MM-T13; QA-T02; QA-T03; QA-T04; SES-AC06; SES-AC07; SES-AC11; SES-AC12; SES-AC13; SES-AC20; SES-TASK-01; SES-TASK-04; SES-TASK-05; SES-TASK-06; SES-TASK-08; SES-TASK-09; SES-TASK-14; SES-TASK-15; UCS-T11; UX-AC16; UX-AC17; analysis.aggregate_results; analysis.result_snapshots; analysis.unit_results,2,35,07:L238
+US-021,story,RF-08; RF-10; UC-021,ANA-03; API-OP-068; API-OP-069; MM-T07; MM-T08; MM-T09; MM-T10; QA-T05; RES-AC09; RES-AC16; RES-TASK-06; SES-AC10; SES-TASK-07; UCS-T12; UCS-T21; UX-AC19; analysis.unit_results; assessment.targets,3,18,07:L239
+US-022,story,RF-10; UC-022,API-OP-073; API-OP-074; REC-01; RES-AC01; RES-AC02; RES-AC03; RES-AC04; RES-AC05; RES-AC06; RES-AC07; RES-AC08; RES-AC09; RES-AC10; RES-AC11; RES-AC12; RES-AC13; RES-AC14; RES-AC15; RES-AC18; RES-AC19; RES-AC20; RES-AC21; RES-AC22; RES-AC23; RES-AC29; RES-TASK-01; RES-TASK-03; RES-TASK-04; RES-TASK-05; RES-TASK-07; RES-TASK-08; RES-TASK-11; RES-TASK-12; RES-TASK-13; RES-TASK-17; RES-TASK-18; UX-AC21; UX-AC38; analysis.recommendation_revisions; analysis.recommendations; catalog.recommendation_rules,2,41,07:L246
+US-023,story,RF-10; UC-023,API-OP-073; API-OP-075; API-OP-076; API-OP-077; REC-02; REC-03; RES-AC14; RES-AC16; RES-AC17; RES-AC19; RES-AC20; RES-AC27; RES-TASK-09; RES-TASK-10; RES-TASK-15; UX-AC22; UX-AC23; analysis.recommendation_revisions; analysis.recommendations,2,19,07:L247
+US-024,story,RF-03; RF-05; UC-024,API-OP-078; LIF-01; QA-T10; assessment.assessment_revisions,3,4,07:L254
+US-025,story,RF-03; UC-025,API-OP-079; LIF-01; QA-T10; assessment.assessment_revisions,2,4,07:L255
+US-026,story,RF-03; RF-06; RF-07; RF-08; RF-16; UC-026,API-OP-080; API-OP-081; API-T12; DB-T07; DB-T16; EMM-T14; LIF-01; RES-AC24; RES-TASK-14; SES-AC15; SES-AC17; SES-AC19; SES-TASK-12; SES-TASK-13; SES-TASK-17; UCS-T13; UCS-T14; UX-AC24; UX-AC25; analysis.aggregate_results; analysis.result_snapshots; analysis.unit_results; assessment.assessment_revisions,6,23,07:L256
+US-027,story,RF-03; RF-15; UC-027,API-OP-082; DB-T08; LIF-02; QA-T10; assessment.assessment_revisions,3,5,07:L257
+US-028,story,RF-03; RF-15; UC-028,API-OP-036; API-OP-037; API-OP-083; API-T13; ASM-03; EMM-T15; LIF-02; MM-T12; RES-AC25; SES-AC14; UCS-T15; UX-AC26; analysis.result_snapshots; assessment.assessment_revisions; assessment.assessment_units; assessment.response_history,3,16,07:L258
+US-029,story,RF-11; UC-029,ANA-01; API-OP-070; QA-T10; QA-T13; SES-TASK-18; UX-AC16; UX-AC17; UX-AC40; analysis.aggregate_results; analysis.result_snapshots; analysis.unit_results,2,11,07:L265
+US-030,story,RF-12; UC-030,ANA-02; API-OP-071; API-T17; QA-T16; UCS-T16; UX-AC18; UX-AC33; analysis.aggregate_results; analysis.unit_results,2,9,07:L266
+US-031,story,RF-14; UC-031,API-OP-084; API-T14; DB-T19; QA-T14; REP-01; RES-AC28; RES-TASK-16; UCS-T17; reporting.reports; system.jobs,2,10,07:L274
+US-032,story,RF-14; UC-032,API-OP-085; API-OP-086; API-OP-087; API-OP-088; API-OP-095; API-T15; DB-T17; REP-01; UCS-T18; UX-AC27; UX-AC28; reporting.reports; system.jobs,2,13,07:L275
+US-033,story,RF-15; UC-033,ANA-04; API-OP-072; QA-T06; SES-AC18; SES-TASK-16; UCS-T19; UX-AC20; analysis.aggregate_results; analysis.result_snapshots; analysis.unit_results,2,10,07:L267
+US-034,story,RF-16; UC-034,ADM-05; API-OP-093; API-OP-094; AUD-01; DB-T15; QA-T11; SEC-T17; audit.events; audit.platform_events,2,9,07:L283
+US-035,story,RF-17; UC-035,ADM-04; API-OP-006; API-OP-007; API-OP-089; API-OP-090; API-OP-091; API-OP-092; AUTH-03; ORG-01; QA-T17; UX-AC34; iam.users; system.instance_settings; system.organization_settings,2,14,07:L284
+US-036,story,RF-06; UC-036,API-OP-056; API-OP-059; API-OP-060; EMM-T05; EMM-T11; EVD-02; EVD-03; SEC-T12; UX-AC28; evidence.evidence_files; evidence.evidence_items; evidence.evidence_links,2,12,07:L230
+US-037,story,RF-09; UC-037,,2,0,07:L293
+US-038,story,RF-09; UC-038,,2,0,07:L294
+US-039,story,RF-13; UC-039,,2,0,07:L295
+US-040,story,RF-13; UC-040,UCS-T22,2,1,07:L296
+US-041,story,RF-02; UC-002,API-OP-005; AUTH-01; SEC-T01; iam.users,2,4,07:L190
+US-042,story,RF-03; RF-05; UC-013,API-OP-048; API-OP-049; ASM-07; QA-T09; UCS-T05; assessment.response_history,3,6,07:L220
+US-043,story,RF-14; UC-031,API-OP-084; API-OP-085; API-OP-087; API-T23; QA-T11; REP-01; SEC-T16; reporting.reports; system.jobs,2,9,07:L276
+US-044,story,RF-06; UC-036,API-OP-065; API-OP-066; API-T18; DB-T20; EMM-T12; EMM-T16; EVD-02; EVD-05; SEC-T13; UCS-T20; UX-AC39; evidence.evidence_files; evidence.evidence_items; evidence.evidence_links; system.jobs,2,15,07:L231
+API-OP-001,api,AUTH-01; US-001,,2,0,08:L229
+API-OP-002,api,AUTH-01; US-001,,2,0,08:L230
+API-OP-003,api,AUTH-02; US-001; US-003,,3,0,08:L231
+API-OP-004,api,AUTH-03; US-002,,2,0,08:L232
+API-OP-005,api,AUTH-01; US-041,,2,0,08:L233
+API-OP-006,api,AUTH-03; US-035,,2,0,08:L234
+API-OP-007,api,AUTH-03; US-035,,2,0,08:L235
+API-OP-008,api,ADM-01; AUTH-02; US-003; US-004,,4,0,08:L347
+API-OP-009,api,ADM-01; US-004,,2,0,08:L348
+API-OP-010,api,ORG-01; US-004,,2,0,08:L349
+API-OP-011,api,ORG-01; US-004,,2,0,08:L350
+API-OP-012,api,AUTH-02; US-003,,2,0,08:L351
+API-OP-013,api,ASM-02; ORG-02; US-005; US-010,,4,0,08:L352
+API-OP-014,api,ORG-02; US-005,,2,0,08:L353
+API-OP-015,api,ORG-02; US-005,,2,0,08:L354
+API-OP-016,api,ADM-02; US-006,,2,0,08:L360
+API-OP-017,api,ADM-02; US-006,,2,0,08:L361
+API-OP-018,api,ADM-02; US-006,,2,0,08:L362
+API-OP-019,api,ADM-02; US-007,,2,0,08:L363
+API-OP-020,api,ADM-02; ORG-03; US-007,,3,0,08:L364
+API-OP-021,api,ASM-02; ASM-05; ORG-03; US-006; US-011,,5,0,08:L365
+API-OP-022,api,ORG-03; US-006,,2,0,08:L366
+API-OP-023,api,ORG-03; US-006,,2,0,08:L367
+API-OP-024,api,ORG-03; US-007,,2,0,08:L368
+API-OP-025,api,ADM-03; CAT-01; US-008; US-009,,4,0,08:L374
+API-OP-026,api,ADM-03; CAT-01; US-008; US-009,,4,0,08:L375
+API-OP-027,api,ADM-03; CAT-01; US-008; US-009,,4,0,08:L376
+API-OP-028,api,ADM-03; ASM-02; CAT-01; US-008; US-009; US-010,,6,0,08:L377
+API-OP-029,api,ADM-03; CAT-01; US-008; US-009,,4,0,08:L378
+API-OP-030,api,ADM-03; US-008,,2,0,08:L379
+API-OP-031,api,ADM-03; US-008,,2,0,08:L380
+API-OP-032,api,ADM-03; US-008,,2,0,08:L381
+API-OP-033,api,ANA-04; ASM-01; US-010,,3,0,08:L389
+API-OP-034,api,ASM-02; US-010,,2,0,08:L390
+API-OP-035,api,ASM-03; US-010,,2,0,08:L391
+API-OP-036,api,ASM-03; LIF-02; US-010; US-028,,4,0,08:L392
+API-OP-037,api,ANA-01; ASM-04; LIF-02; US-010; US-012; US-028,,6,0,08:L393
+API-OP-038,api,ASM-04; US-010,,2,0,08:L394
+API-OP-039,api,ASM-05; US-011,,2,0,08:L395
+API-OP-040,api,ASM-05; US-011,,2,0,08:L396
+API-OP-041,api,ASM-05; US-011,,2,0,08:L397
+API-OP-042,api,ASM-04; US-012,,2,0,08:L398
+API-OP-043,api,ASM-06; ASM-09; EVD-01; REC-03; US-009; US-012; US-019,,7,0,08:L399
+API-OP-044,api,ASM-07; ASM-08; US-009; US-013; US-014; US-015,,6,0,08:L400
+API-OP-045,api,ASM-07; US-013,,2,0,08:L406
+API-OP-046,api,ASM-07; US-013,,2,0,08:L407
+API-OP-047,api,ASM-07; US-013,,2,0,08:L408
+API-OP-048,api,ASM-07; US-042,,2,0,08:L409
+API-OP-049,api,ASM-07; US-042,,2,0,08:L410
+API-OP-050,api,ASM-08; US-014,,2,0,08:L411
+API-OP-051,api,ASM-08; US-015,,2,0,08:L412
+API-OP-052,api,ASM-08; US-014,,2,0,08:L413
+API-OP-053,api,ASM-09; US-019,,2,0,08:L414
+API-OP-054,api,ASM-09; US-019,,2,0,08:L415
+API-OP-055,api,ASM-09; US-019,,2,0,08:L416
+API-OP-056,api,EVD-01; EVD-02; EVD-04; US-016; US-018; US-036,,6,0,08:L422
+API-OP-057,api,EVD-02; US-016,,2,0,08:L423
+API-OP-058,api,EVD-02; US-016,,2,0,08:L424
+API-OP-059,api,EVD-02; EVD-03; EVD-05; US-016; US-017; US-036,,6,0,08:L425
+API-OP-060,api,EVD-02; EVD-03; US-036,,3,0,08:L426
+API-OP-061,api,EVD-03; US-017,,2,0,08:L427
+API-OP-062,api,EVD-03; US-017,,2,0,08:L428
+API-OP-063,api,EVD-04; US-018,,2,0,08:L429
+API-OP-064,api,EVD-04; US-018,,2,0,08:L430
+API-OP-065,api,EVD-02; US-044,,2,0,08:L431
+API-OP-066,api,EVD-05; US-044,,2,0,08:L432
+API-OP-067,api,ANA-02; US-020,,2,0,08:L438
+API-OP-068,api,ANA-03; REC-03; US-021,,3,0,08:L439
+API-OP-069,api,ANA-03; US-021,,2,0,08:L440
+API-OP-070,api,ANA-01; US-029,,2,0,08:L441
+API-OP-071,api,ANA-02; US-030,,2,0,08:L442
+API-OP-072,api,ANA-04; US-033,,2,0,08:L443
+API-OP-073,api,REC-01; REC-02; US-022; US-023,,4,0,08:L449
+API-OP-074,api,REC-01; US-022,,2,0,08:L450
+API-OP-075,api,REC-03; US-023,,2,0,08:L451
+API-OP-076,api,REC-02; US-023,,2,0,08:L452
+API-OP-077,api,REC-02; US-023,,2,0,08:L453
+API-OP-078,api,LIF-01; US-024,,2,0,08:L459
+API-OP-079,api,LIF-01; US-025,,2,0,08:L460
+API-OP-080,api,LIF-01; US-026,,2,0,08:L461
+API-OP-081,api,LIF-01; US-026,,2,0,08:L462
+API-OP-082,api,LIF-02; US-027,,2,0,08:L463
+API-OP-083,api,LIF-02; US-028,,2,0,08:L464
+API-OP-084,api,REP-01; US-031; US-043,,3,0,08:L470
+API-OP-085,api,REP-01; US-032; US-043,,3,0,08:L471
+API-OP-086,api,REP-01; US-032,,2,0,08:L472
+API-OP-087,api,REP-01; US-032; US-043,,3,0,08:L473
+API-OP-088,api,REP-01; US-032,,2,0,08:L474
+API-OP-089,api,ADM-04; US-035,,2,0,08:L480
+API-OP-090,api,ADM-04; US-035,,2,0,08:L481
+API-OP-091,api,ORG-01; US-035,,2,0,08:L482
+API-OP-092,api,ORG-01; US-035,,2,0,08:L483
+API-OP-093,api,AUD-01; US-034,,2,0,08:L484
+API-OP-094,api,ADM-05; US-034,,2,0,08:L485
+API-OP-095,api,REP-01; US-032,,2,0,08:L486
+API-OP-096,api,EN-007,,1,0,08:L487
+API-OP-097,api,EN-007,,1,0,08:L488
+AUTH-01,screen,US-001; US-041,API-OP-001; API-OP-002; API-OP-005,2,3,13:L391
+AUTH-02,screen,US-001; US-003,API-OP-003; API-OP-008; API-OP-012,2,3,13:L391
+AUTH-03,screen,US-002; US-035,API-OP-004; API-OP-006; API-OP-007,2,3,13:L391
+ORG-01,screen,US-004; US-035,API-OP-010; API-OP-011; API-OP-091; API-OP-092,2,4,13:L391
+ORG-02,screen,US-005,API-OP-013; API-OP-014; API-OP-015,1,3,13:L391
+ORG-03,screen,US-006; US-007,API-OP-020; API-OP-021; API-OP-022; API-OP-023; API-OP-024,2,5,13:L391
+CAT-01,screen,US-009,API-OP-025; API-OP-026; API-OP-027; API-OP-028; API-OP-029,1,5,13:L391
+ASM-01,screen,US-010,API-OP-033,1,1,13:L391
+ASM-02,screen,US-010,API-OP-013; API-OP-021; API-OP-028; API-OP-034,1,4,13:L391
+ASM-03,screen,US-010; US-028,API-OP-035; API-OP-036,2,2,13:L391
+ASM-04,screen,US-010; US-012,API-OP-037; API-OP-038; API-OP-042,2,3,13:L391
+ASM-05,screen,US-011,API-OP-021; API-OP-039; API-OP-040; API-OP-041,1,4,13:L391
+ASM-06,screen,US-009; US-012; US-013,API-OP-043,3,1,13:L391
+ASM-07,screen,US-013; US-042,API-OP-044; API-OP-045; API-OP-046; API-OP-047; API-OP-048; API-OP-049,2,6,13:L391
+ASM-08,screen,US-014; US-015,API-OP-044; API-OP-050; API-OP-051; API-OP-052,2,4,13:L391
+ASM-09,screen,US-019,API-OP-043; API-OP-053; API-OP-054; API-OP-055,1,4,13:L391
+EVD-01,screen,US-016,API-OP-043; API-OP-056,1,2,13:L391
+EVD-02,screen,US-016; US-036; US-044,API-OP-056; API-OP-057; API-OP-058; API-OP-059; API-OP-060; API-OP-065,3,6,13:L391
+EVD-03,screen,US-017; US-036,API-OP-059; API-OP-060; API-OP-061; API-OP-062,2,4,13:L391
+EVD-04,screen,US-018,API-OP-056; API-OP-063; API-OP-064,1,3,13:L391
+EVD-05,screen,US-044,API-OP-059; API-OP-066,1,2,13:L391
+ANA-01,screen,US-029,API-OP-037; API-OP-070,1,2,13:L391
+ANA-02,screen,US-020; US-030,API-OP-067; API-OP-071,2,2,13:L391
+ANA-03,screen,US-021,API-OP-068; API-OP-069,1,2,13:L391
+ANA-04,screen,US-033,API-OP-033; API-OP-072,1,2,13:L391
+REC-01,screen,US-022,API-OP-073; API-OP-074,1,2,13:L391
+REC-02,screen,US-023,API-OP-073; API-OP-076; API-OP-077,1,3,13:L391
+REC-03,screen,US-023,API-OP-043; API-OP-068; API-OP-075,1,3,13:L391
+LIF-01,screen,US-024; US-025; US-026,API-OP-078; API-OP-079; API-OP-080; API-OP-081,3,4,13:L391
+LIF-02,screen,US-027; US-028,API-OP-036; API-OP-037; API-OP-082; API-OP-083,2,4,13:L391
+REP-01,screen,US-031; US-032; US-043,API-OP-084; API-OP-085; API-OP-086; API-OP-087; API-OP-088; API-OP-095,3,6,13:L391
+AUD-01,screen,US-034,API-OP-093,1,1,13:L391
+ADM-01,screen,US-004,API-OP-008; API-OP-009,1,2,13:L391
+ADM-02,screen,US-006; US-007,API-OP-016; API-OP-017; API-OP-018; API-OP-019; API-OP-020,2,5,13:L391
+ADM-03,screen,EN-004; US-008,API-OP-025; API-OP-026; API-OP-027; API-OP-028; API-OP-029; API-OP-030; API-OP-031; API-OP-032,2,8,13:L391
+ADM-04,screen,US-035,API-OP-089; API-OP-090,1,2,13:L391
+ADM-05,screen,US-034,API-OP-094,1,1,13:L391
+SYS-01,screen,EN-001; EN-002; EN-007; EN-008; EN-009,,5,0,13:L391
+organization.organizations,table,US-003; US-004,,2,0,05:L225
+organization.departments,table,US-005,,1,0,05:L226
+iam.users,table,US-001; US-006; US-035; US-041,,4,0,05:L232
+iam.roles,table,US-007,,1,0,05:L233
+iam.permissions,table,EN-002; US-007,,2,0,05:L234
+iam.memberships,table,US-003; US-006,,2,0,05:L235
+iam.membership_roles,table,US-003; US-007,,2,0,05:L236
+iam.role_permissions,table,EN-002; US-007,,2,0,05:L237
+iam.platform_roles,table,US-007,,1,0,05:L238
+iam.sessions,table,US-001; US-002; US-003,,3,0,05:L239
+catalog.frameworks,table,US-008; US-009,,2,0,05:L245
+catalog.framework_versions,table,US-008; US-009,,2,0,05:L246
+catalog.functions,table,US-008; US-009,,2,0,05:L247
+catalog.categories,table,US-008; US-009,,2,0,05:L248
+catalog.subcategories,table,US-008; US-009,,2,0,05:L249
+catalog.methodology_versions,table,US-008,,1,0,05:L250
+catalog.instrument_versions,table,EN-004; EN-010; US-008; US-009,,4,0,05:L251
+catalog.questions,table,US-008; US-009,,2,0,05:L252
+catalog.question_prompts,table,US-008; US-009,,2,0,05:L253
+catalog.rubric_criteria,table,EN-004; US-008; US-009,,3,0,05:L254
+catalog.recommendation_rules,table,EN-004; US-008; US-022,,3,0,05:L255
+assessment.assessments,table,US-010,,1,0,05:L261
+assessment.assessment_revisions,table,US-010; US-012; US-024; US-025; US-026; US-027; US-028,,7,0,05:L262
+assessment.revision_departments,table,US-010,,1,0,05:L263
+assessment.assessment_assignments,table,US-011,,1,0,05:L264
+assessment.assessment_units,table,US-010; US-012; US-014; US-015; US-028,,5,0,05:L265
+assessment.responses,table,US-013; US-014; US-015,,3,0,05:L266
+assessment.targets,table,US-019; US-021,,2,0,05:L267
+assessment.criterion_checks,table,US-013; US-018,,2,0,05:L268
+assessment.response_history,table,US-013; US-014; US-015; US-028; US-042,,5,0,05:L269
+evidence.evidence_items,table,US-016; US-036; US-044,,3,0,05:L275
+evidence.evidence_files,table,EN-005; US-016; US-036; US-044,,4,0,05:L276
+evidence.evidence_links,table,US-016; US-017; US-036; US-044,,4,0,05:L277
+evidence.evidence_reviews,table,US-017,,1,0,05:L278
+evidence.unit_reviews,table,US-018,,1,0,05:L279
+analysis.result_snapshots,table,EN-006; US-020; US-026; US-028; US-029; US-033,,6,0,05:L285
+analysis.aggregate_results,table,EN-006; US-020; US-026; US-029; US-030; US-033,,6,0,05:L286
+analysis.unit_results,table,EN-006; US-020; US-021; US-026; US-029; US-030; US-033,,7,0,05:L287
+analysis.recommendations,table,US-022; US-023,,2,0,05:L288
+analysis.recommendation_revisions,table,US-022; US-023,,2,0,05:L289
+reporting.reports,table,EN-005; US-031; US-032; US-043,,4,0,05:L295
+audit.events,table,EN-002; EN-007; US-034,,3,0,05:L296
+audit.platform_events,table,EN-002; US-034,,2,0,05:L297
+system.jobs,table,EN-001; EN-005; EN-007; US-016; US-031; US-032; US-043; US-044,,8,0,05:L298
+system.instance_settings,table,US-035,,1,0,05:L299
+system.organization_settings,table,US-035,,1,0,05:L300
+system.idempotency_keys,table,EN-005,,1,0,05:L301
+MM-T01,test,EN-006; RF-05; RF-07; US-020,,4,0,10:L359
+MM-T02,test,EN-006; RF-05; RF-07; US-020,,4,0,10:L360
+MM-T03,test,EN-006; RF-05; RF-07; US-020,,4,0,10:L361
+MM-T04,test,EN-006; RF-05; RF-07; US-020,,4,0,10:L362
+MM-T05,test,EN-006; RF-05; RF-07; US-020,,4,0,10:L363
+MM-T06,test,EN-006; RF-05; RF-07; US-020,,4,0,10:L364
+MM-T07,test,EN-006; RF-08; US-021,,3,0,10:L365
+MM-T08,test,EN-006; RF-08; US-021,,3,0,10:L366
+MM-T09,test,EN-006; RF-08; US-021,,3,0,10:L367
+MM-T10,test,EN-006; RF-08; US-021,,3,0,10:L368
+MM-T11,test,EN-006; RF-07; US-020,,3,0,10:L369
+MM-T12,test,EN-006; RF-07; RF-15; US-028,,4,0,10:L370
+MM-T13,test,EN-006; RF-07; US-020,,3,0,10:L371
+DB-T01,test,EN-002; RF-01; SEC-06; US-003; US-004,,5,0,10:L559
+DB-T02,test,EN-002; SEC-06,,2,0,10:L560
+DB-T03,test,EN-002; RF-01; SEC-06; US-004; US-005,,5,0,10:L561
+DB-T04,test,US-013,,1,0,10:L562
+DB-T05,test,US-013,,1,0,10:L563
+DB-T06,test,EN-004; RF-04; SEC-25; US-008,,4,0,10:L564
+DB-T07,test,RF-03; SEC-16; US-026,,3,0,10:L565
+DB-T08,test,RF-03; SEC-16; US-027,,3,0,10:L566
+DB-T09,test,US-018,,1,0,10:L567
+DB-T10,test,US-020,,1,0,10:L568
+DB-T11,test,EN-002; SEC-06,,2,0,10:L569
+DB-T12,test,EN-005,,1,0,10:L570
+DB-T13,test,EN-005; SEC-13,,2,0,10:L571
+DB-T14,test,EN-001; EN-007; SEC-24,,3,0,10:L572
+DB-T15,test,RF-16; SEC-19; US-034,,3,0,10:L573
+DB-T16,test,BR-EV-011; US-026,,2,0,10:L574
+DB-T17,test,US-032,,1,0,10:L575
+DB-T18,test,EN-004; RF-04; SEC-25; US-008; US-009,,5,0,10:L576
+DB-T19,test,US-031,,1,0,10:L577
+DB-T20,test,BR-EV-012; SEC-15; US-044,,3,0,10:L578
+UCS-T01,test,SEC-02; US-001,,2,0,06:L1176
+UCS-T02,test,US-003,,1,0,06:L1177
+UCS-T03,test,SEC-07; US-007,,2,0,06:L1178
+UCS-T04,test,EN-004; US-008,,2,0,06:L1179
+UCS-T05,test,US-013; US-042,,2,0,06:L1180
+UCS-T06,test,US-013,,1,0,06:L1181
+UCS-T07,test,US-014; US-015,,2,0,06:L1182
+UCS-T08,test,RF-06; SEC-14; US-017,,3,0,06:L1183
+UCS-T09,test,RF-06; US-018,,2,0,06:L1184
+UCS-T10,test,RF-06; US-018,,2,0,06:L1185
+UCS-T11,test,US-020,,1,0,06:L1186
+UCS-T12,test,US-021,,1,0,06:L1187
+UCS-T13,test,BR-EV-011; US-026,,2,0,06:L1188
+UCS-T14,test,US-026,,1,0,06:L1189
+UCS-T15,test,RF-15; US-028,,2,0,06:L1190
+UCS-T16,test,RF-12; US-030,,2,0,06:L1191
+UCS-T17,test,US-031,,1,0,06:L1192
+UCS-T18,test,US-032,,1,0,06:L1193
+UCS-T19,test,RF-15; US-033,,2,0,06:L1194
+UCS-T20,test,US-044,,1,0,06:L1195
+UCS-T21,test,BR-REC-014; US-021,,2,0,06:L1196
+UCS-T22,test,US-040,,1,0,06:L1197
+QA-T01,test,EN-006; RF-05; US-013,,3,0,10:L722
+QA-T02,test,EN-006; US-020,,2,0,10:L723
+QA-T03,test,EN-006; US-020,,2,0,10:L724
+QA-T04,test,BR-EV-010; BR-EV-014; EN-006; US-020,,4,0,10:L725
+QA-T05,test,EN-006; RF-08; US-019; US-021,,4,0,10:L726
+QA-T06,test,EN-006; US-033,,2,0,10:L727
+QA-T07,test,RF-01; RF-02; US-004; US-005; US-006,,5,0,10:L728
+QA-T08,test,RF-03; US-009; US-010; US-011; US-012,,5,0,10:L729
+QA-T09,test,RF-03; RF-05; US-012; US-042,,4,0,10:L730
+QA-T10,test,RF-03; RF-10; RF-11; RF-12; US-024; US-025; US-027; US-029,,8,0,10:L731
+QA-T11,test,RF-14; RF-16; RF-17; US-034; US-043,,5,0,10:L732
+QA-T12,test,EN-001; EN-003,,2,0,10:L733
+QA-T13,test,EN-009; RF-11; SEC-20; US-029,,4,0,10:L734
+QA-T14,test,EN-009; RF-14; US-031,,3,0,10:L735
+QA-T15,test,EN-007; EN-009,,2,0,10:L736
+QA-T16,test,EN-009; RF-12; US-030,,3,0,10:L737
+QA-T17,test,EN-009; RF-17; US-035,,3,0,10:L738
+QA-T18,test,EN-010,,1,0,10:L739
+QA-T19,test,EN-010,,1,0,10:L740
+QA-T20,test,EN-010,,1,0,10:L741
+API-T01,test,SEC-01; US-001,,2,0,08:L1380 (posición 1)
+API-T02,test,EN-002; SEC-04,,2,0,08:L1380 (posición 2)
+API-T03,test,EN-002; SEC-05; US-003,,3,0,08:L1380 (posición 3)
+API-T04,test,SEC-05; US-013,,2,0,08:L1380 (posición 4)
+API-T05,test,SEC-08; US-013,,2,0,08:L1380 (posición 5)
+API-T06,test,US-014; US-015,,2,0,08:L1380 (posición 6)
+API-T07,test,SEC-17,,1,0,08:L1380 (posición 7)
+API-T08,test,EN-005; SEC-17,,2,0,08:L1380 (posición 8)
+API-T09,test,SEC-14; US-016,,2,0,08:L1380 (posición 9)
+API-T10,test,US-018,,1,0,08:L1380 (posición 10)
+API-T11,test,RF-07; US-020,,2,0,08:L1380 (posición 11)
+API-T12,test,SEC-16; US-026,,2,0,08:L1380 (posición 12)
+API-T13,test,US-028,,1,0,08:L1380 (posición 13)
+API-T14,test,RF-14; SEC-18; US-031,,3,0,08:L1380 (posición 14)
+API-T15,test,RF-14; SEC-18; US-032,,3,0,08:L1380 (posición 15)
+API-T16,test,EN-002,,1,0,08:L1380 (posición 16)
+API-T17,test,US-030,,1,0,08:L1380 (posición 17)
+API-T18,test,SEC-15; US-044,,2,0,08:L1380 (posición 18)
+API-T19,test,EN-002; SEC-08,,2,0,08:L1380 (posición 19)
+API-T20,test,EN-002; SEC-05; SEC-07; US-006,,4,0,08:L1380 (posición 20)
+API-T21,test,US-008,,1,0,08:L1380 (posición 21)
+API-T22,test,EN-008,,1,0,08:L1380 (posición 22)
+API-T23,test,SEC-18; US-043,,2,0,08:L1380 (posición 23)
+API-T24,test,EN-005; SEC-17,,2,0,08:L1380 (posición 24)
+SEC-T01,test,RF-02; SEC-01; SEC-02; US-001; US-041,,5,0,09:L1239 (posición 1)
+SEC-T02,test,RF-02; SEC-03; US-002,,3,0,09:L1239 (posición 2)
+SEC-T03,test,EN-002; RF-02; SEC-04,,3,0,09:L1239 (posición 3)
+SEC-T04,test,EN-002; RF-02; SEC-05,,3,0,09:L1239 (posición 4)
+SEC-T05,test,BR-EV-004; EN-002; RF-02; SEC-05; SEC-07; US-006; US-007; US-011,,8,0,09:L1239 (posición 5)
+SEC-T06,test,EN-002; RF-02; SEC-06,,3,0,09:L1239 (posición 6)
+SEC-T07,test,EN-008; SEC-08,,2,0,09:L1239 (posición 7)
+SEC-T08,test,EN-008; SEC-09,,2,0,09:L1239 (posición 8)
+SEC-T09,test,EN-008; SEC-10,,2,0,09:L1239 (posición 9)
+SEC-T10,test,EN-008; SEC-11; SEC-12,,3,0,09:L1239 (posición 10)
+SEC-T11,test,EN-005; RF-06; SEC-13; US-016,,4,0,09:L1239 (posición 11)
+SEC-T12,test,RF-06; SEC-14; US-036,,3,0,09:L1239 (posición 12)
+SEC-T13,test,RF-06; SEC-15; US-044,,3,0,09:L1239 (posición 13)
+SEC-T14,test,SEC-16,,1,0,09:L1239 (posición 14)
+SEC-T15,test,EN-005; SEC-17,,2,0,09:L1239 (posición 15)
+SEC-T16,test,EN-005; SEC-18; US-043,,3,0,09:L1239 (posición 16)
+SEC-T17,test,RF-16; SEC-19; US-034,,3,0,09:L1239 (posición 17)
+SEC-T18,test,SEC-20,,1,0,09:L1239 (posición 18)
+SEC-T19,test,EN-001; SEC-21,,2,0,09:L1239 (posición 19)
+SEC-T20,test,EN-003; SEC-22,,2,0,09:L1239 (posición 20)
+SEC-T21,test,EN-007; SEC-23,,2,0,09:L1239 (posición 21)
+SEC-T22,test,EN-007; SEC-11; SEC-24,,3,0,09:L1239 (posición 22)
+SEC-T23,test,EN-004; RF-04; SEC-25; US-008,,4,0,09:L1239 (posición 23)
+SEC-T24,test,EN-008; SEC-26,,2,0,09:L1239 (posición 24)
+EMM-T01,test,BR-EV-002; US-017,,2,0,03.3:L1326–1345
+EMM-T02,test,BR-EV-003; BR-EV-014; US-018,,3,0,03.3:L1326–1345
+EMM-T03,test,US-018,,1,0,03.3:L1326–1345
+EMM-T04,test,BR-EV-009; US-018,,2,0,03.3:L1326–1345
+EMM-T05,test,BR-EV-009; US-036,,2,0,03.3:L1326–1345
+EMM-T06,test,US-018,,1,0,03.3:L1326–1345
+EMM-T07,test,US-016,,1,0,03.3:L1326–1345
+EMM-T08,test,BR-EV-015; US-018,,2,0,03.3:L1326–1345
+EMM-T09,test,US-018,,1,0,03.3:L1326–1345
+EMM-T10,test,US-018,,1,0,03.3:L1326–1345
+EMM-T11,test,BR-EV-006; EN-002; US-036,,3,0,03.3:L1326–1345
+EMM-T12,test,BR-EV-009; US-044,,2,0,03.3:L1326–1345
+EMM-T13,test,SEC-13; US-016,,2,0,03.3:L1326–1345
+EMM-T14,test,US-026,,1,0,03.3:L1326–1345
+EMM-T15,test,BR-EV-013; US-028,,2,0,03.3:L1326–1345
+EMM-T16,test,BR-EV-012; US-044,,2,0,03.3:L1326–1345
+EMM-T17,test,BR-EV-007; EN-007,,2,0,03.3:L1326–1345
+EMM-T18,test,BR-EV-008; US-017,,2,0,03.3:L1326–1345
+EMM-T19,test,US-018,,1,0,03.3:L1326–1345
+EMM-T20,test,BR-EV-005; US-018,,2,0,03.3:L1326–1345
+SES-AC01,test,US-013,,1,0,03.4:L1419–1438
+SES-AC02,test,US-013,,1,0,03.4:L1419–1438
+SES-AC03,test,BR-EV-015; US-013,,2,0,03.4:L1419–1438
+SES-AC04,test,US-014,,1,0,03.4:L1419–1438
+SES-AC05,test,US-015,,1,0,03.4:L1419–1438
+SES-AC06,test,US-020,,1,0,03.4:L1419–1438
+SES-AC07,test,US-020,,1,0,03.4:L1419–1438
+SES-AC08,test,BR-EV-001; BR-EV-010; US-018,,3,0,03.4:L1419–1438
+SES-AC09,test,US-019,,1,0,03.4:L1419–1438
+SES-AC10,test,US-021,,1,0,03.4:L1419–1438
+SES-AC11,test,US-020,,1,0,03.4:L1419–1438
+SES-AC12,test,US-020,,1,0,03.4:L1419–1438
+SES-AC13,test,US-020,,1,0,03.4:L1419–1438
+SES-AC14,test,BR-EV-013; US-028,,2,0,03.4:L1419–1438
+SES-AC15,test,US-026,,1,0,03.4:L1419–1438
+SES-AC16,test,EN-002,,1,0,03.4:L1419–1438
+SES-AC17,test,US-026,,1,0,03.4:L1419–1438
+SES-AC18,test,US-033,,1,0,03.4:L1419–1438
+SES-AC19,test,US-026,,1,0,03.4:L1419–1438
+SES-AC20,test,US-020,,1,0,03.4:L1419–1438
+RES-AC01,test,BR-REC-003; US-022,,2,0,03.5:L1439–1467
+RES-AC02,test,BR-REC-003; US-022,,2,0,03.5:L1439–1467
+RES-AC03,test,BR-REC-006; US-022,,2,0,03.5:L1439–1467
+RES-AC04,test,BR-REC-004; US-022,,2,0,03.5:L1439–1467
+RES-AC05,test,BR-REC-005; US-022,,2,0,03.5:L1439–1467
+RES-AC06,test,US-022,,1,0,03.5:L1439–1467
+RES-AC07,test,BR-REC-002; BR-REC-016; US-022,,3,0,03.5:L1439–1467
+RES-AC08,test,US-022,,1,0,03.5:L1439–1467
+RES-AC09,test,BR-REC-007; US-021; US-022,,3,0,03.5:L1439–1467
+RES-AC10,test,US-022,,1,0,03.5:L1439–1467
+RES-AC11,test,US-022,,1,0,03.5:L1439–1467
+RES-AC12,test,BR-REC-001; US-022,,2,0,03.5:L1439–1467
+RES-AC13,test,BR-REC-009; US-022,,2,0,03.5:L1439–1467
+RES-AC14,test,BR-REC-011; US-022; US-023,,3,0,03.5:L1439–1467
+RES-AC15,test,BR-REC-010; US-022,,2,0,03.5:L1439–1467
+RES-AC16,test,BR-REC-007; BR-REC-008; US-021; US-023,,4,0,03.5:L1439–1467
+RES-AC17,test,BR-REC-011; US-023,,2,0,03.5:L1439–1467
+RES-AC18,test,BR-REC-010; US-022,,2,0,03.5:L1439–1467
+RES-AC19,test,BR-REC-010; BR-REC-012; US-022; US-023,,4,0,03.5:L1439–1467
+RES-AC20,test,BR-REC-018; EN-002; US-022; US-023,,4,0,03.5:L1439–1467
+RES-AC21,test,US-022,,1,0,03.5:L1439–1467
+RES-AC22,test,BR-REC-009; US-022,,2,0,03.5:L1439–1467
+RES-AC23,test,BR-REC-017; US-022,,2,0,03.5:L1439–1467
+RES-AC24,test,US-026,,1,0,03.5:L1439–1467
+RES-AC25,test,BR-REC-015; US-028,,2,0,03.5:L1439–1467
+RES-AC26,test,BR-REC-002; BR-REC-016; EN-004; US-008,,4,0,03.5:L1439–1467
+RES-AC27,test,BR-EV-001; BR-REC-013; US-023,,3,0,03.5:L1439–1467
+RES-AC28,test,US-031,,1,0,03.5:L1439–1467
+RES-AC29,test,US-022,,1,0,03.5:L1439–1467
+UX-AC01,test,US-001,,1,0,13:§29 / matriz de aceptación descrita en conversación anterior
+UX-AC02,test,US-003,,1,0,13:§29 / matriz de aceptación descrita en conversación anterior
+UX-AC03,test,SEC-03; US-002,,2,0,13:§29 / matriz de aceptación descrita en conversación anterior
+UX-AC04,test,US-010,,1,0,13:§29 / matriz de aceptación descrita en conversación anterior
+UX-AC05,test,US-012,,1,0,13:§29 / matriz de aceptación descrita en conversación anterior
+UX-AC06,test,US-013,,1,0,13:§29 / matriz de aceptación descrita en conversación anterior
+UX-AC07,test,US-013,,1,0,13:§29 / matriz de aceptación descrita en conversación anterior
+UX-AC08,test,US-013,,1,0,13:§29 / matriz de aceptación descrita en conversación anterior
+UX-AC09,test,US-013,,1,0,13:§29 / matriz de aceptación descrita en conversación anterior
+UX-AC10,test,US-014,,1,0,13:§29 / matriz de aceptación descrita en conversación anterior
+UX-AC11,test,US-019,,1,0,13:§29 / matriz de aceptación descrita en conversación anterior
+UX-AC12,test,US-016,,1,0,13:§29 / matriz de aceptación descrita en conversación anterior
+UX-AC13,test,US-016,,1,0,13:§29 / matriz de aceptación descrita en conversación anterior
+UX-AC14,test,US-017,,1,0,13:§29 / matriz de aceptación descrita en conversación anterior
+UX-AC15,test,US-018,,1,0,13:§29 / matriz de aceptación descrita en conversación anterior
+UX-AC16,test,US-020; US-029,,2,0,13:§29 / matriz de aceptación descrita en conversación anterior
+UX-AC17,test,US-020; US-029,,2,0,13:§29 / matriz de aceptación descrita en conversación anterior
+UX-AC18,test,US-030,,1,0,13:§29 / matriz de aceptación descrita en conversación anterior
+UX-AC19,test,US-021,,1,0,13:§29 / matriz de aceptación descrita en conversación anterior
+UX-AC20,test,US-033,,1,0,13:§29 / matriz de aceptación descrita en conversación anterior
+UX-AC21,test,US-022,,1,0,13:§29 / matriz de aceptación descrita en conversación anterior
+UX-AC22,test,US-023,,1,0,13:§29 / matriz de aceptación descrita en conversación anterior
+UX-AC23,test,US-023,,1,0,13:§29 / matriz de aceptación descrita en conversación anterior
+UX-AC24,test,US-026,,1,0,13:§29 / matriz de aceptación descrita en conversación anterior
+UX-AC25,test,US-026,,1,0,13:§29 / matriz de aceptación descrita en conversación anterior
+UX-AC26,test,US-028,,1,0,13:§29 / matriz de aceptación descrita en conversación anterior
+UX-AC27,test,US-032,,1,0,13:§29 / matriz de aceptación descrita en conversación anterior
+UX-AC28,test,US-032; US-036,,2,0,13:§29 / matriz de aceptación descrita en conversación anterior
+UX-AC29,test,US-008,,1,0,13:§29 / matriz de aceptación descrita en conversación anterior
+UX-AC30,test,EN-002; SEC-05,,2,0,13:§29 / matriz de aceptación descrita en conversación anterior
+UX-AC31,test,EN-009,,1,0,13:§29 / matriz de aceptación descrita en conversación anterior
+UX-AC32,test,EN-009,,1,0,13:§29 / matriz de aceptación descrita en conversación anterior
+UX-AC33,test,EN-009; US-030,,2,0,13:§29 / matriz de aceptación descrita en conversación anterior
+UX-AC34,test,US-035,,1,0,13:§29 / matriz de aceptación descrita en conversación anterior
+UX-AC35,test,EN-009,,1,0,13:§29 / matriz de aceptación descrita en conversación anterior
+UX-AC36,test,US-013,,1,0,13:§29 / matriz de aceptación descrita en conversación anterior
+UX-AC37,test,EN-002; US-007,,2,0,13:§29 / matriz de aceptación descrita en conversación anterior
+UX-AC38,test,US-022,,1,0,13:§29 / matriz de aceptación descrita en conversación anterior
+UX-AC39,test,US-044,,1,0,13:§29 / matriz de aceptación descrita en conversación anterior
+UX-AC40,test,US-029,,1,0,13:§29 / matriz de aceptación descrita en conversación anterior
+SEC-01,security_control,,API-T01; SEC-T01,0,2,09:L411
+SEC-02,security_control,,SEC-T01; UCS-T01,0,2,09:L412
+SEC-03,security_control,,SEC-T02; UX-AC03,0,2,09:L413
+SEC-04,security_control,,API-T02; SEC-T03,0,2,09:L414
+SEC-05,security_control,,API-T03; API-T04; API-T20; SEC-T04; SEC-T05; UX-AC30,0,6,09:L415
+SEC-06,security_control,,DB-T01; DB-T02; DB-T03; DB-T11; SEC-T06,0,5,09:L416
+SEC-07,security_control,,API-T20; SEC-T05; UCS-T03,0,3,09:L417
+SEC-08,security_control,,API-T05; API-T19; SEC-T07,0,3,09:L418
+SEC-09,security_control,,SEC-T08,0,1,09:L419
+SEC-10,security_control,,SEC-T09,0,1,09:L420
+SEC-11,security_control,,SEC-T10; SEC-T22,0,2,09:L421
+SEC-12,security_control,,SEC-T10,0,1,09:L422
+SEC-13,security_control,,DB-T13; EMM-T13; SEC-T11,0,3,09:L423
+SEC-14,security_control,,API-T09; SEC-T12; UCS-T08,0,3,09:L424
+SEC-15,security_control,,API-T18; DB-T20; SEC-T13,0,3,09:L425
+SEC-16,security_control,,API-T12; DB-T07; DB-T08; SEC-T14,0,4,09:L426
+SEC-17,security_control,,API-T07; API-T08; API-T24; SEC-T15,0,4,09:L427
+SEC-18,security_control,,API-T14; API-T15; API-T23; SEC-T16,0,4,09:L428
+SEC-19,security_control,,DB-T15; SEC-T17,0,2,09:L429
+SEC-20,security_control,,QA-T13; SEC-T18,0,2,09:L430
+SEC-21,security_control,,SEC-T19,0,1,09:L431
+SEC-22,security_control,,SEC-T20,0,1,09:L432
+SEC-23,security_control,,SEC-T21,0,1,09:L433
+SEC-24,security_control,,DB-T14; SEC-T22,0,2,09:L434
+SEC-25,security_control,,DB-T06; DB-T18; SEC-T23,0,3,09:L435
+SEC-26,security_control,,SEC-T24,0,1,09:L436
+EN-001,enabler,,DB-T14; QA-T12; SEC-T19; SYS-01; system.jobs,0,5,07:L630
+EN-002,enabler,RF-16,API-T02; API-T03; API-T16; API-T19; API-T20; DB-T01; DB-T02; DB-T03; DB-T11; EMM-T11; RES-AC20; SEC-T03; SEC-T04; SEC-T05; SEC-T06; SES-AC16; SYS-01; UX-AC30; UX-AC37; audit.events; audit.platform_events; iam.permissions; iam.role_permissions,1,23,07:L631
+EN-003,enabler,,QA-T12; SEC-T20,0,2,07:L632
+EN-004,enabler,,ADM-03; DB-T06; DB-T18; RES-AC26; SEC-T23; UCS-T04; catalog.instrument_versions; catalog.recommendation_rules; catalog.rubric_criteria,0,9,07:L633
+EN-005,enabler,,API-T08; API-T24; DB-T12; DB-T13; SEC-T11; SEC-T15; SEC-T16; evidence.evidence_files; reporting.reports; system.idempotency_keys; system.jobs,0,11,07:L634
+EN-006,enabler,,MM-T01; MM-T02; MM-T03; MM-T04; MM-T05; MM-T06; MM-T07; MM-T08; MM-T09; MM-T10; MM-T11; MM-T12; MM-T13; QA-T01; QA-T02; QA-T03; QA-T04; QA-T05; QA-T06; analysis.aggregate_results; analysis.result_snapshots; analysis.unit_results,0,22,07:L635
+EN-007,enabler,,API-OP-096; API-OP-097; DB-T14; EMM-T17; QA-T15; SEC-T21; SEC-T22; SYS-01; audit.events; system.jobs,0,10,07:L636
+EN-008,enabler,,API-T22; SEC-T07; SEC-T08; SEC-T09; SEC-T10; SEC-T24; SYS-01,0,7,07:L637
+EN-009,enabler,,QA-T13; QA-T14; QA-T15; QA-T16; QA-T17; SYS-01; UX-AC31; UX-AC32; UX-AC33; UX-AC35,0,10,07:L638
+EN-010,enabler,,QA-T18; QA-T19; QA-T20; catalog.instrument_versions,0,4,07:L639
+BR-EV-001,rule,RF-06,RES-AC27; SES-AC08,1,2,03.3:L1355–1369
+BR-EV-002,rule,RF-06,EMM-T01,1,1,03.3:L1355–1369
+BR-EV-003,rule,RF-06,EMM-T02,1,1,03.3:L1355–1369
+BR-EV-004,rule,RF-06,SEC-T05,1,1,03.3:L1355–1369
+BR-EV-005,rule,RF-06,EMM-T20,1,1,03.3:L1355–1369
+BR-EV-006,rule,RF-06,EMM-T11,1,1,03.3:L1355–1369
+BR-EV-007,rule,RF-06,EMM-T17,1,1,03.3:L1355–1369
+BR-EV-008,rule,RF-06,EMM-T18,1,1,03.3:L1355–1369
+BR-EV-009,rule,RF-06,EMM-T04; EMM-T05; EMM-T12,1,3,03.3:L1355–1369
+BR-EV-010,rule,RF-06,QA-T04; SES-AC08,1,2,03.3:L1355–1369
+BR-EV-011,rule,RF-06,DB-T16; UCS-T13,1,2,03.3:L1355–1369
+BR-EV-012,rule,RF-06,DB-T20; EMM-T16,1,2,03.3:L1355–1369
+BR-EV-013,rule,RF-06,EMM-T15; SES-AC14,1,2,03.3:L1355–1369
+BR-EV-014,rule,RF-06,EMM-T02; QA-T04,1,2,03.3:L1355–1369
+BR-EV-015,rule,RF-06,EMM-T08; SES-AC03,1,2,03.3:L1355–1369
+BR-REC-001,rule,RF-10,RES-AC12,1,1,03.5:L1414–1431
+BR-REC-002,rule,RF-10,RES-AC07; RES-AC26,1,2,03.5:L1414–1431
+BR-REC-003,rule,RF-10,RES-AC01; RES-AC02,1,2,03.5:L1414–1431
+BR-REC-004,rule,RF-10,RES-AC04,1,1,03.5:L1414–1431
+BR-REC-005,rule,RF-10,RES-AC05,1,1,03.5:L1414–1431
+BR-REC-006,rule,RF-10,RES-AC03,1,1,03.5:L1414–1431
+BR-REC-007,rule,RF-10,RES-AC09; RES-AC16,1,2,03.5:L1414–1431
+BR-REC-008,rule,RF-10,RES-AC16,1,1,03.5:L1414–1431
+BR-REC-009,rule,RF-10,RES-AC13; RES-AC22,1,2,03.5:L1414–1431
+BR-REC-010,rule,RF-10,RES-AC15; RES-AC18; RES-AC19,1,3,03.5:L1414–1431
+BR-REC-011,rule,RF-10,RES-AC14; RES-AC17,1,2,03.5:L1414–1431
+BR-REC-012,rule,RF-10,RES-AC19,1,1,03.5:L1414–1431
+BR-REC-013,rule,RF-10,RES-AC27,1,1,03.5:L1414–1431
+BR-REC-014,rule,RF-10,UCS-T21,1,1,03.5:L1414–1431
+BR-REC-015,rule,RF-10,RES-AC25,1,1,03.5:L1414–1431
+BR-REC-016,rule,RF-10,RES-AC07; RES-AC26,1,2,03.5:L1414–1431
+BR-REC-017,rule,RF-10,RES-AC23,1,1,03.5:L1414–1431
+BR-REC-018,rule,RF-10,RES-AC20,1,1,03.5:L1414–1431
+SES-TASK-01,task,US-020,,1,0,03.4:L1371–1388
+SES-TASK-02,task,US-013,,1,0,03.4:L1371–1388
+SES-TASK-03,task,US-013,,1,0,03.4:L1371–1388
+SES-TASK-04,task,US-020,,1,0,03.4:L1371–1388
+SES-TASK-05,task,US-020,,1,0,03.4:L1371–1388
+SES-TASK-06,task,US-020,,1,0,03.4:L1371–1388
+SES-TASK-07,task,US-021,,1,0,03.4:L1371–1388
+SES-TASK-08,task,US-020,,1,0,03.4:L1371–1388
+SES-TASK-09,task,US-020,,1,0,03.4:L1371–1388
+SES-TASK-10,task,US-013,,1,0,03.4:L1371–1388
+SES-TASK-11,task,US-018,,1,0,03.4:L1371–1388
+SES-TASK-12,task,US-026,,1,0,03.4:L1371–1388
+SES-TASK-13,task,US-026,,1,0,03.4:L1371–1388
+SES-TASK-14,task,US-020,,1,0,03.4:L1371–1388
+SES-TASK-15,task,US-020,,1,0,03.4:L1371–1388
+SES-TASK-16,task,US-033,,1,0,03.4:L1371–1388
+SES-TASK-17,task,US-026,,1,0,03.4:L1371–1388
+SES-TASK-18,task,US-029,,1,0,03.4:L1371–1388
+RES-TASK-01,task,US-022,,1,0,03.5:§29
+RES-TASK-02,task,US-008,,1,0,03.5:§29
+RES-TASK-03,task,US-022,,1,0,03.5:§29
+RES-TASK-04,task,US-022,,1,0,03.5:§29
+RES-TASK-05,task,US-022,,1,0,03.5:§29
+RES-TASK-06,task,US-021,,1,0,03.5:§29
+RES-TASK-07,task,US-022,,1,0,03.5:§29
+RES-TASK-08,task,US-022,,1,0,03.5:§29
+RES-TASK-09,task,US-023,,1,0,03.5:§29
+RES-TASK-10,task,US-023,,1,0,03.5:§29
+RES-TASK-11,task,US-022,,1,0,03.5:§29
+RES-TASK-12,task,US-022,,1,0,03.5:§29
+RES-TASK-13,task,US-022,,1,0,03.5:§29
+RES-TASK-14,task,US-026,,1,0,03.5:§29
+RES-TASK-15,task,US-023,,1,0,03.5:§29
+RES-TASK-16,task,US-031,,1,0,03.5:§29
+RES-TASK-17,task,US-022,,1,0,03.5:§29
+RES-TASK-18,task,US-022,,1,0,03.5:§29

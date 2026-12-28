@@ -1,0 +1,62 @@
+[
+  {
+    "id": "EN-001",
+    "title": "Fundación del monorepo y entorno reproducible",
+    "points": 5,
+    "source": "07:L630"
+  },
+  {
+    "id": "EN-002",
+    "title": "Aislamiento, autorización y auditoría",
+    "points": 8,
+    "source": "07:L631"
+  },
+  {
+    "id": "EN-003",
+    "title": "CI y controles de calidad de código",
+    "points": 5,
+    "source": "07:L632"
+  },
+  {
+    "id": "EN-004",
+    "title": "Elaboración del instrumento MMAM: 106 rúbricas",
+    "points": null,
+    "source": "07:L633"
+  },
+  {
+    "id": "EN-005",
+    "title": "Almacenamiento privado y trabajos durables",
+    "points": 8,
+    "source": "07:L634"
+  },
+  {
+    "id": "EN-006",
+    "title": "Motor MMAM puro y pruebas de referencia",
+    "points": 8,
+    "source": "07:L635"
+  },
+  {
+    "id": "EN-007",
+    "title": "Observabilidad y recuperación coordinada",
+    "points": 8,
+    "source": "07:L636"
+  },
+  {
+    "id": "EN-008",
+    "title": "Verificación de seguridad integral",
+    "points": 8,
+    "source": "07:L637"
+  },
+  {
+    "id": "EN-009",
+    "title": "Rendimiento, accesibilidad y capacidad",
+    "points": 8,
+    "source": "07:L638"
+  },
+  {
+    "id": "EN-010",
+    "title": "Piloto y validación metodológica de MMAM",
+    "points": null,
+    "source": "07:L639"
+  }
+]

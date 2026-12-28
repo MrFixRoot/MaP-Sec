@@ -1,0 +1,39 @@
+﻿id,title,group,source,status
+AUTH-01,Acceso,Autenticación,13:L391,CANDIDATE
+AUTH-02,Selección de organización,Autenticación,13:L391,CANDIDATE
+AUTH-03,Preferencias,Autenticación,13:L391,CANDIDATE
+ORG-01,Organización,Organización,13:L391,CANDIDATE
+ORG-02,Departamentos,Organización,13:L391,CANDIDATE
+ORG-03,Membresías,Organización,13:L391,CANDIDATE
+CAT-01,Explorador de catálogo,Catálogo,13:L391,CANDIDATE
+ASM-01,Listado de evaluaciones,Evaluaciones,13:L391,CANDIDATE
+ASM-02,Crear evaluación,Evaluaciones,13:L391,CANDIDATE
+ASM-03,Historial de revisiones,Evaluaciones,13:L391,CANDIDATE
+ASM-04,Resumen y alcance,Evaluaciones,13:L391,CANDIDATE
+ASM-05,Asignaciones,Evaluaciones,13:L391,CANDIDATE
+ASM-06,Cuestionario,Evaluaciones,13:L391,CANDIDATE
+ASM-07,Rúbrica y calificación,Evaluaciones,13:L391,CANDIDATE
+ASM-08,Aplicabilidad,Evaluaciones,13:L391,CANDIDATE
+ASM-09,Perfil objetivo,Evaluaciones,13:L391,CANDIDATE
+EVD-01,Evidencias de revisión,Evidencias,13:L391,CANDIDATE
+EVD-02,Registro y vinculación,Evidencias,13:L391,CANDIDATE
+EVD-03,Revisión de evidencia,Evidencias,13:L391,CANDIDATE
+EVD-04,Suficiencia,Evidencias,13:L391,CANDIDATE
+EVD-05,Disposición de archivo,Evidencias,13:L391,CANDIDATE
+ANA-01,Dashboard,Análisis,13:L391,CANDIDATE
+ANA-02,Madurez y radar,Análisis,13:L391,CANDIDATE
+ANA-03,Brechas,Análisis,13:L391,CANDIDATE
+ANA-04,Comparaciones,Análisis,13:L391,CANDIDATE
+REC-01,Listado,Recomendaciones,13:L391,CANDIDATE
+REC-02,Revisión de recomendación,Recomendaciones,13:L391,CANDIDATE
+REC-03,Recomendación manual,Recomendaciones,13:L391,CANDIDATE
+LIF-01,Revisión y cierre,Ciclo de vida,13:L391,CANDIDATE
+LIF-02,Historial y rectificación,Ciclo de vida,13:L391,CANDIDATE
+REP-01,Generación e historial de informes,Informes,13:L391,CANDIDATE
+AUD-01,Auditoría organizacional,Auditoría,13:L391,CANDIDATE
+ADM-01,Organizaciones globales,Administración,13:L391,CANDIDATE
+ADM-02,Identidades globales,Administración,13:L391,CANDIDATE
+ADM-03,Administración de catálogo,Administración,13:L391,CANDIDATE
+ADM-04,Configuración global,Administración,13:L391,CANDIDATE
+ADM-05,Auditoría global,Administración,13:L391,CANDIDATE
+SYS-01,Estados de error y acceso,Sistema,13:L391,CANDIDATE
