@@ -1,8 +1,0 @@
-﻿id,kind,incoming,outgoing,in_degree,out_degree,source
-DB-T04,test,,,0,0,10:L562
-DB-T05,test,,,0,0,10:L563
-DB-T09,test,,,0,0,10:L567
-DB-T10,test,,,0,0,10:L568
-DB-T19,test,,,0,0,10:L577
-UCS-T11,test,,,0,0,06:L1186
-API-T16,test,,,0,0,08:L1380 (posición 16)
