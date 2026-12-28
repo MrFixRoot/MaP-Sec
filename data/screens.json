@@ -1,0 +1,268 @@
+[
+  {
+    "id": "AUTH-01",
+    "title": "Acceso",
+    "group": "Autenticación",
+    "scope": "1.0",
+    "source": "13:L391"
+  },
+  {
+    "id": "AUTH-02",
+    "title": "Selección de organización",
+    "group": "Autenticación",
+    "scope": "1.0",
+    "source": "13:L391"
+  },
+  {
+    "id": "AUTH-03",
+    "title": "Preferencias",
+    "group": "Autenticación",
+    "scope": "1.0",
+    "source": "13:L391"
+  },
+  {
+    "id": "ORG-01",
+    "title": "Organización",
+    "group": "Organización",
+    "scope": "1.0",
+    "source": "13:L391"
+  },
+  {
+    "id": "ORG-02",
+    "title": "Departamentos",
+    "group": "Organización",
+    "scope": "1.0",
+    "source": "13:L391"
+  },
+  {
+    "id": "ORG-03",
+    "title": "Membresías",
+    "group": "Organización",
+    "scope": "1.0",
+    "source": "13:L391"
+  },
+  {
+    "id": "CAT-01",
+    "title": "Explorador de catálogo",
+    "group": "Catálogo",
+    "scope": "1.0",
+    "source": "13:L391"
+  },
+  {
+    "id": "ASM-01",
+    "title": "Listado de evaluaciones",
+    "group": "Evaluaciones",
+    "scope": "1.0",
+    "source": "13:L391"
+  },
+  {
+    "id": "ASM-02",
+    "title": "Crear evaluación",
+    "group": "Evaluaciones",
+    "scope": "1.0",
+    "source": "13:L391"
+  },
+  {
+    "id": "ASM-03",
+    "title": "Historial de revisiones",
+    "group": "Evaluaciones",
+    "scope": "1.0",
+    "source": "13:L391"
+  },
+  {
+    "id": "ASM-04",
+    "title": "Resumen y alcance",
+    "group": "Evaluaciones",
+    "scope": "1.0",
+    "source": "13:L391"
+  },
+  {
+    "id": "ASM-05",
+    "title": "Asignaciones",
+    "group": "Evaluaciones",
+    "scope": "1.0",
+    "source": "13:L391"
+  },
+  {
+    "id": "ASM-06",
+    "title": "Cuestionario",
+    "group": "Evaluaciones",
+    "scope": "1.0",
+    "source": "13:L391"
+  },
+  {
+    "id": "ASM-07",
+    "title": "Rúbrica y calificación",
+    "group": "Evaluaciones",
+    "scope": "1.0",
+    "source": "13:L391"
+  },
+  {
+    "id": "ASM-08",
+    "title": "Aplicabilidad",
+    "group": "Evaluaciones",
+    "scope": "1.0",
+    "source": "13:L391"
+  },
+  {
+    "id": "ASM-09",
+    "title": "Perfil objetivo",
+    "group": "Evaluaciones",
+    "scope": "1.0",
+    "source": "13:L391"
+  },
+  {
+    "id": "EVD-01",
+    "title": "Evidencias de revisión",
+    "group": "Evidencias",
+    "scope": "1.0",
+    "source": "13:L391"
+  },
+  {
+    "id": "EVD-02",
+    "title": "Registro y vinculación",
+    "group": "Evidencias",
+    "scope": "1.0",
+    "source": "13:L391"
+  },
+  {
+    "id": "EVD-03",
+    "title": "Revisión de evidencia",
+    "group": "Evidencias",
+    "scope": "1.0",
+    "source": "13:L391"
+  },
+  {
+    "id": "EVD-04",
+    "title": "Suficiencia",
+    "group": "Evidencias",
+    "scope": "1.0",
+    "source": "13:L391"
+  },
+  {
+    "id": "EVD-05",
+    "title": "Disposición de archivo",
+    "group": "Evidencias",
+    "scope": "1.0",
+    "source": "13:L391"
+  },
+  {
+    "id": "ANA-01",
+    "title": "Dashboard",
+    "group": "Análisis",
+    "scope": "1.0",
+    "source": "13:L391"
+  },
+  {
+    "id": "ANA-02",
+    "title": "Madurez y radar",
+    "group": "Análisis",
+    "scope": "1.0",
+    "source": "13:L391"
+  },
+  {
+    "id": "ANA-03",
+    "title": "Brechas",
+    "group": "Análisis",
+    "scope": "1.0",
+    "source": "13:L391"
+  },
+  {
+    "id": "ANA-04",
+    "title": "Comparaciones",
+    "group": "Análisis",
+    "scope": "1.0",
+    "source": "13:L391"
+  },
+  {
+    "id": "REC-01",
+    "title": "Listado",
+    "group": "Recomendaciones",
+    "scope": "1.0",
+    "source": "13:L391"
+  },
+  {
+    "id": "REC-02",
+    "title": "Revisión de recomendación",
+    "group": "Recomendaciones",
+    "scope": "1.0",
+    "source": "13:L391"
+  },
+  {
+    "id": "REC-03",
+    "title": "Recomendación manual",
+    "group": "Recomendaciones",
+    "scope": "1.0",
+    "source": "13:L391"
+  },
+  {
+    "id": "LIF-01",
+    "title": "Revisión y cierre",
+    "group": "Ciclo de vida",
+    "scope": "1.0",
+    "source": "13:L391"
+  },
+  {
+    "id": "LIF-02",
+    "title": "Historial y rectificación",
+    "group": "Ciclo de vida",
+    "scope": "1.0",
+    "source": "13:L391"
+  },
+  {
+    "id": "REP-01",
+    "title": "Generación e historial de informes",
+    "group": "Informes",
+    "scope": "1.0",
+    "source": "13:L391"
+  },
+  {
+    "id": "AUD-01",
+    "title": "Auditoría organizacional",
+    "group": "Auditoría",
+    "scope": "1.0",
+    "source": "13:L391"
+  },
+  {
+    "id": "ADM-01",
+    "title": "Organizaciones globales",
+    "group": "Administración",
+    "scope": "1.0",
+    "source": "13:L391"
+  },
+  {
+    "id": "ADM-02",
+    "title": "Identidades globales",
+    "group": "Administración",
+    "scope": "1.0",
+    "source": "13:L391"
+  },
+  {
+    "id": "ADM-03",
+    "title": "Administración de catálogo",
+    "group": "Administración",
+    "scope": "1.0",
+    "source": "13:L391"
+  },
+  {
+    "id": "ADM-04",
+    "title": "Configuración global",
+    "group": "Administración",
+    "scope": "1.0",
+    "source": "13:L391"
+  },
+  {
+    "id": "ADM-05",
+    "title": "Auditoría global",
+    "group": "Administración",
+    "scope": "1.0",
+    "source": "13:L391"
+  },
+  {
+    "id": "SYS-01",
+    "title": "Estados de error y acceso",
+    "group": "Sistema",
+    "scope": "1.0",
+    "source": "13:L391"
+  }
+]

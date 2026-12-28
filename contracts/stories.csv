@@ -1,0 +1,45 @@
+﻿id,title,epic,priority,points,scope,requirements,source
+US-001,Iniciar sesión con OIDC y MFA,EP-01,M,8,1.0,RF-02,07:L185
+US-002,Cerrar sesión,EP-01,M,3,1.0,RF-02,07:L186
+US-003,Seleccionar organización,EP-01,M,5,1.0,RF-01; RF-02,07:L187
+US-004,Administrar organizaciones,EP-02,M,5,1.0,RF-01,07:L197
+US-005,Administrar departamentos,EP-02,M,5,1.0,RF-01,07:L198
+US-006,Gestionar identidades y membresías,EP-01,M,8,1.0,RF-02,07:L188
+US-007,Asignar y revocar roles,EP-01,M,5,1.0,RF-02,07:L189
+US-008,Importar y publicar catálogo e instrumento,EP-03,M,8,1.0,RF-04; RF-17,07:L205
+US-009,Consultar catálogo y cuestionario,EP-03,M,3,1.0,RF-04; RF-17,07:L206
+US-010,Crear evaluación,EP-04,M,8,1.0,RF-03; RF-04,07:L213
+US-011,Asignar participantes,EP-04,M,5,1.0,RF-03,07:L214
+US-012,Iniciar y reanudar evaluación,EP-04,M,3,1.0,RF-03; RF-04; RF-05,07:L215
+US-013,Calificar una unidad con criterios acumulativos,EP-04,M,8,1.0,RF-03; RF-05,07:L216
+US-014,Solicitar no aplicabilidad,EP-04,M,3,1.0,RF-05,07:L217
+US-015,Resolver no aplicabilidad,EP-04,M,3,1.0,RF-05; RF-07,07:L218
+US-016,Adjuntar evidencias de forma segura,EP-05,M,8,1.0,RF-06,07:L227
+US-017,Revisar evidencia individual,EP-05,M,5,1.0,RF-06,07:L228
+US-018,Validar suficiencia por unidad,EP-05,M,8,1.0,RF-06; RF-07,07:L229
+US-019,Definir y aprobar objetivos,EP-04,M,5,1.0,RF-08,07:L219
+US-020,Consultar indicadores de madurez,EP-06,M,8,1.0,RF-07,07:L238
+US-021,Consultar brechas y prioridades,EP-06,M,8,1.0,RF-08; RF-10,07:L239
+US-022,Generar recomendaciones básicas,EP-07,M,5,1.0,RF-10,07:L246
+US-023,Revisar y aprobar recomendaciones,EP-07,M,5,1.0,RF-10,07:L247
+US-024,Enviar evaluación a revisión,EP-08,M,3,1.0,RF-03; RF-05,07:L254
+US-025,Devolver evaluación para correcciones,EP-08,M,3,1.0,RF-03,07:L255
+US-026,Finalizar evaluación documentada,EP-08,M,8,1.0,RF-03; RF-06; RF-07; RF-08; RF-16,07:L256
+US-027,Archivar evaluación finalizada,EP-08,S,2,1.0,RF-03; RF-15,07:L257
+US-028,Rectificar evaluación cerrada,EP-08,M,8,1.0,RF-03; RF-15,07:L258
+US-029,Consultar dashboard,EP-09,M,5,1.0,RF-11,07:L265
+US-030,Visualizar radar actual y objetivo,EP-09,S,5,1.0,RF-12,07:L266
+US-031,Solicitar informe PDF,EP-10,M,8,1.0,RF-14,07:L274
+US-032,Consultar y descargar informe,EP-10,M,5,1.0,RF-14,07:L275
+US-033,Comparar evaluaciones históricas,EP-09,S,8,1.0,RF-15,07:L267
+US-034,Consultar auditoría,EP-11,M,5,1.0,RF-16,07:L283
+US-035,Gestionar preferencias e idioma,EP-11,M,5,1.0,RF-17,07:L284
+US-036,Consultar y descargar evidencias,EP-05,M,5,1.0,RF-06,07:L230
+US-037,Registrar y evaluar riesgo,EP-12,W,,2.0,RF-09,07:L293
+US-038,Gestionar tratamiento y riesgo residual,EP-12,W,,2.0,RF-09,07:L294
+US-039,Crear plan de mejora,EP-12,W,,2.0,RF-13,07:L295
+US-040,Dar seguimiento a acciones de mejora,EP-12,W,,2.0,RF-13,07:L296
+US-041,Recuperar acceso mediante IdP,EP-01,M,2,1.0,RF-02,07:L190
+US-042,Aportar observaciones como colaborador,EP-04,M,3,1.0,RF-03; RF-05,07:L220
+US-043,Exportar resultados Excel,EP-10,S,5,1.0,RF-14,07:L276
+US-044,Gestionar retención y retiro de evidencia,EP-05,M,8,1.0,RF-06,07:L231

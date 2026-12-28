@@ -1,0 +1,108 @@
+1 GET /auth/login
+2 GET /auth/callback
+3 GET /auth/session
+4 POST /auth/logout
+5 GET /auth/recovery
+6 GET /me/preferences
+7 PUT /me/preferences
+8 GET /organizations
+9 POST /organizations
+10 GET O
+11 PATCH O
+12 GET O/context
+13 GET O/departments
+14 POST O/departments
+15 PATCH O/departments/{id}
+16 GET /admin/users
+17 POST /admin/users
+18 PATCH /admin/users/{id}
+19 PUT /admin/users/{id}/roles
+20 GET /roles
+21 GET O/memberships
+22 POST O/memberships
+23 PATCH O/memberships/{id}
+24 PUT O/memberships/{id}/roles
+25 GET /frameworks
+26 GET /frameworks/{id}/versions
+27 GET /framework-versions/{id}/outcomes
+28 GET /instrument-versions
+29 GET /instrument-versions/{id}/questions
+30 POST /admin/catalog/imports
+31 POST /admin/instrument-versions/{id}/publish
+32 POST /admin/instrument-versions/{id}/retire
+33 GET A
+34 POST A
+35 GET A/{assessment_id}
+36 GET A/{assessment_id}/revisions
+37 GET R
+38 PUT R/scope
+39 GET R/assignments
+40 POST R/assignments
+41 DELETE R/assignments/{id}
+42 POST R/start
+43 GET R/units
+44 GET U
+45 GET U/response
+46 PUT U/response
+47 GET U/response/history
+48 POST U/observations
+49 GET U/observations
+50 POST U/na-requests
+51 POST U/na-decision
+52 POST U/na-withdrawal
+53 GET U/target
+54 PUT U/target
+55 POST U/target/approve
+56 GET U/evidence-links
+57 POST U/evidence
+58 POST U/evidence-links
+59 GET U/evidence-links/{id}
+60 GET U/evidence-links/{id}/download
+61 POST U/evidence-links/{id}/reviews
+62 GET U/evidence-links/{id}/reviews
+63 POST U/sufficiency-reviews
+64 GET U/sufficiency-reviews
+65 POST U/evidence-links/{id}/withdraw
+66 POST O/evidence/{id}/purge-requests
+67 GET R/results
+68 GET R/gaps
+69 PUT U/priority-override
+70 GET R/dashboard
+71 GET R/radar
+72 GET O/comparisons
+73 GET R/recommendations
+74 POST R/recommendations/generate
+75 POST R/recommendations
+76 PUT R/recommendations/{id}
+77 POST R/recommendations/{id}/decision
+78 POST R/submit-for-review
+79 POST R/return-for-corrections
+80 GET R/closure-check
+81 POST R/finalize
+82 POST R/archive
+83 POST R/rectifications
+84 POST R/reports
+85 GET R/reports
+86 GET O/reports/{id}
+87 GET O/reports/{id}/download
+88 POST O/reports/{id}/retry
+89 GET /admin/settings
+90 PATCH /admin/settings
+91 GET O/settings
+92 PATCH O/settings
+93 GET O/audit/events
+94 GET /admin/audit/events
+95 GET O/jobs/{id}
+96 GET /health/live
+97 GET /health/ready
+COUNT 17
+COUNT 40
+COUNT 44
+COUNT 97
+COUNT 38
+COUNT 47
+COUNT 232
+COUNT 26
+COUNT 10
+{'requirement': 17, 'use_case': 40, 'story': 44, 'api': 97, 'screen': 38, 'table': 47, 'test': 232, 'security_control': 26, 'enabler': 10, 'rule': 33, 'task': 36, 'edges': 1146, 'documented_or_context_edges': 217, 'candidate_edges': 929, 'initial_tests': 123, 'additional_tests': 109, 'test_catalog_total': 232, 'unlinked_artifacts': 0, 'unlinked_ids': [], 'v1_requirements': 15, 'v1_stories': 40, 'v1_ucs': 36, 'user_api_with_screen': 95, 'product_verified_count': 0, 'srs_original_available': False, 'initial_unlinked_tests': ['DB-T04', 'DB-T05', 'DB-T09', 'DB-T10', 'DB-T19', 'UCS-T11', 'API-T16']}
+orphans []

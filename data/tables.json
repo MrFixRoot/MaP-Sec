@@ -1,0 +1,331 @@
+[
+  {
+    "id": "organization.organizations",
+    "schema": "organization",
+    "purpose": "Organizaciones registradas en la plataforma.",
+    "scope": "1.0",
+    "source": "05:L225"
+  },
+  {
+    "id": "organization.departments",
+    "schema": "organization",
+    "purpose": "Departamentos, unidades y dependencias organizacionales.",
+    "scope": "1.0",
+    "source": "05:L226"
+  },
+  {
+    "id": "iam.users",
+    "schema": "iam",
+    "purpose": "Identidades de los usuarios.",
+    "scope": "1.0",
+    "source": "05:L232"
+  },
+  {
+    "id": "iam.roles",
+    "schema": "iam",
+    "purpose": "Roles disponibles.",
+    "scope": "1.0",
+    "source": "05:L233"
+  },
+  {
+    "id": "iam.permissions",
+    "schema": "iam",
+    "purpose": "Permisos individuales.",
+    "scope": "1.0",
+    "source": "05:L234"
+  },
+  {
+    "id": "iam.memberships",
+    "schema": "iam",
+    "purpose": "Membresías de usuarios en organizaciones.",
+    "scope": "1.0",
+    "source": "05:L235"
+  },
+  {
+    "id": "iam.membership_roles",
+    "schema": "iam",
+    "purpose": "Roles asignados dentro de una organización.",
+    "scope": "1.0",
+    "source": "05:L236"
+  },
+  {
+    "id": "iam.role_permissions",
+    "schema": "iam",
+    "purpose": "Permisos asociados a cada rol.",
+    "scope": "1.0",
+    "source": "05:L237"
+  },
+  {
+    "id": "iam.platform_roles",
+    "schema": "iam",
+    "purpose": "Roles administrativos globales.",
+    "scope": "1.0",
+    "source": "05:L238"
+  },
+  {
+    "id": "iam.sessions",
+    "schema": "iam",
+    "purpose": "Sesiones de la aplicación.",
+    "scope": "1.0",
+    "source": "05:L239"
+  },
+  {
+    "id": "catalog.frameworks",
+    "schema": "catalog",
+    "purpose": "Marcos de ciberseguridad disponibles.",
+    "scope": "1.0",
+    "source": "05:L245"
+  },
+  {
+    "id": "catalog.framework_versions",
+    "schema": "catalog",
+    "purpose": "Versiones de los frameworks.",
+    "scope": "1.0",
+    "source": "05:L246"
+  },
+  {
+    "id": "catalog.functions",
+    "schema": "catalog",
+    "purpose": "Funciones del framework.",
+    "scope": "1.0",
+    "source": "05:L247"
+  },
+  {
+    "id": "catalog.categories",
+    "schema": "catalog",
+    "purpose": "Categorías.",
+    "scope": "1.0",
+    "source": "05:L248"
+  },
+  {
+    "id": "catalog.subcategories",
+    "schema": "catalog",
+    "purpose": "Subcategorías o resultados esperados.",
+    "scope": "1.0",
+    "source": "05:L249"
+  },
+  {
+    "id": "catalog.methodology_versions",
+    "schema": "catalog",
+    "purpose": "Versiones de la metodología MMAM.",
+    "scope": "1.0",
+    "source": "05:L250"
+  },
+  {
+    "id": "catalog.instrument_versions",
+    "schema": "catalog",
+    "purpose": "Versiones de instrumentos de evaluación.",
+    "scope": "1.0",
+    "source": "05:L251"
+  },
+  {
+    "id": "catalog.questions",
+    "schema": "catalog",
+    "purpose": "Preguntas principales puntuables.",
+    "scope": "1.0",
+    "source": "05:L252"
+  },
+  {
+    "id": "catalog.question_prompts",
+    "schema": "catalog",
+    "purpose": "Preguntas auxiliares no puntuables.",
+    "scope": "1.0",
+    "source": "05:L253"
+  },
+  {
+    "id": "catalog.rubric_criteria",
+    "schema": "catalog",
+    "purpose": "Criterios específicos de madurez.",
+    "scope": "1.0",
+    "source": "05:L254"
+  },
+  {
+    "id": "catalog.recommendation_rules",
+    "schema": "catalog",
+    "purpose": "Reglas para generar recomendaciones.",
+    "scope": "1.0",
+    "source": "05:L255"
+  },
+  {
+    "id": "assessment.assessments",
+    "schema": "assessment",
+    "purpose": "Identidad general de una evaluación.",
+    "scope": "1.0",
+    "source": "05:L261"
+  },
+  {
+    "id": "assessment.assessment_revisions",
+    "schema": "assessment",
+    "purpose": "Revisiones y versiones de una evaluación.",
+    "scope": "1.0",
+    "source": "05:L262"
+  },
+  {
+    "id": "assessment.revision_departments",
+    "schema": "assessment",
+    "purpose": "Departamentos incluidos en el alcance.",
+    "scope": "1.0",
+    "source": "05:L263"
+  },
+  {
+    "id": "assessment.assessment_assignments",
+    "schema": "assessment",
+    "purpose": "Usuarios asignados a la evaluación.",
+    "scope": "1.0",
+    "source": "05:L264"
+  },
+  {
+    "id": "assessment.assessment_units",
+    "schema": "assessment",
+    "purpose": "Unidades de evaluación y aplicabilidad al alcance.",
+    "scope": "1.0",
+    "source": "05:L265"
+  },
+  {
+    "id": "assessment.responses",
+    "schema": "assessment",
+    "purpose": "Respuestas y calificaciones.",
+    "scope": "1.0",
+    "source": "05:L266"
+  },
+  {
+    "id": "assessment.targets",
+    "schema": "assessment",
+    "purpose": "Niveles de madurez objetivo.",
+    "scope": "1.0",
+    "source": "05:L267"
+  },
+  {
+    "id": "assessment.criterion_checks",
+    "schema": "assessment",
+    "purpose": "Verificación individual de criterios.",
+    "scope": "1.0",
+    "source": "05:L268"
+  },
+  {
+    "id": "assessment.response_history",
+    "schema": "assessment",
+    "purpose": "Historial de modificaciones.",
+    "scope": "1.0",
+    "source": "05:L269"
+  },
+  {
+    "id": "evidence.evidence_items",
+    "schema": "evidence",
+    "purpose": "Registros generales de evidencias.",
+    "scope": "1.0",
+    "source": "05:L275"
+  },
+  {
+    "id": "evidence.evidence_files",
+    "schema": "evidence",
+    "purpose": "Metadatos de archivos.",
+    "scope": "1.0",
+    "source": "05:L276"
+  },
+  {
+    "id": "evidence.evidence_links",
+    "schema": "evidence",
+    "purpose": "Relaciones entre evidencias y unidades evaluadas.",
+    "scope": "1.0",
+    "source": "05:L277"
+  },
+  {
+    "id": "evidence.evidence_reviews",
+    "schema": "evidence",
+    "purpose": "Historial de revisión de evidencias.",
+    "scope": "1.0",
+    "source": "05:L278"
+  },
+  {
+    "id": "evidence.unit_reviews",
+    "schema": "evidence",
+    "purpose": "Validación de suficiencia del conjunto de evidencias.",
+    "scope": "1.0",
+    "source": "05:L279"
+  },
+  {
+    "id": "analysis.result_snapshots",
+    "schema": "analysis",
+    "purpose": "Resultados históricos inmutables.",
+    "scope": "1.0",
+    "source": "05:L285"
+  },
+  {
+    "id": "analysis.aggregate_results",
+    "schema": "analysis",
+    "purpose": "Indicadores por función, categoría y evaluación.",
+    "scope": "1.0",
+    "source": "05:L286"
+  },
+  {
+    "id": "analysis.unit_results",
+    "schema": "analysis",
+    "purpose": "Resultados y brechas por unidad evaluada.",
+    "scope": "1.0",
+    "source": "05:L287"
+  },
+  {
+    "id": "analysis.recommendations",
+    "schema": "analysis",
+    "purpose": "Recomendaciones generadas.",
+    "scope": "1.0",
+    "source": "05:L288"
+  },
+  {
+    "id": "analysis.recommendation_revisions",
+    "schema": "analysis",
+    "purpose": "Historial y aprobación de recomendaciones.",
+    "scope": "1.0",
+    "source": "05:L289"
+  },
+  {
+    "id": "reporting.reports",
+    "schema": "reporting",
+    "purpose": "Informes y exportaciones.",
+    "scope": "1.0",
+    "source": "05:L295"
+  },
+  {
+    "id": "audit.events",
+    "schema": "audit",
+    "purpose": "Eventos de auditoría organizacional.",
+    "scope": "1.0",
+    "source": "05:L296"
+  },
+  {
+    "id": "audit.platform_events",
+    "schema": "audit",
+    "purpose": "Auditoría administrativa global.",
+    "scope": "1.0",
+    "source": "05:L297"
+  },
+  {
+    "id": "system.jobs",
+    "schema": "system",
+    "purpose": "Cola persistente de trabajos.",
+    "scope": "1.0",
+    "source": "05:L298"
+  },
+  {
+    "id": "system.instance_settings",
+    "schema": "system",
+    "purpose": "Configuración global.",
+    "scope": "1.0",
+    "source": "05:L299"
+  },
+  {
+    "id": "system.organization_settings",
+    "schema": "system",
+    "purpose": "Configuración de cada organización.",
+    "scope": "1.0",
+    "source": "05:L300"
+  },
+  {
+    "id": "system.idempotency_keys",
+    "schema": "system",
+    "purpose": "Prevención de operaciones duplicadas.",
+    "scope": "1.0",
+    "source": "05:L301"
+  }
+]

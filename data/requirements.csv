@@ -1,0 +1,18 @@
+﻿id,name,scope,source,source_status,schemas,module
+RF-01,Organizaciones,1.0,06:L1121; 08:§21,SRS_ORIGINAL_PENDING,organization,Organizations
+RF-02,Usuarios y roles,1.0,06:L1122; 08:§21,SRS_ORIGINAL_PENDING,iam,"Authentication, IAM"
+RF-03,Evaluaciones,1.0,06:L1123; 08:§21,SRS_ORIGINAL_PENDING,assessment,"Assessments, Lifecycle"
+RF-04,Frameworks,1.0,06:L1124; 08:§21,SRS_ORIGINAL_PENDING,catalog,Catalog
+RF-05,Respuestas,1.0,06:L1125; 08:§21,SRS_ORIGINAL_PENDING,assessment,Assessments
+RF-06,Evidencias,1.0,06:L1126; 08:§21,SRS_ORIGINAL_PENDING,evidence,Evidence
+RF-07,Madurez,1.0,06:L1127; 08:§21,SRS_ORIGINAL_PENDING,analysis,Analysis
+RF-08,Brechas,1.0,06:L1128; 08:§21,SRS_ORIGINAL_PENDING,"assessment, analysis",Analysis
+RF-09,Riesgos,2.0,06:L1129; 08:§21,SRS_ORIGINAL_PENDING,risk (v2.0),Reservado para v2.0
+RF-10,Recomendaciones,1.0,06:L1130; 08:§21,SRS_ORIGINAL_PENDING,"catalog, analysis",Recommendations
+RF-11,Dashboard,1.0,06:L1131; 08:§21,SRS_ORIGINAL_PENDING,analysis,Analysis
+RF-12,Radar,1.0,06:L1132; 08:§21,SRS_ORIGINAL_PENDING,analysis,Analysis
+RF-13,Planes de mejora,2.0,06:L1133; 08:§21,SRS_ORIGINAL_PENDING,improvement (v2.0),Reservado para v2.0
+RF-14,Informes,1.0,06:L1134; 08:§21,SRS_ORIGINAL_PENDING,"reporting, system",Reporting
+RF-15,Comparación histórica,1.0,06:L1135; 08:§21,SRS_ORIGINAL_PENDING,"assessment, analysis","Analysis, Lifecycle"
+RF-16,Auditoría,1.0,06:L1136; 08:§21,SRS_ORIGINAL_PENDING,audit,Audit
+RF-17,Configuración,1.0,06:L1137; 08:§21,SRS_ORIGINAL_PENDING,"system, catalog",Administration

@@ -1,0 +1,1663 @@
+[
+  {
+    "id": "US-001",
+    "title": "Iniciar sesión con OIDC y MFA",
+    "priority": "M",
+    "points": "8",
+    "epic": "EP-01",
+    "scope": "1.0",
+    "uc": "UC-001",
+    "source": "07:L185",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-02"
+    ],
+    "screens": [
+      "AUTH-01",
+      "AUTH-02"
+    ],
+    "api": [
+      "API-OP-001",
+      "API-OP-002",
+      "API-OP-003"
+    ],
+    "tables": [
+      "iam.sessions",
+      "iam.users"
+    ],
+    "tests": [
+      "API-T01",
+      "SEC-T01",
+      "UCS-T01",
+      "UX-AC01"
+    ],
+    "tasks": [],
+    "status": "CANDIDATE",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-002",
+    "title": "Cerrar sesión",
+    "priority": "M",
+    "points": "3",
+    "epic": "EP-01",
+    "scope": "1.0",
+    "uc": "UC-002",
+    "source": "07:L186",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-02"
+    ],
+    "screens": [
+      "AUTH-03"
+    ],
+    "api": [
+      "API-OP-004"
+    ],
+    "tables": [
+      "iam.sessions"
+    ],
+    "tests": [
+      "SEC-T02",
+      "UX-AC03"
+    ],
+    "tasks": [],
+    "status": "CANDIDATE",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-003",
+    "title": "Seleccionar organización",
+    "priority": "M",
+    "points": "5",
+    "epic": "EP-01",
+    "scope": "1.0",
+    "uc": "UC-003",
+    "source": "07:L187",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-01",
+      "RF-02"
+    ],
+    "screens": [
+      "AUTH-02"
+    ],
+    "api": [
+      "API-OP-003",
+      "API-OP-008",
+      "API-OP-012"
+    ],
+    "tables": [
+      "iam.membership_roles",
+      "iam.memberships",
+      "iam.sessions",
+      "organization.organizations"
+    ],
+    "tests": [
+      "API-T03",
+      "DB-T01",
+      "UCS-T02",
+      "UX-AC02"
+    ],
+    "tasks": [],
+    "status": "CANDIDATE",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-004",
+    "title": "Administrar organizaciones",
+    "priority": "M",
+    "points": "5",
+    "epic": "EP-02",
+    "scope": "1.0",
+    "uc": "UC-004",
+    "source": "07:L197",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-01"
+    ],
+    "screens": [
+      "ADM-01",
+      "ORG-01"
+    ],
+    "api": [
+      "API-OP-008",
+      "API-OP-009",
+      "API-OP-010",
+      "API-OP-011"
+    ],
+    "tables": [
+      "organization.organizations"
+    ],
+    "tests": [
+      "DB-T01",
+      "DB-T03",
+      "QA-T07"
+    ],
+    "tasks": [],
+    "status": "CANDIDATE",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-005",
+    "title": "Administrar departamentos",
+    "priority": "M",
+    "points": "5",
+    "epic": "EP-02",
+    "scope": "1.0",
+    "uc": "UC-005",
+    "source": "07:L198",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-01"
+    ],
+    "screens": [
+      "ORG-02"
+    ],
+    "api": [
+      "API-OP-013",
+      "API-OP-014",
+      "API-OP-015"
+    ],
+    "tables": [
+      "organization.departments"
+    ],
+    "tests": [
+      "DB-T03",
+      "QA-T07"
+    ],
+    "tasks": [],
+    "status": "CANDIDATE",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-006",
+    "title": "Gestionar identidades y membresías",
+    "priority": "M",
+    "points": "8",
+    "epic": "EP-01",
+    "scope": "1.0",
+    "uc": "UC-006",
+    "source": "07:L188",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-02"
+    ],
+    "screens": [
+      "ADM-02",
+      "ORG-03"
+    ],
+    "api": [
+      "API-OP-016",
+      "API-OP-017",
+      "API-OP-018",
+      "API-OP-021",
+      "API-OP-022",
+      "API-OP-023"
+    ],
+    "tables": [
+      "iam.memberships",
+      "iam.users"
+    ],
+    "tests": [
+      "API-T20",
+      "QA-T07",
+      "SEC-T05"
+    ],
+    "tasks": [],
+    "status": "CANDIDATE",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-007",
+    "title": "Asignar y revocar roles",
+    "priority": "M",
+    "points": "5",
+    "epic": "EP-01",
+    "scope": "1.0",
+    "uc": "UC-007",
+    "source": "07:L189",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-02"
+    ],
+    "screens": [
+      "ADM-02",
+      "ORG-03"
+    ],
+    "api": [
+      "API-OP-019",
+      "API-OP-020",
+      "API-OP-024"
+    ],
+    "tables": [
+      "iam.membership_roles",
+      "iam.permissions",
+      "iam.platform_roles",
+      "iam.role_permissions",
+      "iam.roles"
+    ],
+    "tests": [
+      "SEC-T05",
+      "UCS-T03",
+      "UX-AC37"
+    ],
+    "tasks": [],
+    "status": "CANDIDATE",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-008",
+    "title": "Importar y publicar catálogo e instrumento",
+    "priority": "M",
+    "points": "8",
+    "epic": "EP-03",
+    "scope": "1.0",
+    "uc": "UC-008",
+    "source": "07:L205",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-04",
+      "RF-17"
+    ],
+    "screens": [
+      "ADM-03"
+    ],
+    "api": [
+      "API-OP-025",
+      "API-OP-026",
+      "API-OP-027",
+      "API-OP-028",
+      "API-OP-029",
+      "API-OP-030",
+      "API-OP-031",
+      "API-OP-032"
+    ],
+    "tables": [
+      "catalog.categories",
+      "catalog.framework_versions",
+      "catalog.frameworks",
+      "catalog.functions",
+      "catalog.instrument_versions",
+      "catalog.methodology_versions",
+      "catalog.question_prompts",
+      "catalog.questions",
+      "catalog.recommendation_rules",
+      "catalog.rubric_criteria",
+      "catalog.subcategories"
+    ],
+    "tests": [
+      "API-T21",
+      "DB-T06",
+      "DB-T18",
+      "RES-AC26",
+      "SEC-T23",
+      "UCS-T04",
+      "UX-AC29"
+    ],
+    "tasks": [
+      "RES-TASK-02"
+    ],
+    "status": "CANDIDATE",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-009",
+    "title": "Consultar catálogo y cuestionario",
+    "priority": "M",
+    "points": "3",
+    "epic": "EP-03",
+    "scope": "1.0",
+    "uc": "UC-009",
+    "source": "07:L206",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-04",
+      "RF-17"
+    ],
+    "screens": [
+      "ASM-06",
+      "CAT-01"
+    ],
+    "api": [
+      "API-OP-025",
+      "API-OP-026",
+      "API-OP-027",
+      "API-OP-028",
+      "API-OP-029",
+      "API-OP-043",
+      "API-OP-044"
+    ],
+    "tables": [
+      "catalog.categories",
+      "catalog.framework_versions",
+      "catalog.frameworks",
+      "catalog.functions",
+      "catalog.instrument_versions",
+      "catalog.question_prompts",
+      "catalog.questions",
+      "catalog.rubric_criteria",
+      "catalog.subcategories"
+    ],
+    "tests": [
+      "DB-T18",
+      "QA-T08"
+    ],
+    "tasks": [],
+    "status": "CANDIDATE",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-010",
+    "title": "Crear evaluación",
+    "priority": "M",
+    "points": "8",
+    "epic": "EP-04",
+    "scope": "1.0",
+    "uc": "UC-010",
+    "source": "07:L213",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-03",
+      "RF-04"
+    ],
+    "screens": [
+      "ASM-01",
+      "ASM-02",
+      "ASM-03",
+      "ASM-04"
+    ],
+    "api": [
+      "API-OP-013",
+      "API-OP-028",
+      "API-OP-033",
+      "API-OP-034",
+      "API-OP-035",
+      "API-OP-036",
+      "API-OP-037",
+      "API-OP-038"
+    ],
+    "tables": [
+      "assessment.assessment_revisions",
+      "assessment.assessment_units",
+      "assessment.assessments",
+      "assessment.revision_departments"
+    ],
+    "tests": [
+      "QA-T08",
+      "UX-AC04"
+    ],
+    "tasks": [],
+    "status": "CANDIDATE",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-011",
+    "title": "Asignar participantes",
+    "priority": "M",
+    "points": "5",
+    "epic": "EP-04",
+    "scope": "1.0",
+    "uc": "UC-011",
+    "source": "07:L214",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-03"
+    ],
+    "screens": [
+      "ASM-05"
+    ],
+    "api": [
+      "API-OP-021",
+      "API-OP-039",
+      "API-OP-040",
+      "API-OP-041"
+    ],
+    "tables": [
+      "assessment.assessment_assignments"
+    ],
+    "tests": [
+      "QA-T08",
+      "SEC-T05"
+    ],
+    "tasks": [],
+    "status": "CANDIDATE",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-012",
+    "title": "Iniciar y reanudar evaluación",
+    "priority": "M",
+    "points": "3",
+    "epic": "EP-04",
+    "scope": "1.0",
+    "uc": "UC-012",
+    "source": "07:L215",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-03",
+      "RF-04",
+      "RF-05"
+    ],
+    "screens": [
+      "ASM-04",
+      "ASM-06"
+    ],
+    "api": [
+      "API-OP-037",
+      "API-OP-042",
+      "API-OP-043"
+    ],
+    "tables": [
+      "assessment.assessment_revisions",
+      "assessment.assessment_units"
+    ],
+    "tests": [
+      "QA-T08",
+      "QA-T09",
+      "UX-AC05"
+    ],
+    "tasks": [],
+    "status": "CANDIDATE",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-013",
+    "title": "Calificar una unidad con criterios acumulativos",
+    "priority": "M",
+    "points": "8",
+    "epic": "EP-04",
+    "scope": "1.0",
+    "uc": "UC-013",
+    "source": "07:L216",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-03",
+      "RF-05"
+    ],
+    "screens": [
+      "ASM-06",
+      "ASM-07"
+    ],
+    "api": [
+      "API-OP-044",
+      "API-OP-045",
+      "API-OP-046",
+      "API-OP-047"
+    ],
+    "tables": [
+      "assessment.criterion_checks",
+      "assessment.response_history",
+      "assessment.responses"
+    ],
+    "tests": [
+      "API-T04",
+      "API-T05",
+      "DB-T04",
+      "DB-T05",
+      "QA-T01",
+      "SES-AC01",
+      "SES-AC02",
+      "SES-AC03",
+      "UCS-T05",
+      "UCS-T06",
+      "UX-AC06",
+      "UX-AC07",
+      "UX-AC08",
+      "UX-AC09",
+      "UX-AC36"
+    ],
+    "tasks": [
+      "SES-TASK-02",
+      "SES-TASK-03",
+      "SES-TASK-10"
+    ],
+    "status": "CANDIDATE",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-014",
+    "title": "Solicitar no aplicabilidad",
+    "priority": "M",
+    "points": "3",
+    "epic": "EP-04",
+    "scope": "1.0",
+    "uc": "UC-014",
+    "source": "07:L217",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-05"
+    ],
+    "screens": [
+      "ASM-08"
+    ],
+    "api": [
+      "API-OP-044",
+      "API-OP-050",
+      "API-OP-052"
+    ],
+    "tables": [
+      "assessment.assessment_units",
+      "assessment.response_history",
+      "assessment.responses"
+    ],
+    "tests": [
+      "API-T06",
+      "SES-AC04",
+      "UCS-T07",
+      "UX-AC10"
+    ],
+    "tasks": [],
+    "status": "CANDIDATE",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-015",
+    "title": "Resolver no aplicabilidad",
+    "priority": "M",
+    "points": "3",
+    "epic": "EP-04",
+    "scope": "1.0",
+    "uc": "UC-015",
+    "source": "07:L218",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-05",
+      "RF-07"
+    ],
+    "screens": [
+      "ASM-08"
+    ],
+    "api": [
+      "API-OP-044",
+      "API-OP-051"
+    ],
+    "tables": [
+      "assessment.assessment_units",
+      "assessment.response_history",
+      "assessment.responses"
+    ],
+    "tests": [
+      "API-T06",
+      "SES-AC05",
+      "UCS-T07"
+    ],
+    "tasks": [],
+    "status": "CANDIDATE",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-016",
+    "title": "Adjuntar evidencias de forma segura",
+    "priority": "M",
+    "points": "8",
+    "epic": "EP-05",
+    "scope": "1.0",
+    "uc": "UC-016",
+    "source": "07:L227",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-06"
+    ],
+    "screens": [
+      "EVD-01",
+      "EVD-02"
+    ],
+    "api": [
+      "API-OP-056",
+      "API-OP-057",
+      "API-OP-058",
+      "API-OP-059"
+    ],
+    "tables": [
+      "evidence.evidence_files",
+      "evidence.evidence_items",
+      "evidence.evidence_links",
+      "system.jobs"
+    ],
+    "tests": [
+      "API-T09",
+      "EMM-T07",
+      "EMM-T13",
+      "SEC-T11",
+      "UX-AC12",
+      "UX-AC13"
+    ],
+    "tasks": [],
+    "status": "CANDIDATE",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-017",
+    "title": "Revisar evidencia individual",
+    "priority": "M",
+    "points": "5",
+    "epic": "EP-05",
+    "scope": "1.0",
+    "uc": "UC-017",
+    "source": "07:L228",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-06"
+    ],
+    "screens": [
+      "EVD-03"
+    ],
+    "api": [
+      "API-OP-059",
+      "API-OP-061",
+      "API-OP-062"
+    ],
+    "tables": [
+      "evidence.evidence_links",
+      "evidence.evidence_reviews"
+    ],
+    "tests": [
+      "EMM-T01",
+      "EMM-T18",
+      "UCS-T08",
+      "UX-AC14"
+    ],
+    "tasks": [],
+    "status": "CANDIDATE",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-018",
+    "title": "Validar suficiencia por unidad",
+    "priority": "M",
+    "points": "8",
+    "epic": "EP-05",
+    "scope": "1.0",
+    "uc": "UC-018",
+    "source": "07:L229",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-06",
+      "RF-07"
+    ],
+    "screens": [
+      "EVD-04"
+    ],
+    "api": [
+      "API-OP-056",
+      "API-OP-063",
+      "API-OP-064"
+    ],
+    "tables": [
+      "assessment.criterion_checks",
+      "evidence.unit_reviews"
+    ],
+    "tests": [
+      "API-T10",
+      "DB-T09",
+      "EMM-T02",
+      "EMM-T03",
+      "EMM-T04",
+      "EMM-T06",
+      "EMM-T08",
+      "EMM-T09",
+      "EMM-T10",
+      "EMM-T19",
+      "EMM-T20",
+      "SES-AC08",
+      "UCS-T09",
+      "UCS-T10",
+      "UX-AC15"
+    ],
+    "tasks": [
+      "SES-TASK-11"
+    ],
+    "status": "CANDIDATE",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-019",
+    "title": "Definir y aprobar objetivos",
+    "priority": "M",
+    "points": "5",
+    "epic": "EP-04",
+    "scope": "1.0",
+    "uc": "UC-019",
+    "source": "07:L219",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-08"
+    ],
+    "screens": [
+      "ASM-09"
+    ],
+    "api": [
+      "API-OP-043",
+      "API-OP-053",
+      "API-OP-054",
+      "API-OP-055"
+    ],
+    "tables": [
+      "assessment.targets"
+    ],
+    "tests": [
+      "QA-T05",
+      "SES-AC09",
+      "UX-AC11"
+    ],
+    "tasks": [],
+    "status": "CANDIDATE",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-020",
+    "title": "Consultar indicadores de madurez",
+    "priority": "M",
+    "points": "8",
+    "epic": "EP-06",
+    "scope": "1.0",
+    "uc": "UC-020",
+    "source": "07:L238",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-07"
+    ],
+    "screens": [
+      "ANA-02"
+    ],
+    "api": [
+      "API-OP-067"
+    ],
+    "tables": [
+      "analysis.aggregate_results",
+      "analysis.result_snapshots",
+      "analysis.unit_results"
+    ],
+    "tests": [
+      "API-T11",
+      "DB-T10",
+      "MM-T01",
+      "MM-T02",
+      "MM-T03",
+      "MM-T04",
+      "MM-T05",
+      "MM-T06",
+      "MM-T11",
+      "MM-T13",
+      "QA-T02",
+      "QA-T03",
+      "QA-T04",
+      "SES-AC06",
+      "SES-AC07",
+      "SES-AC11",
+      "SES-AC12",
+      "SES-AC13",
+      "SES-AC20",
+      "UCS-T11",
+      "UX-AC16",
+      "UX-AC17"
+    ],
+    "tasks": [
+      "SES-TASK-01",
+      "SES-TASK-04",
+      "SES-TASK-05",
+      "SES-TASK-06",
+      "SES-TASK-08",
+      "SES-TASK-09",
+      "SES-TASK-14",
+      "SES-TASK-15"
+    ],
+    "status": "CANDIDATE",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-021",
+    "title": "Consultar brechas y prioridades",
+    "priority": "M",
+    "points": "8",
+    "epic": "EP-06",
+    "scope": "1.0",
+    "uc": "UC-021",
+    "source": "07:L239",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-08",
+      "RF-10"
+    ],
+    "screens": [
+      "ANA-03"
+    ],
+    "api": [
+      "API-OP-068",
+      "API-OP-069"
+    ],
+    "tables": [
+      "analysis.unit_results",
+      "assessment.targets"
+    ],
+    "tests": [
+      "MM-T07",
+      "MM-T08",
+      "MM-T09",
+      "MM-T10",
+      "QA-T05",
+      "RES-AC09",
+      "RES-AC16",
+      "SES-AC10",
+      "UCS-T12",
+      "UCS-T21",
+      "UX-AC19"
+    ],
+    "tasks": [
+      "RES-TASK-06",
+      "SES-TASK-07"
+    ],
+    "status": "CANDIDATE",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-022",
+    "title": "Generar recomendaciones básicas",
+    "priority": "M",
+    "points": "5",
+    "epic": "EP-07",
+    "scope": "1.0",
+    "uc": "UC-022",
+    "source": "07:L246",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-10"
+    ],
+    "screens": [
+      "REC-01"
+    ],
+    "api": [
+      "API-OP-073",
+      "API-OP-074"
+    ],
+    "tables": [
+      "analysis.recommendation_revisions",
+      "analysis.recommendations",
+      "catalog.recommendation_rules"
+    ],
+    "tests": [
+      "RES-AC01",
+      "RES-AC02",
+      "RES-AC03",
+      "RES-AC04",
+      "RES-AC05",
+      "RES-AC06",
+      "RES-AC07",
+      "RES-AC08",
+      "RES-AC09",
+      "RES-AC10",
+      "RES-AC11",
+      "RES-AC12",
+      "RES-AC13",
+      "RES-AC14",
+      "RES-AC15",
+      "RES-AC18",
+      "RES-AC19",
+      "RES-AC20",
+      "RES-AC21",
+      "RES-AC22",
+      "RES-AC23",
+      "RES-AC29",
+      "UX-AC21",
+      "UX-AC38"
+    ],
+    "tasks": [
+      "RES-TASK-01",
+      "RES-TASK-03",
+      "RES-TASK-04",
+      "RES-TASK-05",
+      "RES-TASK-07",
+      "RES-TASK-08",
+      "RES-TASK-11",
+      "RES-TASK-12",
+      "RES-TASK-13",
+      "RES-TASK-17",
+      "RES-TASK-18"
+    ],
+    "status": "CANDIDATE",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-023",
+    "title": "Revisar y aprobar recomendaciones",
+    "priority": "M",
+    "points": "5",
+    "epic": "EP-07",
+    "scope": "1.0",
+    "uc": "UC-023",
+    "source": "07:L247",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-10"
+    ],
+    "screens": [
+      "REC-02",
+      "REC-03"
+    ],
+    "api": [
+      "API-OP-073",
+      "API-OP-075",
+      "API-OP-076",
+      "API-OP-077"
+    ],
+    "tables": [
+      "analysis.recommendation_revisions",
+      "analysis.recommendations"
+    ],
+    "tests": [
+      "RES-AC14",
+      "RES-AC16",
+      "RES-AC17",
+      "RES-AC19",
+      "RES-AC20",
+      "RES-AC27",
+      "UX-AC22",
+      "UX-AC23"
+    ],
+    "tasks": [
+      "RES-TASK-09",
+      "RES-TASK-10",
+      "RES-TASK-15"
+    ],
+    "status": "CANDIDATE",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-024",
+    "title": "Enviar evaluación a revisión",
+    "priority": "M",
+    "points": "3",
+    "epic": "EP-08",
+    "scope": "1.0",
+    "uc": "UC-024",
+    "source": "07:L254",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-03",
+      "RF-05"
+    ],
+    "screens": [
+      "LIF-01"
+    ],
+    "api": [
+      "API-OP-078"
+    ],
+    "tables": [
+      "assessment.assessment_revisions"
+    ],
+    "tests": [
+      "QA-T10"
+    ],
+    "tasks": [],
+    "status": "CANDIDATE",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-025",
+    "title": "Devolver evaluación para correcciones",
+    "priority": "M",
+    "points": "3",
+    "epic": "EP-08",
+    "scope": "1.0",
+    "uc": "UC-025",
+    "source": "07:L255",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-03"
+    ],
+    "screens": [
+      "LIF-01"
+    ],
+    "api": [
+      "API-OP-079"
+    ],
+    "tables": [
+      "assessment.assessment_revisions"
+    ],
+    "tests": [
+      "QA-T10"
+    ],
+    "tasks": [],
+    "status": "CANDIDATE",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-026",
+    "title": "Finalizar evaluación documentada",
+    "priority": "M",
+    "points": "8",
+    "epic": "EP-08",
+    "scope": "1.0",
+    "uc": "UC-026",
+    "source": "07:L256",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-03",
+      "RF-06",
+      "RF-07",
+      "RF-08",
+      "RF-16"
+    ],
+    "screens": [
+      "LIF-01"
+    ],
+    "api": [
+      "API-OP-080",
+      "API-OP-081"
+    ],
+    "tables": [
+      "analysis.aggregate_results",
+      "analysis.result_snapshots",
+      "analysis.unit_results",
+      "assessment.assessment_revisions"
+    ],
+    "tests": [
+      "API-T12",
+      "DB-T07",
+      "DB-T16",
+      "EMM-T14",
+      "RES-AC24",
+      "SES-AC15",
+      "SES-AC17",
+      "SES-AC19",
+      "UCS-T13",
+      "UCS-T14",
+      "UX-AC24",
+      "UX-AC25"
+    ],
+    "tasks": [
+      "RES-TASK-14",
+      "SES-TASK-12",
+      "SES-TASK-13",
+      "SES-TASK-17"
+    ],
+    "status": "CANDIDATE",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-027",
+    "title": "Archivar evaluación finalizada",
+    "priority": "S",
+    "points": "2",
+    "epic": "EP-08",
+    "scope": "1.0",
+    "uc": "UC-027",
+    "source": "07:L257",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-03",
+      "RF-15"
+    ],
+    "screens": [
+      "LIF-02"
+    ],
+    "api": [
+      "API-OP-082"
+    ],
+    "tables": [
+      "assessment.assessment_revisions"
+    ],
+    "tests": [
+      "DB-T08",
+      "QA-T10"
+    ],
+    "tasks": [],
+    "status": "CANDIDATE",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-028",
+    "title": "Rectificar evaluación cerrada",
+    "priority": "M",
+    "points": "8",
+    "epic": "EP-08",
+    "scope": "1.0",
+    "uc": "UC-028",
+    "source": "07:L258",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-03",
+      "RF-15"
+    ],
+    "screens": [
+      "ASM-03",
+      "LIF-02"
+    ],
+    "api": [
+      "API-OP-036",
+      "API-OP-037",
+      "API-OP-083"
+    ],
+    "tables": [
+      "analysis.result_snapshots",
+      "assessment.assessment_revisions",
+      "assessment.assessment_units",
+      "assessment.response_history"
+    ],
+    "tests": [
+      "API-T13",
+      "EMM-T15",
+      "MM-T12",
+      "RES-AC25",
+      "SES-AC14",
+      "UCS-T15",
+      "UX-AC26"
+    ],
+    "tasks": [],
+    "status": "CANDIDATE",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-029",
+    "title": "Consultar dashboard",
+    "priority": "M",
+    "points": "5",
+    "epic": "EP-09",
+    "scope": "1.0",
+    "uc": "UC-029",
+    "source": "07:L265",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-11"
+    ],
+    "screens": [
+      "ANA-01"
+    ],
+    "api": [
+      "API-OP-070"
+    ],
+    "tables": [
+      "analysis.aggregate_results",
+      "analysis.result_snapshots",
+      "analysis.unit_results"
+    ],
+    "tests": [
+      "QA-T10",
+      "QA-T13",
+      "UX-AC16",
+      "UX-AC17",
+      "UX-AC40"
+    ],
+    "tasks": [
+      "SES-TASK-18"
+    ],
+    "status": "CANDIDATE",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-030",
+    "title": "Visualizar radar actual y objetivo",
+    "priority": "S",
+    "points": "5",
+    "epic": "EP-09",
+    "scope": "1.0",
+    "uc": "UC-030",
+    "source": "07:L266",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-12"
+    ],
+    "screens": [
+      "ANA-02"
+    ],
+    "api": [
+      "API-OP-071"
+    ],
+    "tables": [
+      "analysis.aggregate_results",
+      "analysis.unit_results"
+    ],
+    "tests": [
+      "API-T17",
+      "QA-T16",
+      "UCS-T16",
+      "UX-AC18",
+      "UX-AC33"
+    ],
+    "tasks": [],
+    "status": "CANDIDATE",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-031",
+    "title": "Solicitar informe PDF",
+    "priority": "M",
+    "points": "8",
+    "epic": "EP-10",
+    "scope": "1.0",
+    "uc": "UC-031",
+    "source": "07:L274",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-14"
+    ],
+    "screens": [
+      "REP-01"
+    ],
+    "api": [
+      "API-OP-084"
+    ],
+    "tables": [
+      "reporting.reports",
+      "system.jobs"
+    ],
+    "tests": [
+      "API-T14",
+      "DB-T19",
+      "QA-T14",
+      "RES-AC28",
+      "UCS-T17"
+    ],
+    "tasks": [
+      "RES-TASK-16"
+    ],
+    "status": "CANDIDATE",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-032",
+    "title": "Consultar y descargar informe",
+    "priority": "M",
+    "points": "5",
+    "epic": "EP-10",
+    "scope": "1.0",
+    "uc": "UC-032",
+    "source": "07:L275",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-14"
+    ],
+    "screens": [
+      "REP-01"
+    ],
+    "api": [
+      "API-OP-085",
+      "API-OP-086",
+      "API-OP-087",
+      "API-OP-088",
+      "API-OP-095"
+    ],
+    "tables": [
+      "reporting.reports",
+      "system.jobs"
+    ],
+    "tests": [
+      "API-T15",
+      "DB-T17",
+      "UCS-T18",
+      "UX-AC27",
+      "UX-AC28"
+    ],
+    "tasks": [],
+    "status": "CANDIDATE",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-033",
+    "title": "Comparar evaluaciones históricas",
+    "priority": "S",
+    "points": "8",
+    "epic": "EP-09",
+    "scope": "1.0",
+    "uc": "UC-033",
+    "source": "07:L267",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-15"
+    ],
+    "screens": [
+      "ANA-04"
+    ],
+    "api": [
+      "API-OP-072"
+    ],
+    "tables": [
+      "analysis.aggregate_results",
+      "analysis.result_snapshots",
+      "analysis.unit_results"
+    ],
+    "tests": [
+      "QA-T06",
+      "SES-AC18",
+      "UCS-T19",
+      "UX-AC20"
+    ],
+    "tasks": [
+      "SES-TASK-16"
+    ],
+    "status": "CANDIDATE",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-034",
+    "title": "Consultar auditoría",
+    "priority": "M",
+    "points": "5",
+    "epic": "EP-11",
+    "scope": "1.0",
+    "uc": "UC-034",
+    "source": "07:L283",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-16"
+    ],
+    "screens": [
+      "ADM-05",
+      "AUD-01"
+    ],
+    "api": [
+      "API-OP-093",
+      "API-OP-094"
+    ],
+    "tables": [
+      "audit.events",
+      "audit.platform_events"
+    ],
+    "tests": [
+      "DB-T15",
+      "QA-T11",
+      "SEC-T17"
+    ],
+    "tasks": [],
+    "status": "CANDIDATE",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-035",
+    "title": "Gestionar preferencias e idioma",
+    "priority": "M",
+    "points": "5",
+    "epic": "EP-11",
+    "scope": "1.0",
+    "uc": "UC-035",
+    "source": "07:L284",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-17"
+    ],
+    "screens": [
+      "ADM-04",
+      "AUTH-03",
+      "ORG-01"
+    ],
+    "api": [
+      "API-OP-006",
+      "API-OP-007",
+      "API-OP-089",
+      "API-OP-090",
+      "API-OP-091",
+      "API-OP-092"
+    ],
+    "tables": [
+      "iam.users",
+      "system.instance_settings",
+      "system.organization_settings"
+    ],
+    "tests": [
+      "QA-T17",
+      "UX-AC34"
+    ],
+    "tasks": [],
+    "status": "CANDIDATE",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-036",
+    "title": "Consultar y descargar evidencias",
+    "priority": "M",
+    "points": "5",
+    "epic": "EP-05",
+    "scope": "1.0",
+    "uc": "UC-036",
+    "source": "07:L230",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-06"
+    ],
+    "screens": [
+      "EVD-02",
+      "EVD-03"
+    ],
+    "api": [
+      "API-OP-056",
+      "API-OP-059",
+      "API-OP-060"
+    ],
+    "tables": [
+      "evidence.evidence_files",
+      "evidence.evidence_items",
+      "evidence.evidence_links"
+    ],
+    "tests": [
+      "EMM-T05",
+      "EMM-T11",
+      "SEC-T12",
+      "UX-AC28"
+    ],
+    "tasks": [],
+    "status": "CANDIDATE",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-037",
+    "title": "Registrar y evaluar riesgo",
+    "priority": "W",
+    "points": "",
+    "epic": "EP-12",
+    "scope": "2.0",
+    "uc": "UC-037",
+    "source": "07:L293",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-09"
+    ],
+    "screens": [],
+    "api": [],
+    "tables": [],
+    "tests": [],
+    "tasks": [],
+    "status": "DEFERRED",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-038",
+    "title": "Gestionar tratamiento y riesgo residual",
+    "priority": "W",
+    "points": "",
+    "epic": "EP-12",
+    "scope": "2.0",
+    "uc": "UC-038",
+    "source": "07:L294",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-09"
+    ],
+    "screens": [],
+    "api": [],
+    "tables": [],
+    "tests": [],
+    "tasks": [],
+    "status": "DEFERRED",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-039",
+    "title": "Crear plan de mejora",
+    "priority": "W",
+    "points": "",
+    "epic": "EP-12",
+    "scope": "2.0",
+    "uc": "UC-039",
+    "source": "07:L295",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-13"
+    ],
+    "screens": [],
+    "api": [],
+    "tables": [],
+    "tests": [],
+    "tasks": [],
+    "status": "DEFERRED",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-040",
+    "title": "Dar seguimiento a acciones de mejora",
+    "priority": "W",
+    "points": "",
+    "epic": "EP-12",
+    "scope": "2.0",
+    "uc": "UC-040",
+    "source": "07:L296",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-13"
+    ],
+    "screens": [],
+    "api": [],
+    "tables": [],
+    "tests": [
+      "UCS-T22"
+    ],
+    "tasks": [],
+    "status": "DEFERRED",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-041",
+    "title": "Recuperar acceso mediante IdP",
+    "priority": "M",
+    "points": "2",
+    "epic": "EP-01",
+    "scope": "1.0",
+    "uc": "UC-002",
+    "source": "07:L190",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-02"
+    ],
+    "screens": [
+      "AUTH-01"
+    ],
+    "api": [
+      "API-OP-005"
+    ],
+    "tables": [
+      "iam.users"
+    ],
+    "tests": [
+      "SEC-T01"
+    ],
+    "tasks": [],
+    "status": "CANDIDATE",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-042",
+    "title": "Aportar observaciones como colaborador",
+    "priority": "M",
+    "points": "3",
+    "epic": "EP-04",
+    "scope": "1.0",
+    "uc": "UC-013",
+    "source": "07:L220",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-03",
+      "RF-05"
+    ],
+    "screens": [
+      "ASM-07"
+    ],
+    "api": [
+      "API-OP-048",
+      "API-OP-049"
+    ],
+    "tables": [
+      "assessment.response_history"
+    ],
+    "tests": [
+      "QA-T09",
+      "UCS-T05"
+    ],
+    "tasks": [],
+    "status": "CANDIDATE",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-043",
+    "title": "Exportar resultados Excel",
+    "priority": "S",
+    "points": "5",
+    "epic": "EP-10",
+    "scope": "1.0",
+    "uc": "UC-031",
+    "source": "07:L276",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-14"
+    ],
+    "screens": [
+      "REP-01"
+    ],
+    "api": [
+      "API-OP-084",
+      "API-OP-085",
+      "API-OP-087"
+    ],
+    "tables": [
+      "reporting.reports",
+      "system.jobs"
+    ],
+    "tests": [
+      "API-T23",
+      "QA-T11",
+      "SEC-T16"
+    ],
+    "tasks": [],
+    "status": "CANDIDATE",
+    "execution": "NOT_RUN_PRODUCT"
+  },
+  {
+    "id": "US-044",
+    "title": "Gestionar retención y retiro de evidencia",
+    "priority": "M",
+    "points": "8",
+    "epic": "EP-05",
+    "scope": "1.0",
+    "uc": "UC-036",
+    "source": "07:L231",
+    "uc_link_status": "CANDIDATE_BY_ID_AND_PURPOSE",
+    "requirements": [
+      "RF-06"
+    ],
+    "screens": [
+      "EVD-02",
+      "EVD-05"
+    ],
+    "api": [
+      "API-OP-065",
+      "API-OP-066"
+    ],
+    "tables": [
+      "evidence.evidence_files",
+      "evidence.evidence_items",
+      "evidence.evidence_links",
+      "system.jobs"
+    ],
+    "tests": [
+      "API-T18",
+      "DB-T20",
+      "EMM-T12",
+      "EMM-T16",
+      "SEC-T13",
+      "UCS-T20",
+      "UX-AC39"
+    ],
+    "tasks": [],
+    "status": "CANDIDATE",
+    "execution": "NOT_RUN_PRODUCT"
+  }
+]

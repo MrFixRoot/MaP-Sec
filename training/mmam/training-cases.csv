@@ -1,0 +1,13 @@
+case_id,function_code,synthetic_scenario,suggested_state,suggested_score,rationale
+TR-01,GV,Ausencia de política corroborada por fuentes pertinentes y ausencia de práctica mínima,SCORED,0,"Confirmar ausencia, no confundir con falta de documento"
+TR-02,ID,No se obtiene información suficiente sobre inventario,PENDING,,No asignar cero
+TR-03,ID,"L1 y L2 corroborados, L3 incumplido por omisiones materiales, suficiencia validada",SCORED,2,No elevar por herramientas
+TR-04,ID,"L1 y L2 corroborados, L3 desconocido",PENDING,,Límite inferior 2; no afirmar nivel definitivo
+TR-05,PR,Política aprobada pero aplicación no corroborada,PENDING,,No acreditar nivel 3 por política
+TR-06,PR,"L4 aislado pero L2 no satisfecho, L1 corroborado y suficiente",SCORED,1,No saltar niveles
+TR-07,DE,"Servicio de monitoreo tercerizado, sin justificar exclusión",PENDING,,Tercerización no implica N/A
+TR-08,RS,Sin incidentes recientes; ejercicios representativos,PENDING,,"Examinar criterios, no inferir score ni N/A"
+TR-09,RC,Restauración sin verificación de integridad ni aceptación,PENDING,,No acreditar RC.RP-05 L3; revisar mínimos
+TR-10,RC,Requisito de actualización pública se demuestra no aplicable y aprobación autorizada,NA_APPROVED,,Sujeto a reglas RC.CO-04 y contexto
+TR-11,GV,Evidencia de mejora y todos los mínimos 1–5 corroborados y suficientes,SCORED,5,No exigir automatización
+TR-12,PR,Ausencia confirmada contradice registro de práctica positiva,PENDING,,Resolver contradicción antes de calificar

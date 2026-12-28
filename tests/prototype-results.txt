@@ -1,0 +1,8 @@
+PASS dashboard fixture
+PASS filtering and local score form validation/save
+PASS zero displayed, not N/D
+PASS recommendation filter
+PASS closure blocker
+PASS section navigation
+PASS 320 px viewport smoke test
+PASS no JavaScript page errors in exercised paths

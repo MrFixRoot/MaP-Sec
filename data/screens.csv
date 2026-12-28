@@ -1,0 +1,39 @@
+﻿id,title,group,scope,source
+AUTH-01,Acceso,Autenticación,1.0,13:L391
+AUTH-02,Selección de organización,Autenticación,1.0,13:L391
+AUTH-03,Preferencias,Autenticación,1.0,13:L391
+ORG-01,Organización,Organización,1.0,13:L391
+ORG-02,Departamentos,Organización,1.0,13:L391
+ORG-03,Membresías,Organización,1.0,13:L391
+CAT-01,Explorador de catálogo,Catálogo,1.0,13:L391
+ASM-01,Listado de evaluaciones,Evaluaciones,1.0,13:L391
+ASM-02,Crear evaluación,Evaluaciones,1.0,13:L391
+ASM-03,Historial de revisiones,Evaluaciones,1.0,13:L391
+ASM-04,Resumen y alcance,Evaluaciones,1.0,13:L391
+ASM-05,Asignaciones,Evaluaciones,1.0,13:L391
+ASM-06,Cuestionario,Evaluaciones,1.0,13:L391
+ASM-07,Rúbrica y calificación,Evaluaciones,1.0,13:L391
+ASM-08,Aplicabilidad,Evaluaciones,1.0,13:L391
+ASM-09,Perfil objetivo,Evaluaciones,1.0,13:L391
+EVD-01,Evidencias de revisión,Evidencias,1.0,13:L391
+EVD-02,Registro y vinculación,Evidencias,1.0,13:L391
+EVD-03,Revisión de evidencia,Evidencias,1.0,13:L391
+EVD-04,Suficiencia,Evidencias,1.0,13:L391
+EVD-05,Disposición de archivo,Evidencias,1.0,13:L391
+ANA-01,Dashboard,Análisis,1.0,13:L391
+ANA-02,Madurez y radar,Análisis,1.0,13:L391
+ANA-03,Brechas,Análisis,1.0,13:L391
+ANA-04,Comparaciones,Análisis,1.0,13:L391
+REC-01,Listado,Recomendaciones,1.0,13:L391
+REC-02,Revisión de recomendación,Recomendaciones,1.0,13:L391
+REC-03,Recomendación manual,Recomendaciones,1.0,13:L391
+LIF-01,Revisión y cierre,Ciclo de vida,1.0,13:L391
+LIF-02,Historial y rectificación,Ciclo de vida,1.0,13:L391
+REP-01,Generación e historial de informes,Informes,1.0,13:L391
+AUD-01,Auditoría organizacional,Auditoría,1.0,13:L391
+ADM-01,Organizaciones globales,Administración,1.0,13:L391
+ADM-02,Identidades globales,Administración,1.0,13:L391
+ADM-03,Administración de catálogo,Administración,1.0,13:L391
+ADM-04,Configuración global,Administración,1.0,13:L391
+ADM-05,Auditoría global,Administración,1.0,13:L391
+SYS-01,Estados de error y acceso,Sistema,1.0,13:L391

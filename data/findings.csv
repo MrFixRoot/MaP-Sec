@@ -1,0 +1,18 @@
+id,severity,status,area,finding,action,owner,gate
+RTM-F01,BLOCKER,OPEN,SRS,Original 02 SRS no localizado; 17 grupos recuperados por referencias pero no subrequisitos RNF ni RN completos,Recuperar SRS original y reconciliar identificadores; no reconstruirlos como aprobados,Product owner,BASELINE
+RTM-F02,BLOCKER,OPEN,Instrumento,Siete JSON originales no recuperados; 19 rúbricas parciales según 03.1.7,Recuperar y validar 106 rúbricas y 530 reglas con procedencia,Methodology owner,PROFESSIONAL_RELEASE
+RTM-F03,BLOCKER,OPEN,Validación,Protocolo 03.1.8 redactado sin resultados científicos verificados,Ejecutar juicio de expertos y piloto sobre instrumento consolidado,Methodology owner,PROFESSIONAL_RELEASE
+RTM-F04,HIGH,OPEN,API,08 ejemplifica SATISFIED mientras 03.4 utiliza MET NOT_MET UNKNOWN,Ratificar enums y adaptador explícito; actualizar DTO y pruebas,Backend lead,BASELINE
+RTM-F05,HIGH,OPEN,Prioridad,08 U/priority-override y 03.5 elevación en recomendación pueden duplicar autoridad,Definir fuente de autoridad y propagación sin cambiar GPI; ADR,Domain lead,BASELINE
+RTM-F06,HIGH,OPEN,Recomendaciones,03.5 propone condiciones de vigencia y cierre no ratificadas en 05/08,Conciliar estados revisiones huellas y bloqueo de cierre,Domain lead,BASELINE
+RTM-F07,HIGH,OPEN,Evidencias,03.3 amplía revisiones de calidad suficiencia y huellas respecto del diseño previo,Conciliar schema y API y probar invalidación transaccional,Backend lead,BASELINE
+RTM-F08,MEDIUM,OPEN,UI,No GET global de evidencia ni GET detalle recomendación en catálogo 08,Usar rutas existentes con alcance válido o aprobar ADR; no crear endpoint implícito,Frontend lead,BASELINE
+RTM-F09,HIGH,OPEN,Backlog,07 declara 88 criterios de aceptación en Markdown descargable no recuperado íntegramente,Recuperar artefacto original y enlazar criterios individuales; los 44 títulos no equivalen a AC completos,QA lead,BASELINE
+RTM-F10,HIGH,OPEN,Contratos,No se dispone aquí del OpenAPI YAML ejecutable ni DDL definitivo,Recuperar archivos y hacer diff contra los inventarios de 97 operaciones y 47 tablas,Architecture lead,BASELINE
+RTM-F11,MEDIUM,CANDIDATE_LINKS_ADDED,Pruebas,7 escenarios inicialmente sin enlace explícito en el cruce: DB-T04 DB-T05 DB-T09 DB-T10 DB-T19 UCS-T11 API-T16,Ratificar enlaces propuestos de RTM y ejecutar pruebas productivas,QA lead,BASELINE
+RTM-F12,HIGH,OPEN,Pruebas,33 reglas BR-EV/BR-REC tienen escenarios relacionados; 10 asociaciones solo parciales,Especificar aserciones faltantes y comprobar cobertura semántica,QA lead,BASELINE
+RTM-F13,MEDIUM,OPEN,UX,40 criterios UI recuperados de entrega previa; el documento visible enumera 19,Verificar acceptance.csv original contra inventario; ratificar los 21 restantes,Frontend lead,BASELINE
+RTM-F14,HIGH,OPEN,Seguridad,26 controles mapeados a escenarios no equivalen a matriz ASVS L2 requisito por requisito,Construir matriz ASVS versionada y pruebas de seguridad independientes,Security lead,RELEASE
+RTM-F15,HIGH,OPEN,Alcance,RF-09 RF-13 diferidos; prohibición de inferir riesgo UCS-T21 permanece regresión v1.0,Conservar evaluación de capacidades de riesgo NIST sin módulo de gestión de riesgos; UCS-T22 v2.0,Product owner,BASELINE
+RTM-F16,HIGH,OPEN,Calidad,No existen evidencias en esta entrega de ejecución contra aplicación productiva,Ejecutar suite de producto con commit entorno y resultados; no trasladar PASS de prototipos,QA lead,RELEASE
+RTM-F17,MEDIUM,OPEN,Documentación,Las rutas de React y roles del 13 son candidatos; no son permisos,Verificar matriz contextual backend y rutas exactas de UI,Architecture lead,BASELINE

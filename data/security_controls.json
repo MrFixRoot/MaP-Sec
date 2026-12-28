@@ -1,0 +1,158 @@
+[
+  {
+    "id": "SEC-01",
+    "title": "Autenticación segura mediante OIDC y PKCE",
+    "scope": "1.0",
+    "source": "09:L411"
+  },
+  {
+    "id": "SEC-02",
+    "title": "Autenticación multifactor",
+    "scope": "1.0",
+    "source": "09:L412"
+  },
+  {
+    "id": "SEC-03",
+    "title": "Gestión segura de sesiones",
+    "scope": "1.0",
+    "source": "09:L413"
+  },
+  {
+    "id": "SEC-04",
+    "title": "Protección CSRF y política CORS",
+    "scope": "1.0",
+    "source": "09:L414"
+  },
+  {
+    "id": "SEC-05",
+    "title": "Autorización por rol, recurso y contexto",
+    "scope": "1.0",
+    "source": "09:L415"
+  },
+  {
+    "id": "SEC-06",
+    "title": "Aislamiento multi-tenant mediante RLS",
+    "scope": "1.0",
+    "source": "09:L416"
+  },
+  {
+    "id": "SEC-07",
+    "title": "Separación de funciones y privilegios",
+    "scope": "1.0",
+    "source": "09:L417"
+  },
+  {
+    "id": "SEC-08",
+    "title": "Validación estricta de entradas",
+    "scope": "1.0",
+    "source": "09:L418"
+  },
+  {
+    "id": "SEC-09",
+    "title": "Protección contra XSS",
+    "scope": "1.0",
+    "source": "09:L419"
+  },
+  {
+    "id": "SEC-10",
+    "title": "TLS y encabezados de seguridad",
+    "scope": "1.0",
+    "source": "09:L420"
+  },
+  {
+    "id": "SEC-11",
+    "title": "Cifrado de información y respaldos",
+    "scope": "1.0",
+    "source": "09:L421"
+  },
+  {
+    "id": "SEC-12",
+    "title": "Gestión de secretos y claves",
+    "scope": "1.0",
+    "source": "09:L422"
+  },
+  {
+    "id": "SEC-13",
+    "title": "Inspección y cuarentena de archivos",
+    "scope": "1.0",
+    "source": "09:L423"
+  },
+  {
+    "id": "SEC-14",
+    "title": "Almacenamiento y descarga privada",
+    "scope": "1.0",
+    "source": "09:L424"
+  },
+  {
+    "id": "SEC-15",
+    "title": "Retención y eliminación segura",
+    "scope": "1.0",
+    "source": "09:L425"
+  },
+  {
+    "id": "SEC-16",
+    "title": "Integridad de evaluaciones y snapshots",
+    "scope": "1.0",
+    "source": "09:L426"
+  },
+  {
+    "id": "SEC-17",
+    "title": "Idempotencia y concurrencia",
+    "scope": "1.0",
+    "source": "09:L427"
+  },
+  {
+    "id": "SEC-18",
+    "title": "Generación segura de informes",
+    "scope": "1.0",
+    "source": "09:L428"
+  },
+  {
+    "id": "SEC-19",
+    "title": "Protección de registros de auditoría",
+    "scope": "1.0",
+    "source": "09:L429"
+  },
+  {
+    "id": "SEC-20",
+    "title": "Limitación de solicitudes y cuotas",
+    "scope": "1.0",
+    "source": "09:L430"
+  },
+  {
+    "id": "SEC-21",
+    "title": "Seguridad de infraestructura y contenedores",
+    "scope": "1.0",
+    "source": "09:L431"
+  },
+  {
+    "id": "SEC-22",
+    "title": "Seguridad de la cadena de suministro",
+    "scope": "1.0",
+    "source": "09:L432"
+  },
+  {
+    "id": "SEC-23",
+    "title": "Monitoreo y respuesta a incidentes",
+    "scope": "1.0",
+    "source": "09:L433"
+  },
+  {
+    "id": "SEC-24",
+    "title": "Respaldo y recuperación",
+    "scope": "1.0",
+    "source": "09:L434"
+  },
+  {
+    "id": "SEC-25",
+    "title": "Integridad del catálogo e instrumento MMAM",
+    "scope": "1.0",
+    "source": "09:L435"
+  },
+  {
+    "id": "SEC-26",
+    "title": "Gestión de vulnerabilidades y verificación ASVS",
+    "scope": "1.0",
+    "source": "09:L436"
+  }
+]

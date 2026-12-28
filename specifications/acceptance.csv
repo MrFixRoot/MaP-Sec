@@ -1,0 +1,41 @@
+id,screen,scenario,expected,status
+UX-AC01,AUTH-01,No session,Redirect OIDC without local password,PENDING
+UX-AC02,AUTH-02,Switch organization with dirty form,Confirm then cancel queries clear tenant cache and drafts,PENDING
+UX-AC03,AUTH-03,Session expires,Clear sensitive state and reauthenticate without silent write,PENDING
+UX-AC04,ASM-02,Select retired instrument,Disallow new assessment,PENDING
+UX-AC05,ASM-04,Revision closed,Read-only no mutation controls,PENDING
+UX-AC06,ASM-07,Score 0 confirmed,Display zero rather than N/D,PENDING
+UX-AC07,ASM-07,Unknown criterion,No automatic zero or approval,PENDING
+UX-AC08,ASM-07,Change score then navigate,Warn if unsaved; explicit save,PENDING
+UX-AC09,ASM-07,409 revision conflict,Preserve in-memory draft and compare server version; no blind retry,PENDING
+UX-AC10,ASM-08,NA requested,Display pending until approved,PENDING
+UX-AC11,ASM-09,Draft objective,Do not display as approved profile,PENDING
+UX-AC12,EVD-02,File pending scan,No download or eligibility,PENDING
+UX-AC13,EVD-02,413 or 415,Show actionable error and no fictitious success,PENDING
+UX-AC14,EVD-03,File clean but link unreviewed,Show technical and methodological status separately,PENDING
+UX-AC15,EVD-04,Backing becomes stale,Show re-review required and invalidate cached results,PENDING
+UX-AC16,ANA-01,Indicator null,Render N/D and explanation,PENDING
+UX-AC17,ANA-01,Partial coverage,Show denominators and provisional status,PENDING
+UX-AC18,ANA-02,Radar missing paired values,No fabricated zero; accessible table,PENDING
+UX-AC19,ANA-03,GPI null,Label pending not low,PENDING
+UX-AC20,ANA-04,Incompatible snapshots,Explain no official MEI,PENDING
+UX-AC21,REC-01,Generate repeated request,Same idempotency key for same intent; no duplicates,PENDING
+UX-AC22,REC-02,Stale approval,Label stale and prevent current approval display,PENDING
+UX-AC23,REC-02,Approve recommendation,MMI remains unchanged,PENDING
+UX-AC24,LIF-01,Closure blockers,Show actionable links and no finalize,PENDING
+UX-AC25,LIF-01,Concurrent finalize,Handle conflict and reload authoritative state,PENDING
+UX-AC26,LIF-02,Historical revision,Use snapshot and preserve originals,PENDING
+UX-AC27,REP-01,Job pending or failed,Poll with backoff and allow authorized retry,PENDING
+UX-AC28,REP-01,Permissions revoked before download,Server denies and UI clears data,PENDING
+UX-AC29,ADM-03,Incomplete catalog,Block publish and show diagnostics,PENDING
+UX-AC30,SYS-01,Direct link to other tenant,No protected data flash or leakage,PENDING
+UX-AC31,ASM-07,Keyboard only,All controls reachable and focus visible,PENDING
+UX-AC32,ANA-01,320 CSS px and 400 percent zoom,Reflow without page horizontal overflow except tables,PENDING
+UX-AC33,ANA-02,Screen reader,Meaningful table and chart description,PENDING
+UX-AC34,AUTH-03,Switch language,UI localized; methodology version unchanged,PENDING
+UX-AC35,SYS-01,Network failure or 429,Safe retry with backoff; no duplicate writes,PENDING
+UX-AC36,ASM-07,Unexpected 422,Field errors and summary; focus first invalid,PENDING
+UX-AC37,ORG-03,Role revoked mid-session,Cancel requests and clear unauthorized state,PENDING
+UX-AC38,REC-01,Missing rule in catalog,No fictitious recommendation or destructive reconciliation,PENDING
+UX-AC39,EVD-05,Legal hold,Show denial without claiming purge,PENDING
+UX-AC40,ANA-01,Role only subset,No global indicator inferred from subset,PENDING

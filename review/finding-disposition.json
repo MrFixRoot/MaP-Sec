@@ -1,0 +1,149 @@
+[
+  {
+    "id": "RTM-F01",
+    "adr_ids": [
+      "ADR-018"
+    ],
+    "status": "EXTERNAL_EVIDENCE_REQUIRED",
+    "closed": false
+  },
+  {
+    "id": "RTM-F02",
+    "adr_ids": [
+      "ADR-004"
+    ],
+    "status": "EXTERNAL_EVIDENCE_REQUIRED",
+    "closed": false
+  },
+  {
+    "id": "RTM-F03",
+    "adr_ids": [
+      "ADR-004",
+      "ADR-019"
+    ],
+    "status": "EXTERNAL_EVIDENCE_REQUIRED",
+    "closed": false
+  },
+  {
+    "id": "RTM-F04",
+    "adr_ids": [
+      "ADR-005"
+    ],
+    "status": "PROPOSAL_PENDING_APPROVAL",
+    "closed": false
+  },
+  {
+    "id": "RTM-F05",
+    "adr_ids": [
+      "ADR-010"
+    ],
+    "status": "PROPOSAL_PENDING_APPROVAL",
+    "closed": false
+  },
+  {
+    "id": "RTM-F06",
+    "adr_ids": [
+      "ADR-009",
+      "ADR-011",
+      "ADR-012"
+    ],
+    "status": "PROPOSAL_PENDING_APPROVAL",
+    "closed": false
+  },
+  {
+    "id": "RTM-F07",
+    "adr_ids": [
+      "ADR-008",
+      "ADR-009",
+      "ADR-012"
+    ],
+    "status": "PROPOSAL_PENDING_APPROVAL",
+    "closed": false
+  },
+  {
+    "id": "RTM-F08",
+    "adr_ids": [
+      "ADR-014"
+    ],
+    "status": "PROPOSAL_PENDING_APPROVAL",
+    "closed": false
+  },
+  {
+    "id": "RTM-F09",
+    "adr_ids": [
+      "ADR-018"
+    ],
+    "status": "EXTERNAL_EVIDENCE_REQUIRED",
+    "closed": false
+  },
+  {
+    "id": "RTM-F10",
+    "adr_ids": [
+      "ADR-014",
+      "ADR-018"
+    ],
+    "status": "EXTERNAL_EVIDENCE_REQUIRED",
+    "closed": false
+  },
+  {
+    "id": "RTM-F11",
+    "adr_ids": [
+      "ADR-018"
+    ],
+    "status": "PROPOSAL_PENDING_APPROVAL",
+    "closed": false
+  },
+  {
+    "id": "RTM-F12",
+    "adr_ids": [
+      "ADR-018"
+    ],
+    "status": "PROPOSAL_PENDING_APPROVAL",
+    "closed": false
+  },
+  {
+    "id": "RTM-F13",
+    "adr_ids": [
+      "ADR-015",
+      "ADR-018"
+    ],
+    "status": "EXTERNAL_EVIDENCE_REQUIRED",
+    "closed": false
+  },
+  {
+    "id": "RTM-F14",
+    "adr_ids": [
+      "ADR-003",
+      "ADR-019"
+    ],
+    "status": "EXTERNAL_EVIDENCE_REQUIRED",
+    "closed": false
+  },
+  {
+    "id": "RTM-F15",
+    "adr_ids": [
+      "ADR-001"
+    ],
+    "status": "PROPOSAL_PENDING_APPROVAL",
+    "closed": false
+  },
+  {
+    "id": "RTM-F16",
+    "adr_ids": [
+      "ADR-019"
+    ],
+    "status": "EXTERNAL_EVIDENCE_REQUIRED",
+    "closed": false
+  },
+  {
+    "id": "RTM-F17",
+    "adr_ids": [
+      "ADR-003",
+      "ADR-007",
+      "ADR-014",
+      "ADR-015"
+    ],
+    "status": "PROPOSAL_PENDING_APPROVAL",
+    "closed": false
+  }
+]
