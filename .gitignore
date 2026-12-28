@@ -36,19 +36,11 @@ mapsec-codex-kit-*
 mapsec-handoff-*
 
 # Private implementation documentation
-/docs/16-codex-implementation-specification.md
-/docs/SPECIFICATION_INDEX.md
-/docs/implementation/TASK_INDEX.md
-/docs/sources/
-/docs/internal/
-/docs/drafts/
-/docs/private/
-/docs/instructions/
-/docs/prompts/
-/docs/handoff/
+/docs/
 
 # Handoff-only validation
 /scripts/validate_handoff.py
+/scripts/validate_review.py
 /validation/validation-results.txt
 
 
